@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Host: https://africanstudies.eu
+Sitemap: https://africanstudies.eu/sitemap.xml

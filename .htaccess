@@ -1,10 +1,51 @@
 DirectoryIndex index.html
 RewriteEngine On
 
-# Old African Studies paths, and the EU pages that were uploaded onto this domain by mistake.
+# Canonical host: https://africanstudies.eu
+RewriteCond %{HTTP_HOST} ^www\.africanstudies\.eu$ [NC]
+RewriteRule ^ https://africanstudies.eu%{REQUEST_URI} [R=301,L]
+
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://africanstudies.eu%{REQUEST_URI} [R=301,L]
+
+# Language prefixes used by earlier copies of this site and by the app preview.
+RewriteRule ^en/?$ /?lang=en [R=302,L]
+RewriteRule ^fr/?$ /?lang=fr [R=302,L]
+RewriteRule ^de/?$ /?lang=de [R=302,L]
+RewriteRule ^bg/?$ / [R=302,L]
+
+RewriteRule ^en/programme/?$ /programa.html?lang=en [R=302,L]
+RewriteRule ^en/curriculum/?$ /plan.html?lang=en [R=302,L]
+RewriteRule ^en/languages/?$ /programa.html?lang=en [R=302,L]
+RewriteRule ^en/team/?$ /ekip.html?lang=en [R=302,L]
+RewriteRule ^en/events/?$ /mosaic.html?lang=en [R=302,L]
+RewriteRule ^en/mosaic/?$ /mosaic.html?lang=en [R=302,L]
+RewriteRule ^en/partners/?$ /programa.html?lang=en [R=302,L]
+RewriteRule ^en/admissions/?$ /priem.html?lang=en [R=302,L]
+RewriteRule ^en/careers/?$ /kariera.html?lang=en [R=302,L]
+RewriteRule ^en/contact/?$ /kontakt.html?lang=en [R=302,L]
+RewriteRule ^en/.+$ /?lang=en [R=302,L]
+
+RewriteRule ^fr/(programme|programa)/?$ /programa.html?lang=fr [R=302,L]
+RewriteRule ^de/(programme|programa)/?$ /programa.html?lang=de [R=302,L]
+RewriteRule ^fr/.+$ /?lang=fr [R=302,L]
+RewriteRule ^de/.+$ /?lang=de [R=302,L]
+
+# Old African Studies folders and leftover files from another upload.
 RewriteRule ^ucheben-plan/?$ /plan.html [R=302,L]
-RewriteRule ^en(/.*)?$ / [R=302,L]
-RewriteRule ^bg(/.*)?$ / [R=302,L]
+RewriteRule ^programa/?$ /programa.html [R=302,L]
+RewriteRule ^priem/?$ /priem.html [R=302,L]
+RewriteRule ^ekip/?$ /ekip.html [R=302,L]
+RewriteRule ^kontakt/?$ /kontakt.html [R=302,L]
+RewriteRule ^kariera/?$ /kariera.html [R=302,L]
+RewriteRule ^mosaic/?$ /mosaic.html [R=302,L]
+RewriteRule ^plan/?$ /plan.html [R=302,L]
+RewriteRule ^razpis/?$ /razpis.html [R=302,L]
+RewriteRule ^rektorat/?$ /rektorat.html [R=302,L]
+RewriteRule ^ezici/?$ /programa.html [R=302,L]
+RewriteRule ^sabitiya/?$ /mosaic.html [R=302,L]
+RewriteRule ^partniori/?$ /programa.html [R=302,L]
 RewriteRule ^ba\.html$ / [R=302,L]
 RewriteRule ^ma\.html$ / [R=302,L]
 RewriteRule ^bachelor\.html$ / [R=302,L]
@@ -15,23 +56,3 @@ RewriteRule ^schedule\.html$ /razpis.html [R=302,L]
 RewriteRule ^map\.html$ /rektorat.html [R=302,L]
 RewriteRule ^apply\.html$ /priem.html [R=302,L]
 RewriteRule ^official\.html$ /priem.html [R=302,L]
-
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^programa/?$ /programa.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^plan/?$ /plan.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^razpis/?$ /razpis.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^rektorat/?$ /rektorat.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^ekip/?$ /ekip.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^priem/?$ /priem.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^kariera/?$ /kariera.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^mosaic/?$ /mosaic.html [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^kontakt/?$ /kontakt.html [L]

@@ -92,7 +92,8 @@ export function searchPlaces(places, query) {
   for (const place of places) {
     let score = 0;
     if (place.code && fold(place.code) === q) score = 100;
-    for (const field of [place.nameBg, place.nameEn, ...place.aliases]) {
+    for (const field of [place.nameBg, place.nameEn, place.nameFr, place.nameDe, ...place.aliases]) {
+      if (!field) continue;
       score = Math.max(score, rankText(fold(field), q));
     }
     if (place.code && q.length >= 2 && fold(place.code).startsWith(q) && fold(place.code) !== q) {
@@ -103,7 +104,7 @@ export function searchPlaces(places, query) {
   hits.sort((a, b) => {
     if (b.score !== a.score) return b.score - a.score;
     if (a.place.onPlan !== b.place.onPlan) return a.place.onPlan ? -1 : 1;
-    return a.place.nameBg.localeCompare(b.place.nameBg, "bg");
+    return String(a.place.nameBg || "").localeCompare(String(b.place.nameBg || ""), "bg");
   });
   return hits.slice(0, 8).map((hit) => hit.place);
 }
@@ -142,11 +143,21 @@ export function hitTest(places, x, y) {
 }
 
 function text(lang, place) {
-  return lang === "bg" ? place.nameBg : place.nameEn;
+  if (lang === "bg") return place.nameBg;
+  if (lang === "fr") return place.nameFr || place.nameEn;
+  if (lang === "de") return place.nameDe || place.nameEn;
+  return place.nameEn;
 }
 
 function otherName(lang, place) {
   return lang === "bg" ? place.nameEn : place.nameBg;
+}
+
+function placeNote(lang, place) {
+  if (lang === "bg") return place.noteBg;
+  if (lang === "fr") return place.noteFr || place.noteEn || place.noteBg;
+  if (lang === "de") return place.noteDe || place.noteEn || place.noteBg;
+  return place.noteEn || place.noteBg;
 }
 
 function where(lang, t, place) {
@@ -352,7 +363,7 @@ export async function mountFinder(root, lang) {
     });
     head.append(titles, closeBtn);
     card.append(head, el("p", { class: "finder-where", text: spot.line }), el("p", { class: "muted", text: spot.other }));
-    const note = lang === "bg" ? place.noteBg : place.noteEn || place.noteBg;
+    const note = placeNote(lang, place);
     const noteAlt = lang === "bg" ? place.noteEn : place.noteBg;
     if (note) card.append(el("p", { text: note }));
     if (noteAlt && noteAlt !== note) card.append(el("p", { class: "muted", text: noteAlt }));

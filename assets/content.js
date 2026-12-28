@@ -1,7 +1,7 @@
 // @ts-nocheck
-/** African Studies BA only. The EU programmes are a different site. */
+/** BA in African Studies, Sofia University. */
 import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js";
-export { UI, NOTES } from "./locales.js";
+export { UI, NOTES, PAGE_META } from "./locales.js";
 
 export const YEARS = [1, 2, 3, 4];
 
@@ -116,6 +116,7 @@ export const COPY = {
     brand: "Африканистика",
     brandEn: "African Studies",
     menu: "Меню",
+    moreLabel: "Още",
     close: "Затвори",
     nav: [
       ["/", "Начало"],
@@ -131,16 +132,14 @@ export const COPY = {
       ["/kariera", "Реализация"],
       ["/mosaic", "African Mosaic"],
     ],
-    disclaimer: "Този сайт представя само бакалавърската програма „Африканистика“ към ФКНФ. Прием, такси и учебни планове се определят от Софийския университет — винаги сверявайте с официалните страници.",
-    separate: "Програмите за Европейския съюз са друг сайт",
-    separateHref: "https://euei.clgeu.africanstudies.eu/",
+    disclaimer: "Този сайт представя бакалавърската програма „Африканистика“ към Факултета по класически и нови филологии. Прием, такси и учебни планове определя Софийският университет — винаги сверявайте с официалните страници.",
     address: "София 1504, бул. „Цар Освободител“ 15",
     email: "african.studies@fcml.uni-sofia.bg",
-    homeKicker: "Бакалавър · ФКНФ · от 2017/2018",
+    homeKicker: "Бакалавър · Факултет по класически и нови филологии · от 2017/2018",
     homeTitle: "Африканистика",
     homeLead: "Единствената бакалавърска програма от този тип в България: пълен филологически цикъл с английски като първи език и френски или португалски като втори, заедно с африкански езици, литератури и общества.",
     free: "Без такса за български и европейски граждани",
-    freeBody: "За студентите, за които е предназначена — български граждани и граждани на ЕС — програмата е безплатна, както е посочено от нея. Таксите за кандидати извън ЕС се публикуват от Софийския университет.",
+    freeBody: "За български граждани и граждани на ЕС програмата е безплатна, както посочва самата програма. Таксите за кандидати извън ЕС публикува Софийският университет.",
     facts: [
       ["Степен", "Бакалавър"],
       ["Срок", "8 семестъра"],
@@ -148,7 +147,7 @@ export const COPY = {
       ["Град", "София"],
     ],
     whoTitle: "За кого е",
-    whoBody: "За студенти, които искат сериозно филологическо образование и обосновано разбиране за езиковото, литературното, културното, историческото и социално-икономическото многообразие на Африка. Обучението е във ФКНФ, катедра „Африканистика и Индо-тихоокеански изследвания“.",
+    whoBody: "За студенти, които искат сериозно филологическо образование и обосновано разбиране за езиковото, литературното, културното, историческото и социално-икономическото многообразие на Африка. Обучението е във Факултета по класически и нови филологии, катедра „Африканистика и Индо-тихоокеански изследвания“.",
     strandsTitle: "Три посоки",
     strands: [
       ["01", "Езици", "Английски до B2–C1; френски или португалски като втори език; един или два африкански езика — суахили, малагашки, африканс. Арабски и хинди са сред избираемите."],
@@ -161,7 +160,6 @@ export const COPY = {
     nowBody: "Зимен семестър 2026–2027. Седмичното разписание е за I, II, III и IV курс. Планът на първия етаж на Ректората е на отделна страница — знакът „Вие сте тук“ е ориентир на чертежа, не кабинет на програмата.",
     ctaSchedule: "Разписание по курсове",
     ctaMap: "План на Ректората",
-    notEu: "Този адрес е само за Африканистика. Степените „Европейски съюз и европейска интеграция“ и „Културни връзки и геополитика на Европейския съюз“ не се публикуват тук.",
   },
   en: {
     langName: "English",
@@ -173,6 +171,7 @@ export const COPY = {
     brand: "African Studies",
     brandEn: "Африканистика",
     menu: "Menu",
+    moreLabel: "More",
     close: "Close",
     nav: [
       ["/", "Home"],
@@ -188,16 +187,14 @@ export const COPY = {
       ["/kariera", "Careers"],
       ["/mosaic", "African Mosaic"],
     ],
-    disclaimer: "This site presents only the BA in African Studies at FKNF. Admissions, fees and curricula are set by Sofia University — always check the official pages.",
-    separate: "The European Union programmes are a different website",
-    separateHref: "https://euei.clgeu.africanstudies.eu/en/",
+    disclaimer: "This site presents the BA in African Studies in the Faculty of Classical and Modern Philology. Admissions, fees and curricula are set by Sofia University — always check the official pages.",
     address: "15 Tsar Osvoboditel Blvd, Sofia 1504",
     email: "african.studies@fcml.uni-sofia.bg",
-    homeKicker: "Bachelor · FKNF · since 2017/2018",
+    homeKicker: "Bachelor · Faculty of Classical and Modern Philology · since 2017/2018",
     homeTitle: "African Studies",
     homeLead: "The only bachelor’s degree of its kind in Bulgaria: a full philological cycle with English as the first language and French or Portuguese as the second, together with African languages, literatures and societies.",
     free: "Tuition-free for Bulgarian and EU citizens",
-    freeBody: "For the students it is intended for — Bulgarian and EU citizens — the BA is tuition-free, as stated by the programme. Fees for applicants from outside the EU are published by Sofia University.",
+    freeBody: "For Bulgarian and EU citizens the BA is tuition-free, as the programme itself states. Sofia University publishes the fees for applicants from outside the EU.",
     facts: [
       ["Degree", "Bachelor"],
       ["Length", "8 semesters"],
@@ -205,7 +202,7 @@ export const COPY = {
       ["City", "Sofia"],
     ],
     whoTitle: "Who it is for",
-    whoBody: "For students who want a serious philological education and a grounded understanding of the linguistic, literary, cultural, historical and socio-economic diversity of Africa. Teaching is at FKNF, in the Department of African and Indo-Pacific Studies.",
+    whoBody: "For students who want a serious philological education and a grounded understanding of the linguistic, literary, cultural, historical and socio-economic diversity of Africa. Teaching is in the Faculty of Classical and Modern Philology, Department of African and Indo-Pacific Studies.",
     strandsTitle: "Three strands",
     strands: [
       ["01", "Languages", "English to CEFR B2–C1; French or Portuguese as the second language; one or two African languages — Swahili, Malagasy, Afrikaans. Arabic and Hindi are among the electives."],
@@ -218,7 +215,6 @@ export const COPY = {
     nowBody: "Winter semester 2026–2027. The weekly timetable covers years 1, 2, 3 and 4. The first-floor plan of the Rectorate is on its own page — “You are here” is a wayfinding mark on the drawing, not the programme office.",
     ctaSchedule: "Timetable by year",
     ctaMap: "Rectorate plan",
-    notEu: "This address is only for African Studies. The degrees in European Union and European Integration, and in Cultural Liaisons and Geopolitics of the European Union, are not published here.",
   },
 };
 
@@ -227,23 +223,23 @@ export const PAGES = {
     bg: {
       kicker: "Специалността",
       title: "Филология, насочена към Африка",
-      lead: "Африканистика е бакалавърска програма на ФКНФ — не отделен институт и не генерален курс по area studies, а филологическо обучение с езици, литератури, култури и общества на континента.",
+      lead: "Африканистика е бакалавърска програма на Факултета по класически и нови филологии — филологическо обучение с езици, литератури, култури и общества на континента.",
       blocks: [
         ["Какво е това", "Обучението е ориентирано към широка общообразователна подготовка по базисни лингвистични, литературоведски и културологични дисциплини — и към специализирана работа с англофонски, франкофонски и лузофонски литератури, лингвистика и превод. Това е единствената програма в България с пълен цикъл по английски като първи чужд език и френски или португалски като втори, съчетан с африкански езици. Започна през учебната 2017/2018 година."],
         ["Как е организирана", "Осем семестъра; дисциплините са задължителни, избираеми и факултативни. Уводните курсове по езикознание и литературознание задават филологическата рамка. Ядрото през първите пет семестъра се преподава на английски. Три модула — Англофонска, Франкофонска и Лузофонска Африка — се въвеждат от шести семестър и продължават до осми. Модулните курсове са на съответния език."],
         ["Квалификация", "Бакалавърска степен се получава след успешно полагане на държавен изпит. Професионалната квалификация е филолог африканист; при избран педагогически модул — и учител по английски и френски, или по английски и португалски. Езиковата компетентност, към която е насочена програмата, е B2–C1 по Общата европейска езикова рамка."],
-        ["Мобилност", "Студентите могат да участват в обмен с африкански университети, с които Софийският университет има споразумения. Партньори на програмата, посочени от нея, са Phoenix Perpeticum, Квадрат 500 и Дипломатическият институт."],
+        ["Мобилност", "Студентите могат да участват в обмен с африкански университети, с които Софийският университет има споразумения. Партньори, посочени от програмата, са Phoenix Perpeticum, Квадрат 500 и Дипломатическият институт."],
       ],
     },
     en: {
       kicker: "The degree",
       title: "A philology aimed at Africa",
-      lead: "African Studies is a bachelor’s programme at FKNF — not a separate institute and not a general area-studies course, but a philological education in the languages, literatures, cultures and societies of the continent.",
+      lead: "African Studies is a bachelor’s programme in the Faculty of Classical and Modern Philology — a philological education in the languages, literatures, cultures and societies of the continent.",
       blocks: [
         ["What it is", "The degree combines a broad foundation in linguistics, literary studies and cultural studies with specialised work on Anglophone, Francophone and Lusophone literatures, linguistics and translation. It is the only programme in Bulgaria with a full cycle of English as the first foreign language and French or Portuguese as the second, together with African languages. It began in the 2017/2018 academic year."],
         ["How it is organised", "Eight semesters; courses are compulsory, elective and optional. Introductory linguistics and literary theory set the philological frame. The core of the first five semesters is taught in English. Three modules — Anglophone, Francophone and Lusophone Africa — run from the sixth semester through the eighth. Module courses are in the language of the track."],
         ["Qualification", "The bachelor’s degree is awarded after a successful state examination. The professional qualification is philologist in African studies; with the pedagogical module, also teacher of English and French, or of English and Portuguese. The language competence the programme aims at is CEFR B2–C1."],
-        ["Mobility", "Students may join exchanges with African universities that have agreements with Sofia University. Partners named by the programme are Phoenix Perpeticum, Kvadrat 500 and the Diplomatic Institute."],
+        ["Mobility", "Students may join exchanges with African universities that have agreements with Sofia University. The programme names Phoenix Perpeticum, Kvadrat 500 and the Diplomatic Institute as partners."],
       ],
     },
   },
@@ -326,16 +322,16 @@ export const PAGES = {
 };
 
 export const TEAM = [
-  { initials: "ГРС", name: { bg: "Доц. д-р Галина Русева-Соколова", en: "Assoc. Prof. Dr Galina Ruseva-Sokolova" }, role: { bg: "Ръководител на катедрата", en: "Head of department" }, bio: { bg: "Специалист по предмодерна литература на Северна Индия. Научните ѝ интереси обхващат културните контакти между Европа и Индия, индуизма в съпоставителна перспектива и религиозната антропология.", en: "A specialist in premodern North Indian literature and culture. Her research includes India–Europe cross-cultural studies, Hinduism in a comparative perspective, and religious anthropology." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=95857e95-1027-4b51-8ee8-089321626f72", hours: { bg: "Приемно време: сряда, 12:00–14:00, онлайн.", en: "Office hours: Wednesday, 12:00–14:00, online." }, mail: "g.sokolova@uni-sofia.bg" },
-  { initials: "ГЖ", name: { bg: "Доц. д-р Георги Жечев", en: "Assoc. Prof. Dr Gueorgui Jetchev" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Фонетика и фонология на френския език; романски и славянски фонологични процеси; многоезичие и франкофония в Югоизточна Европа. Ръководи магистърската програма „Франкофония, многоезичие и интеркултурна медиация“.", en: "French phonetics and phonology; Romance and Slavic phonological processes; multilingualism and francophonie in South-East Europe. Directs the master’s programme Francophonie, Plurilingualism and Intercultural Mediation." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=2c251f98-76f9-48cf-aec8-9daec58d1205" },
-  { initials: "ПХ", name: { bg: "Гл. ас. д-р Пенка Христова", en: "Chief Asst. Prof. Dr Penka Hristova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Социолингвистика на Африка; аспекти на африканистиката; практическа синтактика; академичен английски; езикова политика; английският като лингва франка в Африка; християнството в съвременна Африка.", en: "Sociolinguistics of Africa; aspects of African studies; practical syntax; academic English; language policy; English as a lingua franca in Africa; Christianity in contemporary Africa." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=4357654f-dd25-43e9-99f9-fc22b7685439" },
-  { initials: "МП", name: { bg: "Гл. ас. д-р Марина Полякова", en: "Chief Asst. Prof. Dr Marina Polyakova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Английски, френски, литература, медии, комуникации и социални изследвания на пола. Афро-диаспорни, постколониални и деколониални изследвания; модернизъм и постмодернизъм; автобиография; етнически литератури и женско писане.", en: "English, French, literature, media, communications and gender studies. Afro-diasporic, postcolonial and decolonial studies; modernism and postmodernism; autobiography; ethnic literatures and women’s writing." } },
-  { initials: "СП", name: { bg: "Гл. ас. д-р Стилияна Петкова", en: "Chief Asst. Prof. Dr Stiliyana Petkova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Франкофонски африкански литератури; превод от френски.", en: "Francophone African literatures; translation from French." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=67fc1f76-ff41-4059-9590-608a0ee31bd3" },
-  { initials: "ММ", name: { bg: "Гл. ас. д-р Мартин Миланов", en: "Chief Asst. Prof. Dr Martin Milanov" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Външна политика на ЕС и Китай; международни организации и многостранна дипломация; геополитика в XXI век.", en: "EU and China foreign policy; international organisations and multilateral diplomacy; geopolitics in the 21st century." } },
-  { initials: "АЕ", name: { bg: "Д-р Александър Елизариев", en: "Dr Aleksandar Elizarev" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Суахили I–IV, основен акцент за тази програма; диалог Африка–Азия. В по-широк катедрен контекст работи и върху хинди, пенджаби и сикхизъм.", en: "Swahili I–IV, the primary teaching for this BA; the Africa–Asia dialogue. In the wider department he also works on Hindi, Punjabi and Sikhism." } },
-  { initials: "ДГ", name: { bg: "Дениза Георгиева", en: "Deniza Georgieva" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Психология на миграцията (Африка–Европа).", en: "Psychology of migration (Africa–Europe)." } },
-  { initials: "ДП", name: { bg: "Деян Петров", en: "Deyan Petrov" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Музикант, социален изследовател и преподавател. Антропология на африканските изкуства, митологии и култури. Работи върху социокултурното значение на африканските ритми като форма на език.", en: "Musician, social researcher and lecturer. Anthropology of African arts, mythologies and cultures, with a focus on African rhythms as a form of language." } },
-  { initials: "ДХ", name: { bg: "Десислава Христова", en: "Dessislava Hristova" }, role: { bg: "Инспектор учебна дейност", en: "Academic inspector" }, bio: { bg: "Учебна администрация на програмата.", en: "Academic administration of the programme." } },
+  { initials: "ГРС", latin: "GRS", name: { bg: "Доц. д-р Галина Русева-Соколова", en: "Assoc. Prof. Dr Galina Ruseva-Sokolova" }, role: { bg: "Ръководител на катедрата", en: "Head of department" }, bio: { bg: "Специалист по предмодерна литература на Северна Индия. Научните ѝ интереси обхващат културните контакти между Европа и Индия, индуизма в съпоставителна перспектива и религиозната антропология.", en: "A specialist in premodern North Indian literature and culture. Her research includes India–Europe cross-cultural studies, Hinduism in a comparative perspective, and religious anthropology." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=95857e95-1027-4b51-8ee8-089321626f72", hours: { bg: "Приемно време: сряда, 12:00–14:00, онлайн.", en: "Office hours: Wednesday, 12:00–14:00, online." }, mail: "g.sokolova@uni-sofia.bg" },
+  { initials: "ГЖ", latin: "GJ", name: { bg: "Доц. д-р Георги Жечев", en: "Assoc. Prof. Dr Gueorgui Jetchev" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Фонетика и фонология на френския език; романски и славянски фонологични процеси; многоезичие и франкофония в Югоизточна Европа. Ръководи магистърската програма „Франкофония, многоезичие и интеркултурна медиация“.", en: "French phonetics and phonology; Romance and Slavic phonological processes; multilingualism and francophonie in South-East Europe. Directs the master’s programme Francophonie, Plurilingualism and Intercultural Mediation." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=2c251f98-76f9-48cf-aec8-9daec58d1205" },
+  { initials: "ПХ", latin: "PH", name: { bg: "Гл. ас. д-р Пенка Христова", en: "Chief Asst. Prof. Dr Penka Hristova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Социолингвистика на Африка; аспекти на африканистиката; практическа синтактика; академичен английски; езикова политика; английският като лингва франка в Африка; християнството в съвременна Африка.", en: "Sociolinguistics of Africa; aspects of African studies; practical syntax; academic English; language policy; English as a lingua franca in Africa; Christianity in contemporary Africa." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=4357654f-dd25-43e9-99f9-fc22b7685439" },
+  { initials: "МП", latin: "MP", name: { bg: "Гл. ас. д-р Марина Полякова", en: "Chief Asst. Prof. Dr Marina Polyakova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Английски, френски, литература, медии, комуникации и социални изследвания на пола. Афро-диаспорни, постколониални и деколониални изследвания; модернизъм и постмодернизъм; автобиография; етнически литератури и женско писане.", en: "English, French, literature, media, communications and gender studies. Afro-diasporic, postcolonial and decolonial studies; modernism and postmodernism; autobiography; ethnic literatures and women’s writing." } },
+  { initials: "СП", latin: "SP", name: { bg: "Гл. ас. д-р Стилияна Петкова", en: "Chief Asst. Prof. Dr Stiliyana Petkova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Франкофонски африкански литератури; превод от френски.", en: "Francophone African literatures; translation from French." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=67fc1f76-ff41-4059-9590-608a0ee31bd3" },
+  { initials: "ММ", latin: "MM", name: { bg: "Гл. ас. д-р Мартин Миланов", en: "Chief Asst. Prof. Dr Martin Milanov" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Външна политика на ЕС и Китай; международни организации и многостранна дипломация; геополитика в XXI век.", en: "EU and China foreign policy; international organisations and multilateral diplomacy; geopolitics in the 21st century." } },
+  { initials: "АЕ", latin: "AE", name: { bg: "Д-р Александър Елизариев", en: "Dr Aleksandar Elizarev" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Суахили I–IV, основен акцент за тази програма; диалог Африка–Азия. В по-широк катедрен контекст работи и върху хинди, пенджаби и сикхизъм.", en: "Swahili I–IV, the primary teaching for this BA; the Africa–Asia dialogue. In the wider department he also works on Hindi, Punjabi and Sikhism." } },
+  { initials: "ДГ", latin: "DG", name: { bg: "Дениза Георгиева", en: "Deniza Georgieva" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Психология на миграцията (Африка–Европа).", en: "Psychology of migration (Africa–Europe)." } },
+  { initials: "ДП", latin: "DP", name: { bg: "Деян Петров", en: "Deyan Petrov" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Музикант, социален изследовател и преподавател. Антропология на африканските изкуства, митологии и култури. Работи върху социокултурното значение на африканските ритми като форма на език.", en: "Musician, social researcher and lecturer. Anthropology of African arts, mythologies and cultures, with a focus on African rhythms as a form of language." } },
+  { initials: "ДХ", latin: "DH", name: { bg: "Десислава Христова", en: "Dessislava Hristova" }, role: { bg: "Инспектор учебна дейност", en: "Academic inspector" }, bio: { bg: "Учебна администрация на програмата.", en: "Academic administration of the programme." } },
 ];
 
 export const COUNCIL = [
@@ -360,7 +356,13 @@ export const LINKS = {
   international: "https://www.uni-sofia.bg/index.php/eng/admission/international_students",
   nonEu: "https://www.uni-sofia.bg/index.php/eng/admission/international_students/application_procedure/applicants_from_non_eu_member_countries/application_and_enrollment",
   mosaicNews: "https://www.uni-sofia.bg/index.php/bul/universitet_t/fakulteti/fakultet_po_klasicheski_i_novi_filologii/novini/p_rvi_broj_na_spisanie_african_mosaic",
-  sister: "https://seas.africanstudies.eu/",
+};
+
+export const WIKI = {
+  bg: "https://bg.wikipedia.org/wiki/%D0%90%D1%84%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0",
+  en: "https://en.wikipedia.org/wiki/African_studies",
+  fr: "https://fr.wikipedia.org/wiki/Africanisme_(sciences_humaines_et_naturelles)",
+  de: "https://de.wikipedia.org/wiki/Afrikanistik",
 };
 
 export const SOCIAL = [
@@ -368,7 +370,7 @@ export const SOCIAL = [
   { label: "YouTube", href: "https://www.youtube.com/@africanstudiesSU" },
   { label: "Instagram", href: "https://www.instagram.com/africastudiessu1324" },
   { label: "LinkedIn", href: "https://www.linkedin.com/company/144598947/" },
-  { label: "Wikipedia", href: "https://bg.wikipedia.org/wiki/%D0%90%D1%84%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0" },
+  { label: "Wikipedia", href: WIKI.bg, wiki: true },
 ];
 
 export function pick(lang, pair) {
