@@ -13,7 +13,11 @@
    "стая 12",
    "room 12",
    "стая12",
-   "room12"
+   "room12",
+   "Salle 12",
+   "Raum 12",
+   "salle 12",
+   "raum 12"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -38,7 +42,11 @@
     63.5,
     60.5
    ]
-  ]
+  ],
+  "nameFr": "Salle 12",
+  "nameDe": "Raum 12",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-13",
@@ -54,7 +62,11 @@
    "стая 13",
    "room 13",
    "стая13",
-   "room13"
+   "room13",
+   "Salle 13",
+   "Raum 13",
+   "salle 13",
+   "raum 13"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -79,7 +91,11 @@
     65.1,
     58.7
    ]
-  ]
+  ],
+  "nameFr": "Salle 13",
+  "nameDe": "Raum 13",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-14",
@@ -95,7 +111,11 @@
    "стая 14",
    "room 14",
    "стая14",
-   "room14"
+   "room14",
+   "Salle 14",
+   "Raum 14",
+   "salle 14",
+   "raum 14"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -120,7 +140,11 @@
     67.1,
     56.1
    ]
-  ]
+  ],
+  "nameFr": "Salle 14",
+  "nameDe": "Raum 14",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-15",
@@ -136,7 +160,11 @@
    "стая 15",
    "room 15",
    "стая15",
-   "room15"
+   "room15",
+   "Salle 15",
+   "Raum 15",
+   "salle 15",
+   "raum 15"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -161,7 +189,11 @@
     68.4,
     53.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 15",
+  "nameDe": "Raum 15",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-15a",
@@ -177,7 +209,11 @@
    "стая 15a",
    "room 15a",
    "стая15a",
-   "room15a"
+   "room15a",
+   "Salle 15a",
+   "Raum 15a",
+   "salle 15a",
+   "raum 15a"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -185,7 +221,11 @@
    69.7,
    49.3
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 15a",
+  "nameDe": "Raum 15a",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-16",
@@ -201,7 +241,11 @@
    "стая 16",
    "room 16",
    "стая16",
-   "room16"
+   "room16",
+   "Salle 16",
+   "Raum 16",
+   "salle 16",
+   "raum 16"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -226,7 +270,11 @@
     71.3,
     48.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 16",
+  "nameDe": "Raum 16",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-17",
@@ -242,7 +290,11 @@
    "стая 17",
    "room 17",
    "стая17",
-   "room17"
+   "room17",
+   "Salle 17",
+   "Raum 17",
+   "salle 17",
+   "raum 17"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -267,7 +319,11 @@
     72.5,
     46.5
    ]
-  ]
+  ],
+  "nameFr": "Salle 17",
+  "nameDe": "Raum 17",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-18",
@@ -283,7 +339,11 @@
    "стая 18",
    "room 18",
    "стая18",
-   "room18"
+   "room18",
+   "Salle 18",
+   "Raum 18",
+   "salle 18",
+   "raum 18"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -308,7 +368,11 @@
     73.6,
     44.0
    ]
-  ]
+  ],
+  "nameFr": "Salle 18",
+  "nameDe": "Raum 18",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-19",
@@ -324,7 +388,11 @@
    "стая 19",
    "room 19",
    "стая19",
-   "room19"
+   "room19",
+   "Salle 19",
+   "Raum 19",
+   "salle 19",
+   "raum 19"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -349,7 +417,11 @@
     74.6,
     41.4
    ]
-  ]
+  ],
+  "nameFr": "Salle 19",
+  "nameDe": "Raum 19",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-20",
@@ -365,7 +437,11 @@
    "стая 20",
    "room 20",
    "стая20",
-   "room20"
+   "room20",
+   "Salle 20",
+   "Raum 20",
+   "salle 20",
+   "raum 20"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -390,7 +466,11 @@
     75.0,
     38.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 20",
+  "nameDe": "Raum 20",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-5",
@@ -406,7 +486,11 @@
    "стая 5",
    "room 5",
    "стая5",
-   "room5"
+   "room5",
+   "Salle 5",
+   "Raum 5",
+   "salle 5",
+   "raum 5"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -431,7 +515,11 @@
     80.8,
     41.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 5",
+  "nameDe": "Raum 5",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-6",
@@ -447,7 +535,11 @@
    "стая 6",
    "room 6",
    "стая6",
-   "room6"
+   "room6",
+   "Salle 6",
+   "Raum 6",
+   "salle 6",
+   "raum 6"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -472,7 +564,11 @@
     79.7,
     44.0
    ]
-  ]
+  ],
+  "nameFr": "Salle 6",
+  "nameDe": "Raum 6",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-7",
@@ -488,7 +584,11 @@
    "стая 7",
    "room 7",
    "стая7",
-   "room7"
+   "room7",
+   "Salle 7",
+   "Raum 7",
+   "salle 7",
+   "raum 7"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -513,7 +613,11 @@
     78.5,
     46.5
    ]
-  ]
+  ],
+  "nameFr": "Salle 7",
+  "nameDe": "Raum 7",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-8",
@@ -529,7 +633,11 @@
    "стая 8",
    "room 8",
    "стая8",
-   "room8"
+   "room8",
+   "Salle 8",
+   "Raum 8",
+   "salle 8",
+   "raum 8"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -554,7 +662,11 @@
     77.1,
     48.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 8",
+  "nameDe": "Raum 8",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-9",
@@ -570,7 +682,11 @@
    "стая 9",
    "room 9",
    "стая9",
-   "room9"
+   "room9",
+   "Salle 9",
+   "Raum 9",
+   "salle 9",
+   "raum 9"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -595,7 +711,11 @@
     76.0,
     51.2
    ]
-  ]
+  ],
+  "nameFr": "Salle 9",
+  "nameDe": "Raum 9",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-11",
@@ -611,7 +731,11 @@
    "стая 11",
    "room 11",
    "стая11",
-   "room11"
+   "room11",
+   "Salle 11",
+   "Raum 11",
+   "salle 11",
+   "raum 11"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -636,7 +760,11 @@
     66.6,
     66.0
    ]
-  ]
+  ],
+  "nameFr": "Salle 11",
+  "nameDe": "Raum 11",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-11a",
@@ -652,7 +780,11 @@
    "стая 11a",
    "room 11a",
    "стая11a",
-   "room11a"
+   "room11a",
+   "Salle 11a",
+   "Raum 11a",
+   "salle 11a",
+   "raum 11a"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -677,7 +809,11 @@
     68.2,
     65.0
    ]
-  ]
+  ],
+  "nameFr": "Salle 11a",
+  "nameDe": "Raum 11a",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-21",
@@ -693,7 +829,11 @@
    "стая 21",
    "room 21",
    "стая21",
-   "room21"
+   "room21",
+   "Salle 21",
+   "Raum 21",
+   "salle 21",
+   "raum 21"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -718,7 +858,11 @@
     72.6,
     31.2
    ]
-  ]
+  ],
+  "nameFr": "Salle 21",
+  "nameDe": "Raum 21",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-21a",
@@ -734,7 +878,11 @@
    "стая 21a",
    "room 21a",
    "стая21a",
-   "room21a"
+   "room21a",
+   "Salle 21a",
+   "Raum 21a",
+   "salle 21a",
+   "raum 21a"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -759,7 +907,11 @@
     69.2,
     29.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 21a",
+  "nameDe": "Raum 21a",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-22",
@@ -775,7 +927,11 @@
    "стая 22",
    "room 22",
    "стая22",
-   "room22"
+   "room22",
+   "Salle 22",
+   "Raum 22",
+   "salle 22",
+   "raum 22"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -800,7 +956,11 @@
     68.2,
     24.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 22",
+  "nameDe": "Raum 22",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-23",
@@ -816,7 +976,11 @@
    "стая 23",
    "room 23",
    "стая23",
-   "room23"
+   "room23",
+   "Salle 23",
+   "Raum 23",
+   "salle 23",
+   "raum 23"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -824,7 +988,11 @@
    75.8,
    19.5
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 23",
+  "nameDe": "Raum 23",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-24",
@@ -840,7 +1008,11 @@
    "стая 24",
    "room 24",
    "стая24",
-   "room24"
+   "room24",
+   "Salle 24",
+   "Raum 24",
+   "salle 24",
+   "raum 24"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -865,7 +1037,11 @@
     78.9,
     23.1
    ]
-  ]
+  ],
+  "nameFr": "Salle 24",
+  "nameDe": "Raum 24",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-112",
@@ -883,7 +1059,11 @@
    "стая112",
    "room112",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 112",
+   "Raum 112",
+   "salle 112",
+   "raum 112"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -908,7 +1088,11 @@
     52.8,
     48.7
    ]
-  ]
+  ],
+  "nameFr": "Salle 112",
+  "nameDe": "Raum 112",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-113",
@@ -926,7 +1110,11 @@
    "стая113",
    "room113",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 113",
+   "Raum 113",
+   "salle 113",
+   "raum 113"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -934,7 +1122,11 @@
    51.5,
    41.4
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 113",
+  "nameDe": "Raum 113",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-114",
@@ -952,7 +1144,11 @@
    "стая114",
    "room114",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 114",
+   "Raum 114",
+   "salle 114",
+   "raum 114"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -977,7 +1173,11 @@
     47.2,
     44.0
    ]
-  ]
+  ],
+  "nameFr": "Salle 114",
+  "nameDe": "Raum 114",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-115",
@@ -995,7 +1195,11 @@
    "стая115",
    "room115",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 115",
+   "Raum 115",
+   "salle 115",
+   "raum 115"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1020,7 +1224,11 @@
     45.3,
     45.2
    ]
-  ]
+  ],
+  "nameFr": "Salle 115",
+  "nameDe": "Raum 115",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-116",
@@ -1038,7 +1246,11 @@
    "стая116",
    "room116",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 116",
+   "Raum 116",
+   "salle 116",
+   "raum 116"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1063,7 +1275,11 @@
     43.0,
     46.4
    ]
-  ]
+  ],
+  "nameFr": "Salle 116",
+  "nameDe": "Raum 116",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-117",
@@ -1081,7 +1297,11 @@
    "стая117",
    "room117",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 117",
+   "Raum 117",
+   "salle 117",
+   "raum 117"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1089,7 +1309,11 @@
    42.4,
    45.6
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 117",
+  "nameDe": "Raum 117",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-118",
@@ -1107,7 +1331,11 @@
    "стая118",
    "room118",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 118",
+   "Raum 118",
+   "salle 118",
+   "raum 118"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1115,7 +1343,11 @@
    40.6,
    46.9
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 118",
+  "nameDe": "Raum 118",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-119",
@@ -1133,7 +1365,11 @@
    "стая119",
    "room119",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 119",
+   "Raum 119",
+   "salle 119",
+   "raum 119"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1158,7 +1394,11 @@
     37.3,
     49.1
    ]
-  ]
+  ],
+  "nameFr": "Salle 119",
+  "nameDe": "Raum 119",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-120",
@@ -1176,7 +1416,11 @@
    "стая120",
    "room120",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 120",
+   "Raum 120",
+   "salle 120",
+   "raum 120"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1201,7 +1445,11 @@
     38.8,
     57.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 120",
+  "nameDe": "Raum 120",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-120a",
@@ -1219,7 +1467,11 @@
    "стая120a",
    "room120a",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 120a",
+   "Raum 120a",
+   "salle 120a",
+   "raum 120a"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1227,7 +1479,11 @@
    40.3,
    58.5
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 120a",
+  "nameDe": "Raum 120a",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-121",
@@ -1245,7 +1501,11 @@
    "стая121",
    "room121",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 121",
+   "Raum 121",
+   "salle 121",
+   "raum 121"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1270,7 +1530,11 @@
     41.5,
     74.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 121",
+  "nameDe": "Raum 121",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-121a",
@@ -1288,7 +1552,11 @@
    "стая121a",
    "room121a",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 121a",
+   "Raum 121a",
+   "salle 121a",
+   "raum 121a"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1296,7 +1564,11 @@
    41.5,
    66.8
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 121a",
+  "nameDe": "Raum 121a",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-111a",
@@ -1314,7 +1586,11 @@
    "стая111a",
    "room111a",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 111a",
+   "Raum 111a",
+   "salle 111a",
+   "raum 111a"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1339,7 +1615,11 @@
     53.4,
     58.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 111a",
+  "nameDe": "Raum 111a",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-112a",
@@ -1357,7 +1637,11 @@
    "стая112a",
    "room112a",
    "деловодство",
-   "secretariat"
+   "secretariat",
+   "Salle 112a",
+   "Raum 112a",
+   "salle 112a",
+   "raum 112a"
   ],
   "noteBg": "Част от деловодството, първи етаж.",
   "noteEn": "Part of the secretariat, first floor.",
@@ -1365,7 +1649,11 @@
    55.2,
    49.4
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 112a",
+  "nameDe": "Raum 112a",
+  "noteFr": "Partie du secrétariat, premier étage.",
+  "noteDe": "Teil des Sekretariats, erster Stock."
  },
  {
   "id": "room-211",
@@ -1381,7 +1669,11 @@
    "стая 211",
    "room 211",
    "стая211",
-   "room211"
+   "room211",
+   "Salle 211",
+   "Raum 211",
+   "salle 211",
+   "raum 211"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1406,7 +1698,11 @@
     9.2,
     72.4
    ]
-  ]
+  ],
+  "nameFr": "Salle 211",
+  "nameDe": "Raum 211",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-212",
@@ -1422,7 +1718,11 @@
    "стая 212",
    "room 212",
    "стая212",
-   "room212"
+   "room212",
+   "Salle 212",
+   "Raum 212",
+   "salle 212",
+   "raum 212"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1430,7 +1730,11 @@
    8.8,
    65.5
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 212",
+  "nameDe": "Raum 212",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-213",
@@ -1446,7 +1750,11 @@
    "стая 213",
    "room 213",
    "стая213",
-   "room213"
+   "room213",
+   "Salle 213",
+   "Raum 213",
+   "salle 213",
+   "raum 213"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1454,7 +1762,11 @@
    9.0,
    56.8
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 213",
+  "nameDe": "Raum 213",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-214",
@@ -1476,7 +1788,11 @@
    "phd",
    "doctoral",
    "sector phd",
-   "сектор докторанти"
+   "сектор докторанти",
+   "Secteur des doctorants",
+   "Bereich für Doktoranden",
+   "secteur des doctorants",
+   "bereich für doktoranden"
   ],
   "noteBg": "Стая 214, първи етаж, северно крило.",
   "noteEn": "Room 214, first floor, north wing.",
@@ -1501,7 +1817,11 @@
     6.9,
     52.3
    ]
-  ]
+  ],
+  "nameFr": "Secteur des doctorants",
+  "nameDe": "Bereich für Doktoranden",
+  "noteFr": "Salle 214, premier étage, aile nord.",
+  "noteDe": "Raum 214, erster Stock, Nordflügel."
  },
  {
   "id": "room-215",
@@ -1517,7 +1837,11 @@
    "стая 215",
    "room 215",
    "стая215",
-   "room215"
+   "room215",
+   "Salle 215",
+   "Raum 215",
+   "salle 215",
+   "raum 215"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1542,7 +1866,11 @@
     6.9,
     49.1
    ]
-  ]
+  ],
+  "nameFr": "Salle 215",
+  "nameDe": "Raum 215",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-216",
@@ -1558,7 +1886,11 @@
    "стая 216",
    "room 216",
    "стая216",
-   "room216"
+   "room216",
+   "Salle 216",
+   "Raum 216",
+   "salle 216",
+   "raum 216"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1583,7 +1915,11 @@
     6.9,
     46.0
    ]
-  ]
+  ],
+  "nameFr": "Salle 216",
+  "nameDe": "Raum 216",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-217",
@@ -1599,7 +1935,11 @@
    "стая 217",
    "room 217",
    "стая217",
-   "room217"
+   "room217",
+   "Salle 217",
+   "Raum 217",
+   "salle 217",
+   "raum 217"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1624,7 +1964,11 @@
     6.9,
     42.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 217",
+  "nameDe": "Raum 217",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-218",
@@ -1640,7 +1984,11 @@
    "стая 218",
    "room 218",
    "стая218",
-   "room218"
+   "room218",
+   "Salle 218",
+   "Raum 218",
+   "salle 218",
+   "raum 218"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1648,7 +1996,11 @@
    8.8,
    36.4
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 218",
+  "nameDe": "Raum 218",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-219",
@@ -1664,7 +2016,11 @@
    "стая 219",
    "room 219",
    "стая219",
-   "room219"
+   "room219",
+   "Salle 219",
+   "Raum 219",
+   "salle 219",
+   "raum 219"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1672,7 +2028,11 @@
    8.8,
    30.7
   ],
-  "poly": null
+  "poly": null,
+  "nameFr": "Salle 219",
+  "nameDe": "Raum 219",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-220",
@@ -1688,7 +2048,11 @@
    "стая 220",
    "room 220",
    "стая220",
-   "room220"
+   "room220",
+   "Salle 220",
+   "Raum 220",
+   "salle 220",
+   "raum 220"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1713,7 +2077,11 @@
     6.9,
     28.1
    ]
-  ]
+  ],
+  "nameFr": "Salle 220",
+  "nameDe": "Raum 220",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-221",
@@ -1729,7 +2097,11 @@
    "стая 221",
    "room 221",
    "стая221",
-   "room221"
+   "room221",
+   "Salle 221",
+   "Raum 221",
+   "salle 221",
+   "raum 221"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1754,7 +2126,11 @@
     13.3,
     28.1
    ]
-  ]
+  ],
+  "nameFr": "Salle 221",
+  "nameDe": "Raum 221",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-222",
@@ -1770,7 +2146,11 @@
    "стая 222",
    "room 222",
    "стая222",
-   "room222"
+   "room222",
+   "Salle 222",
+   "Raum 222",
+   "salle 222",
+   "raum 222"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1795,7 +2175,11 @@
     13.3,
     39.7
    ]
-  ]
+  ],
+  "nameFr": "Salle 222",
+  "nameDe": "Raum 222",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-223",
@@ -1811,7 +2195,11 @@
    "стая 223",
    "room 223",
    "стая223",
-   "room223"
+   "room223",
+   "Salle 223",
+   "Raum 223",
+   "salle 223",
+   "raum 223"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1836,7 +2224,11 @@
     13.3,
     54.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 223",
+  "nameDe": "Raum 223",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-224",
@@ -1852,7 +2244,11 @@
    "стая 224",
    "room 224",
    "стая224",
-   "room224"
+   "room224",
+   "Salle 224",
+   "Raum 224",
+   "salle 224",
+   "raum 224"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1877,7 +2273,11 @@
     13.3,
     72.4
    ]
-  ]
+  ],
+  "nameFr": "Salle 224",
+  "nameDe": "Raum 224",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-225",
@@ -1893,7 +2293,11 @@
    "стая 225",
    "room 225",
    "стая225",
-   "room225"
+   "room225",
+   "Salle 225",
+   "Raum 225",
+   "salle 225",
+   "raum 225"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1918,7 +2322,11 @@
     16.6,
     77.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 225",
+  "nameDe": "Raum 225",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-226",
@@ -1934,7 +2342,11 @@
    "стая 226",
    "room 226",
    "стая226",
-   "room226"
+   "room226",
+   "Salle 226",
+   "Raum 226",
+   "salle 226",
+   "raum 226"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -1959,7 +2371,11 @@
     19.6,
     77.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 226",
+  "nameDe": "Raum 226",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-227",
@@ -1975,7 +2391,11 @@
    "стая 227",
    "room 227",
    "стая227",
-   "room227"
+   "room227",
+   "Salle 227",
+   "Raum 227",
+   "salle 227",
+   "raum 227"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2000,7 +2420,11 @@
     23.4,
     77.2
    ]
-  ]
+  ],
+  "nameFr": "Salle 227",
+  "nameDe": "Raum 227",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-228",
@@ -2016,7 +2440,11 @@
    "стая 228",
    "room 228",
    "стая228",
-   "room228"
+   "room228",
+   "Salle 228",
+   "Raum 228",
+   "salle 228",
+   "raum 228"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2041,7 +2469,11 @@
     25.5,
     77.2
    ]
-  ]
+  ],
+  "nameFr": "Salle 228",
+  "nameDe": "Raum 228",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-229",
@@ -2057,7 +2489,11 @@
    "стая 229",
    "room 229",
    "стая229",
-   "room229"
+   "room229",
+   "Salle 229",
+   "Raum 229",
+   "salle 229",
+   "raum 229"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2082,7 +2518,11 @@
     27.7,
     77.1
    ]
-  ]
+  ],
+  "nameFr": "Salle 229",
+  "nameDe": "Raum 229",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-230",
@@ -2098,7 +2538,11 @@
    "стая 230",
    "room 230",
    "стая230",
-   "room230"
+   "room230",
+   "Salle 230",
+   "Raum 230",
+   "salle 230",
+   "raum 230"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2123,7 +2567,11 @@
     29.8,
     74.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 230",
+  "nameDe": "Raum 230",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-231",
@@ -2139,7 +2587,11 @@
    "стая 231",
    "room 231",
    "стая231",
-   "room231"
+   "room231",
+   "Salle 231",
+   "Raum 231",
+   "salle 231",
+   "raum 231"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2164,7 +2616,11 @@
     31.8,
     74.6
    ]
-  ]
+  ],
+  "nameFr": "Salle 231",
+  "nameDe": "Raum 231",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-232",
@@ -2180,7 +2636,11 @@
    "стая 232",
    "room 232",
    "стая232",
-   "room232"
+   "room232",
+   "Salle 232",
+   "Raum 232",
+   "salle 232",
+   "raum 232"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2205,7 +2665,11 @@
     33.8,
     74.6
    ]
-  ]
+  ],
+  "nameFr": "Salle 232",
+  "nameDe": "Raum 232",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-233",
@@ -2221,7 +2685,11 @@
    "стая 233",
    "room 233",
    "стая233",
-   "room233"
+   "room233",
+   "Salle 233",
+   "Raum 233",
+   "salle 233",
+   "raum 233"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2246,7 +2714,11 @@
     36.0,
     74.6
    ]
-  ]
+  ],
+  "nameFr": "Salle 233",
+  "nameDe": "Raum 233",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-234",
@@ -2262,7 +2734,11 @@
    "стая 234",
    "room 234",
    "стая234",
-   "room234"
+   "room234",
+   "Salle 234",
+   "Raum 234",
+   "salle 234",
+   "raum 234"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2287,7 +2763,11 @@
     38.5,
     76.6
    ]
-  ]
+  ],
+  "nameFr": "Salle 234",
+  "nameDe": "Raum 234",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-236",
@@ -2303,7 +2783,11 @@
    "стая 236",
    "room 236",
    "стая236",
-   "room236"
+   "room236",
+   "Salle 236",
+   "Raum 236",
+   "salle 236",
+   "raum 236"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2328,7 +2812,11 @@
     29.8,
     85.8
    ]
-  ]
+  ],
+  "nameFr": "Salle 236",
+  "nameDe": "Raum 236",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-237",
@@ -2344,7 +2832,11 @@
    "стая 237",
    "room 237",
    "стая237",
-   "room237"
+   "room237",
+   "Salle 237",
+   "Raum 237",
+   "salle 237",
+   "raum 237"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2369,7 +2861,11 @@
     27.7,
     85.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 237",
+  "nameDe": "Raum 237",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-238",
@@ -2385,7 +2881,11 @@
    "стая 238",
    "room 238",
    "стая238",
-   "room238"
+   "room238",
+   "Salle 238",
+   "Raum 238",
+   "salle 238",
+   "raum 238"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2410,7 +2910,11 @@
     23.5,
     85.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 238",
+  "nameDe": "Raum 238",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-239",
@@ -2426,7 +2930,11 @@
    "стая 239",
    "room 239",
    "стая239",
-   "room239"
+   "room239",
+   "Salle 239",
+   "Raum 239",
+   "salle 239",
+   "raum 239"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2451,7 +2959,11 @@
     21.3,
     85.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 239",
+  "nameDe": "Raum 239",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "room-240",
@@ -2467,7 +2979,11 @@
    "стая 240",
    "room 240",
    "стая240",
-   "room240"
+   "room240",
+   "Salle 240",
+   "Raum 240",
+   "salle 240",
+   "raum 240"
   ],
   "noteBg": null,
   "noteEn": null,
@@ -2492,7 +3008,11 @@
     16.6,
     85.9
    ]
-  ]
+  ],
+  "nameFr": "Salle 240",
+  "nameDe": "Raum 240",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "hall-1",
@@ -2506,7 +3026,11 @@
    "зала1",
    "hall 1",
    "hall1",
-   "orange hall"
+   "orange hall",
+   "Salle 1",
+   "Saal 1",
+   "salle 1",
+   "saal 1"
   ],
   "noteBg": "Оранжевата зала на първия етаж, южно крило.",
   "noteEn": "The orange hall on the first floor, south wing.",
@@ -2533,7 +3057,11 @@
    ]
   ],
   "onPlan": true,
-  "floor": 1
+  "floor": 1,
+  "nameFr": "Salle 1",
+  "nameDe": "Saal 1",
+  "noteFr": "La salle orange du premier étage, aile sud.",
+  "noteDe": "Der orangefarbene Saal im ersten Stock, Südflügel."
  },
  {
   "id": "hall-2",
@@ -2547,7 +3075,11 @@
    "зала2",
    "hall 2",
    "hall2",
-   "green hall"
+   "green hall",
+   "Salle 2",
+   "Saal 2",
+   "salle 2",
+   "saal 2"
   ],
   "noteBg": "Зелената зала на първия етаж, до северното крило.",
   "noteEn": "The green hall on the first floor, beside the north wing.",
@@ -2574,7 +3106,11 @@
    ]
   ],
   "onPlan": true,
-  "floor": 1
+  "floor": 1,
+  "nameFr": "Salle 2",
+  "nameDe": "Saal 2",
+  "noteFr": "La salle verte du premier étage, près de l’aile nord.",
+  "noteDe": "Der grüne Saal im ersten Stock, neben dem Nordflügel."
  },
  {
   "id": "aula",
@@ -2586,7 +3122,8 @@
    "аула",
    "aula",
    "зала аула",
-   "ceremonial hall"
+   "ceremonial hall",
+   "Aula"
   ],
   "noteBg": "От първия етаж се качва по стълбата с надпис „нагоре към зала АУЛА“.",
   "noteEn": "From this floor, take the stair marked “up to the AULA”.",
@@ -2597,7 +3134,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Aula",
+  "nameDe": "Aula",
+  "noteFr": "Depuis cet étage, prenez l’escalier indiqué « vers l’AULA ».",
+  "noteDe": "Von diesem Stockwerk die Treppe mit dem Hinweis „hinauf zur AULA“ nehmen."
  },
  {
   "id": "secretariat",
@@ -2608,7 +3149,11 @@
   "aliases": [
    "деловодство",
    "secretariat",
-   "дела"
+   "дела",
+   "Secrétariat",
+   "Sekretariat",
+   "secrétariat",
+   "sekretariat"
   ],
   "noteBg": "Центърът на сградата. Стаи 112–121 са към деловодството.",
   "noteEn": "Centre of the building. Rooms 112–121 belong to the secretariat.",
@@ -2619,7 +3164,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Secrétariat",
+  "nameDe": "Sekretariat",
+  "noteFr": "Centre du bâtiment. Les salles 112–121 appartiennent au secrétariat.",
+  "noteDe": "Mitte des Gebäudes. Die Räume 112–121 gehören zum Sekretariat."
  },
  {
   "id": "library",
@@ -2631,7 +3180,11 @@
    "библиотека",
    "library",
    "university library",
-   "университетска библиотека"
+   "университетска библиотека",
+   "Bibliothèque universitaire",
+   "Universitätsbibliothek",
+   "bibliothèque universitaire",
+   "universitätsbibliothek"
   ],
   "noteBg": "Отделна сграда до ректората, показана в горната част на плана.",
   "noteEn": "A separate building next to the rectorate, drawn at the top of the plan.",
@@ -2642,7 +3195,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Bibliothèque universitaire",
+  "nameDe": "Universitätsbibliothek",
+  "noteFr": "Bâtiment distinct à côté du rectorat, dessiné en haut du plan.",
+  "noteDe": "Eigenes Gebäude neben dem Rektorat, oben auf dem Plan eingezeichnet."
  },
  {
   "id": "coffee",
@@ -2656,7 +3213,9 @@
    "coffee",
    "coffee shop",
    "cofee",
-   "cofee shop"
+   "cofee shop",
+   "Café",
+   "café"
   ],
   "point": [
    59.6,
@@ -2667,7 +3226,11 @@
   "poly": null,
   "code": null,
   "noteBg": null,
-  "noteEn": null
+  "noteEn": null,
+  "nameFr": "Café",
+  "nameDe": "Café",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "gallery-1",
@@ -2679,7 +3242,11 @@
    "галерия",
    "gallery",
    "art gallery",
-   "изложба"
+   "изложба",
+   "Galerie d’art",
+   "Kunstgalerie",
+   "galerie d’art",
+   "kunstgalerie"
   ],
   "noteBg": "Една от двете галерии в северното крило, до входа към библиотеката.",
   "noteEn": "One of two galleries in the north wing, by the library entrance.",
@@ -2690,7 +3257,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Galerie d’art",
+  "nameDe": "Kunstgalerie",
+  "noteFr": "L’une des deux galeries de l’aile nord, près de l’entrée de la bibliothèque.",
+  "noteDe": "Eine der beiden Galerien im Nordflügel, beim Bibliothekseingang."
  },
  {
   "id": "gallery-2",
@@ -2700,7 +3271,11 @@
   "kind": "service",
   "aliases": [
    "галерия 2",
-   "gallery 2"
+   "gallery 2",
+   "Galerie d’art",
+   "Kunstgalerie",
+   "galerie d’art",
+   "kunstgalerie"
   ],
   "noteBg": "Втората галерия в северното крило.",
   "noteEn": "The second gallery in the north wing.",
@@ -2711,7 +3286,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Galerie d’art",
+  "nameDe": "Kunstgalerie",
+  "noteFr": "La seconde galerie de l’aile nord.",
+  "noteDe": "Die zweite Galerie im Nordflügel."
  },
  {
   "id": "bookstore-1",
@@ -2723,7 +3302,11 @@
    "книжарница",
    "bookstore",
    "книги",
-   "bookshop"
+   "bookshop",
+   "Librairie",
+   "Buchhandlung",
+   "librairie",
+   "buchhandlung"
   ],
   "point": [
    43.7,
@@ -2734,7 +3317,11 @@
   "poly": null,
   "code": null,
   "noteBg": null,
-  "noteEn": null
+  "noteEn": null,
+  "nameFr": "Librairie",
+  "nameDe": "Buchhandlung",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "bookstore-2",
@@ -2744,7 +3331,11 @@
   "kind": "service",
   "aliases": [
    "книжарница 2",
-   "bookstore 2"
+   "bookstore 2",
+   "Librairie",
+   "Buchhandlung",
+   "librairie",
+   "buchhandlung"
   ],
   "noteBg": "Втора книжарница, към церемониалния вход.",
   "noteEn": "Second bookstore, toward the ceremonial entrance.",
@@ -2755,7 +3346,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Librairie",
+  "nameDe": "Buchhandlung",
+  "noteFr": "Seconde librairie, vers l’entrée d’honneur.",
+  "noteDe": "Zweite Buchhandlung, Richtung Festportal."
  },
  {
   "id": "council",
@@ -2767,7 +3362,11 @@
    "студентски съвет",
    "students council",
    "student council",
-   "съвет"
+   "съвет",
+   "Conseil des étudiants",
+   "Studierendenrat",
+   "conseil des étudiants",
+   "studierendenrat"
   ],
   "point": [
    82.3,
@@ -2778,7 +3377,11 @@
   "poly": null,
   "code": null,
   "noteBg": null,
-  "noteEn": null
+  "noteEn": null,
+  "nameFr": "Conseil des étudiants",
+  "nameDe": "Studierendenrat",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "canteen",
@@ -2792,7 +3395,11 @@
    "canteen",
    "cafeteria",
    "менза",
-   "студентски стол"
+   "студентски стол",
+   "Cantine étudiante",
+   "Mensa",
+   "cantine étudiante",
+   "mensa"
   ],
   "noteBg": "В северното крило, първи етаж.",
   "noteEn": "North wing, first floor.",
@@ -2803,7 +3410,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Cantine étudiante",
+  "nameDe": "Mensa",
+  "noteFr": "Aile nord, premier étage.",
+  "noteDe": "Nordflügel, erster Stock."
  },
  {
   "id": "entrance-north",
@@ -2815,7 +3426,11 @@
    "вход",
    "entrance",
    "вход библиотека",
-   "north entrance"
+   "north entrance",
+   "Entrée près de la bibliothèque",
+   "Eingang bei der Bibliothek",
+   "entrée près de la bibliothèque",
+   "eingang bei der bibliothek"
   ],
   "point": [
    23.3,
@@ -2826,7 +3441,11 @@
   "poly": null,
   "code": null,
   "noteBg": null,
-  "noteEn": null
+  "noteEn": null,
+  "nameFr": "Entrée près de la bibliothèque",
+  "nameDe": "Eingang bei der Bibliothek",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "entrance-court",
@@ -2837,7 +3456,11 @@
   "aliases": [
    "вход двор",
    "courtyard entrance",
-   "страничен вход"
+   "страничен вход",
+   "Entrée",
+   "Eingang",
+   "entrée",
+   "eingang"
   ],
   "point": [
    62.8,
@@ -2848,7 +3471,11 @@
   "poly": null,
   "code": null,
   "noteBg": null,
-  "noteEn": null
+  "noteEn": null,
+  "nameFr": "Entrée",
+  "nameDe": "Eingang",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "entrance-south",
@@ -2859,7 +3486,11 @@
   "aliases": [
    "южен вход",
    "south entrance",
-   "вход юг"
+   "вход юг",
+   "Entrée de l’aile sud",
+   "Eingang Südflügel",
+   "entrée de l’aile sud",
+   "eingang südflügel"
   ],
   "point": [
    63.8,
@@ -2870,7 +3501,11 @@
   "poly": null,
   "code": null,
   "noteBg": null,
-  "noteEn": null
+  "noteEn": null,
+  "nameFr": "Entrée de l’aile sud",
+  "nameDe": "Eingang Südflügel",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "entrance-ceremonial",
@@ -2882,7 +3517,11 @@
    "церемониален вход",
    "ceremonial entrance",
    "главен вход",
-   "main entrance"
+   "main entrance",
+   "Entrée d’honneur",
+   "Festportal",
+   "entrée d’honneur",
+   "festportal"
   ],
   "point": [
    60.5,
@@ -2893,7 +3532,11 @@
   "poly": null,
   "code": null,
   "noteBg": null,
-  "noteEn": null
+  "noteEn": null,
+  "nameFr": "Entrée d’honneur",
+  "nameDe": "Festportal",
+  "noteFr": null,
+  "noteDe": null
  },
  {
   "id": "you-are-here",
@@ -2906,7 +3549,11 @@
    "you are here",
    "тук",
    "here",
-   "аз съм"
+   "аз съм",
+   "Vous êtes ici",
+   "Sie sind hier",
+   "vous êtes ici",
+   "sie sind hier"
   ],
   "noteBg": "Отправна точка на плана — източното фоайе на южното крило.",
   "noteEn": "The plan's starting point — the east foyer of the south wing.",
@@ -2917,7 +3564,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Vous êtes ici",
+  "nameDe": "Sie sind hier",
+  "noteFr": "Point de départ du plan — le foyer est de l’aile sud.",
+  "noteDe": "Ausgangspunkt des Plans — das Ostfoyer des Südflügels."
  },
  {
   "id": "wifi",
@@ -2930,7 +3581,8 @@
    "wi-fi",
    "безжичен",
    "su-wifi",
-   "сканирай"
+   "сканирай",
+   "SU-WiFi"
   ],
   "noteBg": "QR кодът е в горния десен ъгъл на таблото. Сканирайте за SU-WiFi.",
   "noteEn": "The QR code is in the top-right corner of the board. Scan it for SU-WiFi.",
@@ -2941,7 +3593,11 @@
   "onPlan": true,
   "floor": 1,
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "SU-WiFi",
+  "nameDe": "SU-WiFi",
+  "noteFr": "Le QR code est en haut à droite du tableau. Scannez-le pour SU-WiFi.",
+  "noteDe": "Der QR-Code steht oben rechts auf der Tafel. Scannen Sie ihn für SU-WiFi."
  },
  {
   "id": "aud-45",
@@ -2956,7 +3612,11 @@
    "auditorium 45",
    "аула 45",
    "45",
-   "aud 45"
+   "aud 45",
+   "Amphithéâtre 45",
+   "Hörsaal 45",
+   "amphithéâtre 45",
+   "hörsaal 45"
   ],
   "noteBg": "Втори етаж, южно крило. Няма я на този план — следвайте розовите указатели.",
   "noteEn": "Second floor, south wing. Not drawn on this plan — follow the magenta signs.",
@@ -2965,7 +3625,11 @@
    24.0
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Amphithéâtre 45",
+  "nameDe": "Hörsaal 45",
+  "noteFr": "Deuxième étage, aile sud. Absent de ce plan — suivez les panneaux magenta.",
+  "noteDe": "Zweiter Stock, Südflügel. Nicht auf diesem Plan — folgen Sie den magentafarbenen Hinweisen."
  },
  {
   "id": "aud-65",
@@ -2979,7 +3643,11 @@
    "аудитория 65",
    "auditorium 65",
    "65",
-   "aud 65"
+   "aud 65",
+   "Amphithéâtre 65",
+   "Hörsaal 65",
+   "amphithéâtre 65",
+   "hörsaal 65"
   ],
   "noteBg": "Трети етаж, южно крило. Няма я на този план — следвайте розовите указатели.",
   "noteEn": "Third floor, south wing. Not drawn on this plan — follow the magenta signs.",
@@ -2988,7 +3656,11 @@
    27.5
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Amphithéâtre 65",
+  "nameDe": "Hörsaal 65",
+  "noteFr": "Troisième étage, aile sud. Absent de ce plan — suivez les panneaux magenta.",
+  "noteDe": "Dritter Stock, Südflügel. Nicht auf diesem Plan — folgen Sie den magentafarbenen Hinweisen."
  },
  {
   "id": "museum-mineral",
@@ -3004,7 +3676,11 @@
    "петрология",
    "mineralogy",
    "minerals",
-   "petrology"
+   "petrology",
+   "Musée de minéralogie, de pétrologie et des minéraux",
+   "Museum für Mineralogie, Petrologie und Minerale",
+   "musée de minéralogie, de pétrologie et des minéraux",
+   "museum für mineralogie, petrologie und minerale"
   ],
   "noteBg": "Пети етаж, южно крило.",
   "noteEn": "Fifth floor, south wing.",
@@ -3013,7 +3689,11 @@
    33.5
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Musée de minéralogie, de pétrologie et des minéraux",
+  "nameDe": "Museum für Mineralogie, Petrologie und Minerale",
+  "noteFr": "Cinquième étage, aile sud.",
+  "noteDe": "Fünfter Stock, Südflügel."
  },
  {
   "id": "conf-hall",
@@ -3026,7 +3706,11 @@
   "aliases": [
    "конферентна",
    "conference",
-   "conference hall"
+   "conference hall",
+   "Salle de conférence",
+   "Konferenzsaal",
+   "salle de conférence",
+   "konferenzsaal"
   ],
   "noteBg": "Втори етаж, северно крило.",
   "noteEn": "Second floor, north wing.",
@@ -3035,7 +3719,11 @@
    29.9
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Salle de conférence",
+  "nameDe": "Konferenzsaal",
+  "noteFr": "Deuxième étage, aile nord.",
+  "noteDe": "Zweiter Stock, Nordflügel."
  },
  {
   "id": "spanish",
@@ -3049,7 +3737,11 @@
    "испански",
    "испаноезичен",
    "spanish",
-   "spanish language"
+   "spanish language",
+   "Centre de langue espagnole",
+   "Zentrum für spanische Sprache",
+   "centre de langue espagnole",
+   "zentrum für spanische sprache"
   ],
   "noteBg": "Трети етаж, северно крило.",
   "noteEn": "Third floor, north wing.",
@@ -3058,7 +3750,11 @@
    33.5
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Centre de langue espagnole",
+  "nameDe": "Zentrum für spanische Sprache",
+  "noteFr": "Troisième étage, aile nord.",
+  "noteDe": "Dritter Stock, Nordflügel."
  },
  {
   "id": "finance",
@@ -3074,7 +3770,11 @@
    "счетоводство",
    "finance",
    "accounting",
-   "cashier"
+   "cashier",
+   "Finances et comptabilité",
+   "Finanz- und Rechnungswesen",
+   "finances et comptabilité",
+   "finanz- und rechnungswesen"
   ],
   "noteBg": "Четвърти етаж, северно крило.",
   "noteEn": "Fourth floor, north wing.",
@@ -3083,7 +3783,11 @@
    37.0
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Finances et comptabilité",
+  "nameDe": "Finanz- und Rechnungswesen",
+  "noteFr": "Quatrième étage, aile nord.",
+  "noteDe": "Vierter Stock, Nordflügel."
  },
  {
   "id": "museum-su",
@@ -3097,7 +3801,11 @@
    "музей на университета",
    "музей су",
    "university museum",
-   "sofia university museum"
+   "sofia university museum",
+   "Musée de l’Université de Sofia",
+   "Museum der Universität Sofia",
+   "musée de l’université de sofia",
+   "museum der universität sofia"
   ],
   "noteBg": "Пети етаж, северно крило.",
   "noteEn": "Fifth floor, north wing.",
@@ -3106,7 +3814,11 @@
    41.2
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Musée de l’Université de Sofia",
+  "nameDe": "Museum der Universität Sofia",
+  "noteFr": "Cinquième étage, aile nord.",
+  "noteDe": "Fünfter Stock, Nordflügel."
  },
  {
   "id": "climbing",
@@ -3121,7 +3833,11 @@
    "стена",
    "climbing",
    "climbing wall",
-   "boulder"
+   "boulder",
+   "Mur d’escalade",
+   "Kletterwand",
+   "mur d’escalade",
+   "kletterwand"
   ],
   "noteBg": "Пети етаж, северно крило.",
   "noteEn": "Fifth floor, north wing.",
@@ -3130,7 +3846,11 @@
    44.4
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Mur d’escalade",
+  "nameDe": "Kletterwand",
+  "noteFr": "Cinquième étage, aile nord.",
+  "noteDe": "Fünfter Stock, Nordflügel."
  },
  {
   "id": "aud-241",
@@ -3146,7 +3866,11 @@
    "245",
    "252",
    "аудитория 241",
-   "auditorium 241"
+   "auditorium 241",
+   "Amphithéâtres 241, 243, 245, 252",
+   "Hörsäle 241, 243, 245, 252",
+   "amphithéâtres 241, 243, 245, 252",
+   "hörsäle 241, 243, 245, 252"
   ],
   "noteBg": "Втори етаж, северно крило.",
   "noteEn": "Second floor, north wing.",
@@ -3155,7 +3879,11 @@
    54.3
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Amphithéâtres 241, 243, 245, 252",
+  "nameDe": "Hörsäle 241, 243, 245, 252",
+  "noteFr": "Deuxième étage, aile nord.",
+  "noteDe": "Zweiter Stock, Nordflügel."
  },
  {
   "id": "aud-272",
@@ -3168,7 +3896,11 @@
   "aliases": [
    "272",
    "аудитория 272",
-   "auditorium 272"
+   "auditorium 272",
+   "Amphithéâtre 272",
+   "Hörsaal 272",
+   "amphithéâtre 272",
+   "hörsaal 272"
   ],
   "noteBg": "Трети етаж, северно крило.",
   "noteEn": "Third floor, north wing.",
@@ -3177,7 +3909,11 @@
    58.4
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Amphithéâtre 272",
+  "nameDe": "Hörsaal 272",
+  "noteFr": "Troisième étage, aile nord.",
+  "noteDe": "Dritter Stock, Nordflügel."
  },
  {
   "id": "aud-292",
@@ -3190,7 +3926,11 @@
   "aliases": [
    "292",
    "аудитория 292",
-   "auditorium 292"
+   "auditorium 292",
+   "Amphithéâtre 292",
+   "Hörsaal 292",
+   "amphithéâtre 292",
+   "hörsaal 292"
   ],
   "noteBg": "Четвърти етаж, северно крило.",
   "noteEn": "Fourth floor, north wing.",
@@ -3199,7 +3939,11 @@
    61.4
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Amphithéâtre 292",
+  "nameDe": "Hörsaal 292",
+  "noteFr": "Quatrième étage, aile nord.",
+  "noteDe": "Vierter Stock, Nordflügel."
  },
  {
   "id": "museum-paleo",
@@ -3213,7 +3957,11 @@
    "палеонтология",
    "геология",
    "paleontology",
-   "historical geology"
+   "historical geology",
+   "Musée de paléontologie et de géologie historique",
+   "Museum für Paläontologie und historische Geologie",
+   "musée de paléontologie et de géologie historique",
+   "museum für paläontologie und historische geologie"
   ],
   "noteBg": "Пети етаж, северно крило.",
   "noteEn": "Fifth floor, north wing.",
@@ -3222,7 +3970,11 @@
    65.6
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Musée de paléontologie et de géologie historique",
+  "nameDe": "Museum für Paläontologie und historische Geologie",
+  "noteFr": "Cinquième étage, aile nord.",
+  "noteDe": "Fünfter Stock, Nordflügel."
  },
  {
   "id": "info-desk",
@@ -3236,7 +3988,8 @@
    "информация",
    "information",
    "инфо",
-   "телефон"
+   "телефон",
+   "Information"
   ],
   "noteBg": "(+359 2) 9308 563",
   "noteEn": "(+359 2) 9308 563",
@@ -3245,7 +3998,11 @@
    95.0
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Information",
+  "nameDe": "Information",
+  "noteFr": "(+359 2) 9308 563",
+  "noteDe": "(+359 2) 9308 563"
  },
  {
   "id": "admissions",
@@ -3260,7 +4017,11 @@
    "прием студенти",
    "admissions",
    "students admission",
-   "кандидат"
+   "кандидат",
+   "Admission des étudiants",
+   "Studierendenaufnahme",
+   "admission des étudiants",
+   "studierendenaufnahme"
   ],
   "noteBg": "(+359 2) 9308 400",
   "noteEn": "(+359 2) 9308 400",
@@ -3269,7 +4030,11 @@
    95.0
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Admission des étudiants",
+  "nameDe": "Studierendenaufnahme",
+  "noteFr": "(+359 2) 9308 400",
+  "noteDe": "(+359 2) 9308 400"
  },
  {
   "id": "erasmus",
@@ -3283,7 +4048,8 @@
    "еразъм",
    "erasmus",
    "еразъм+",
-   "erasmus+"
+   "erasmus+",
+   "Erasmus+"
   ],
   "noteBg": "(+359 2) 9308 422",
   "noteEn": "(+359 2) 9308 422",
@@ -3292,6 +4058,10 @@
    95.0
   ],
   "poly": null,
-  "code": null
+  "code": null,
+  "nameFr": "Erasmus+",
+  "nameDe": "Erasmus+",
+  "noteFr": "(+359 2) 9308 422",
+  "noteDe": "(+359 2) 9308 422"
  }
 ]
