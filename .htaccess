@@ -12,7 +12,7 @@ RewriteRule ^ https://africanstudies.eu%{REQUEST_URI} [R=301,L]
 # Language prefixes used by earlier copies of this site and by the app preview.
 RewriteRule ^en/?$ /?lang=en [R=302,L]
 RewriteRule ^fr/?$ /?lang=fr [R=302,L]
-RewriteRule ^de/?$ /?lang=de [R=302,L]
+RewriteRule ^de/?$ / [R=302,L]
 RewriteRule ^bg/?$ / [R=302,L]
 
 RewriteRule ^en/programme/?$ /programa.html?lang=en [R=302,L]
@@ -28,9 +28,8 @@ RewriteRule ^en/contact/?$ /kontakt.html?lang=en [R=302,L]
 RewriteRule ^en/.+$ /?lang=en [R=302,L]
 
 RewriteRule ^fr/(programme|programa)/?$ /programa.html?lang=fr [R=302,L]
-RewriteRule ^de/(programme|programa)/?$ /programa.html?lang=de [R=302,L]
 RewriteRule ^fr/.+$ /?lang=fr [R=302,L]
-RewriteRule ^de/.+$ /?lang=de [R=302,L]
+RewriteRule ^de/.+$ / [R=302,L]
 
 # Old African Studies folders and leftover files from another upload.
 RewriteRule ^ucheben-plan/?$ /plan.html [R=302,L]

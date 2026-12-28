@@ -1,23 +1,23 @@
 // @ts-nocheck
 /** BA in African Studies, Sofia University. */
-import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js";
-export { UI, NOTES, PAGE_META } from "./locales.js";
+import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js?v=20261228b";
+export { UI, NOTES, PAGE_META } from "./locales.js?v=20261228b";
 
 export const YEARS = [1, 2, 3, 4];
 
 export const DAYS = [
-  { bg: "Понеделник", en: "Monday", fr: "Lundi", de: "Montag" },
-  { bg: "Вторник", en: "Tuesday", fr: "Mardi", de: "Dienstag" },
-  { bg: "Сряда", en: "Wednesday", fr: "Mercredi", de: "Mittwoch" },
-  { bg: "Четвъртък", en: "Thursday", fr: "Jeudi", de: "Donnerstag" },
-  { bg: "Петък", en: "Friday", fr: "Vendredi", de: "Freitag" },
+  { bg: "Понеделник", en: "Monday", fr: "Lundi" },
+  { bg: "Вторник", en: "Tuesday", fr: "Mardi" },
+  { bg: "Сряда", en: "Wednesday", fr: "Mercredi" },
+  { bg: "Четвъртък", en: "Thursday", fr: "Jeudi" },
+  { bg: "Петък", en: "Friday", fr: "Vendredi" },
 ];
 
 const f = {
-  ex: { bg: "Упражнения", en: "Exercise" },
-  ex1: { bg: "Упражнение", en: "Exercise" },
+  ex: { bg: "Упражнения", en: "Seminar" },
+  ex1: { bg: "Упражнение", en: "Seminar" },
   lec: { bg: "Лекция", en: "Lecture" },
-  both: { bg: "Лекция и упражнение", en: "Lecture and exercise" },
+  both: { bg: "Лекция и упражнение", en: "Lecture and seminar" },
   teach: { bg: "Лекция · профил учител", en: "Lecture · teacher track" },
 };
 
@@ -33,7 +33,7 @@ export const SCHEDULE = {
     s(2, "09:00", "13:00", "Втори език – френски, I", "Second language – French, I", f.ex, "Гл. ас. д-р Стилияна Петкова", "Chief Asst. Prof. Dr Stiliyana Petkova", "Зала 233, Ректорат", "Room 233, Rectorate", "fr"),
     s(2, "13:00", "16:00", "Увод в литературната теория", "Introduction to literary theory", f.lec, "проф. дн Магдалена Костова-Панайотова", "Prof. DSc Magdalena Kostova-Panayotova", "Зала 233, Ректорат", "Room 233, Rectorate", "lit"),
     s(3, "10:00", "13:00", "Увод в общото езикознание", "Introduction to general linguistics", f.both, "Проф. д-р Александра Багашева", "Prof. Dr Alexandra Bagasheva", "Зала 233, Ректорат", "Room 233, Rectorate", "ling"),
-    s(3, "14:30", "16:00", "Социолингвистика", "Sociolinguistics", f.ex1, "Гл. ас. д-р Пенка Христова", "Chief Asst. Prof. Dr Penka Hristova", "Зала 233, Ректорат", "Room 233, Rectorate", "ling", "Два часа през седмица.", "Two hours, every other week."),
+    s(3, "14:30", "16:00", "Социолингвистика", "Sociolinguistics", f.ex1, "Гл. ас. д-р Пенка Христова", "Chief Asst. Prof. Dr Penka Hristova", "Зала 233, Ректорат", "Room 233, Rectorate", "ling", "Два часа през седмица.", "Two hours every other week."),
     s(4, "08:00", "12:00", "Втори език – френски, I", "Second language – French, I", f.ex, "Гл. ас. д-р Марина Полякова", "Chief Asst. Prof. Dr Marina Polyakova", "Зала 233, Ректорат", "Room 233, Rectorate", "fr"),
   ],
   2: [
@@ -61,7 +61,7 @@ export const SCHEDULE = {
     s(3, "08:00", "12:00", "Четвърти чужд език – суахили, IV част", "Fourth foreign language – Swahili, part IV", f.teach, "проф. дпс Соня Карабельова", "Prof. DSc Sonya Karabelova", "Зала 65, Ректорат", "Room 65, Rectorate", "teach", "Профил учител. Технология.", "Teacher track. Technology."),
     s(3, "12:00", "14:00", "Увод във френскоезичните африкански литератури", "Introduction to French-language African literatures", f.lec, "Гл. ас. д-р Стилияна Петкова", "Chief Asst. Prof. Dr Stiliyana Petkova", "Зала 168, Ректорат", "Room 168, Rectorate", "lit"),
     s(3, "14:00", "16:00", "Английски език: увод в англоезичните африкански литератури", "English: introduction to English-language African literatures", f.lec, "Гл. ас. д-р Марина Полякова", "Chief Asst. Prof. Dr Marina Polyakova", "Зала Френска библиотека, Ректорат", "French Library, Rectorate", "lit"),
-    s(3, "16:00", "18:00", "Африканско изкуство", "African art", f.lec, "Изсл. Деян Петров", "Researcher Deyan Petrov", "Зала Творческо ателие и Зала 233, Ректорат", "Creative studio and Room 233, Rectorate", "myth", "Двете зали са в един час.", "Both rooms are one class."),
+    s(3, "16:00", "18:00", "Африканско изкуство", "African art", f.lec, "Изсл. Деян Петров", "Researcher Deyan Petrov", "Зала Творческо ателие и Зала 233, Ректорат", "Creative studio and Room 233, Rectorate", "myth", "Двете зали са в един час.", "Both rooms are used for the same class."),
   ],
   4: [
     s(2, "08:00", "12:00", "Английски език: превод на художествени текстове", "English: translation of literary texts", f.ex, "Гл. ас. д-р Александър Костов", "Chief Asst. Prof. Dr Alexander Kostov", "Зала 536, Африканско-карибски културен център, Блок I", "Room 536, African-Caribbean Cultural Centre, Block I", "en", "Модул „Англофонска Африка“.", "Anglophone Africa module."),
@@ -71,25 +71,24 @@ export const SCHEDULE = {
     s(3, "16:00", "19:00", "Трети чужд език: френски, V част", "Third foreign language: French, part V", f.ex, "Гл. ас. д-р Марина Полякова", "Chief Asst. Prof. Dr Marina Polyakova", "Зала 286, Ректорат", "Room 286, Rectorate", "fr"),
     s(4, "08:30", "12:00", "Четвърти чужд език – суахили, IV част", "Fourth foreign language – Swahili, part IV", f.ex, "Д-р Александър Елизариев", "Dr Aleksandar Elizarev", "Зала 286, Ректорат", "Room 286, Rectorate", "sw"),
     s(4, "12:15", "14:00", "Аспекти на изучаването на Африка, VI част", "Aspects of the study of Africa, part VI", f.lec, "Доц. д-р Едуард Маринов", "Assoc. Prof. Dr Eduard Marinov", "Зала 286, Ректорат", "Room 286, Rectorate", "af", "Икономическо развитие на Африка.", "Economic development of Africa."),
-    s(4, "14:00", "16:00", "Регионална икономика на англофонска и франкофонска Африка", "Regional economy of Anglophone and Francophone Africa", f.lec, "Доц. д-р Едуард Маринов", "Assoc. Prof. Dr Eduard Marinov", "Зала 286, Ректорат", "Room 286, Rectorate", "af", "Двете регионални икономики са в един и същ час.", "The two regional economies are one and the same class."),
+    s(4, "14:00", "16:00", "Регионална икономика на англофонска и франкофонска Африка", "Regional economy of Anglophone and Francophone Africa", f.lec, "Доц. д-р Едуард Маринов", "Assoc. Prof. Dr Eduard Marinov", "Зала 286, Ректорат", "Room 286, Rectorate", "af", "Двете регионални икономики са в един и същ час.", "The two regional-economy courses meet as a single class."),
   ],
 };
 
 function s(day, start, end, bg, en, form, teacherBg, teacherEn, roomBg, roomEn, kind, noteBg, noteEn) {
-  const [fr, de] = courseLD(en);
+  const fr = courseLD(en);
   const noted = noteEn ? noteLD(noteEn) : null;
   return {
     day, start, end, kind,
-    course: { bg, en, fr, de },
+    course: { bg, en, fr },
     form: { ...form, ...formLD(form.bg) },
     teacher: {
       bg: teacherBg,
       en: teacherEn,
-      fr: teacherLD(teacherEn, "fr"),
-      de: teacherLD(teacherEn, "de"),
+      fr: teacherLD(teacherEn),
     },
-    room: { bg: roomBg, en: roomEn, fr: roomLD(roomEn, "fr"), de: roomLD(roomEn, "de") },
-    note: noteBg ? { bg: noteBg, en: noteEn, fr: noted[0], de: noted[1] } : null,
+    room: { bg: roomBg, en: roomEn, fr: roomLD(roomEn) },
+    note: noteBg ? { bg: noteBg, en: noteEn, fr: noted } : null,
   };
 }
 
@@ -180,7 +179,7 @@ export const COPY = {
       ["/razpis", "Timetable"],
       ["/rektorat", "Rectorate"],
       ["/ekip", "Team"],
-      ["/priem", "Apply"],
+      ["/priem", "Admissions"],
       ["/kontakt", "Contact"],
     ],
     more: [
@@ -190,29 +189,29 @@ export const COPY = {
     disclaimer: "This site presents the BA in African Studies in the Faculty of Classical and Modern Philology. Admissions, fees and curricula are set by Sofia University — always check the official pages.",
     address: "15 Tsar Osvoboditel Blvd, Sofia 1504",
     email: "african.studies@fcml.uni-sofia.bg",
-    homeKicker: "Bachelor · Faculty of Classical and Modern Philology · since 2017/2018",
+    homeKicker: "BA · Faculty of Classical and Modern Philology · since 2017/2018",
     homeTitle: "African Studies",
-    homeLead: "The only bachelor’s degree of its kind in Bulgaria: a full philological cycle with English as the first language and French or Portuguese as the second, together with African languages, literatures and societies.",
+    homeLead: "The only BA of its kind in Bulgaria: a complete philological programme with English as the first language and French or Portuguese as the second, together with African languages, literatures and societies.",
     free: "Tuition-free for Bulgarian and EU citizens",
-    freeBody: "For Bulgarian and EU citizens the BA is tuition-free, as the programme itself states. Sofia University publishes the fees for applicants from outside the EU.",
+    freeBody: "As the programme itself states, the BA is tuition-free for Bulgarian and EU citizens. Sofia University publishes the fees for applicants from outside the EU.",
     facts: [
-      ["Degree", "Bachelor"],
+      ["Degree", "Bachelor’s"],
       ["Length", "8 semesters"],
       ["Language", "English"],
       ["City", "Sofia"],
     ],
-    whoTitle: "Who it is for",
-    whoBody: "For students who want a serious philological education and a grounded understanding of the linguistic, literary, cultural, historical and socio-economic diversity of Africa. Teaching is in the Faculty of Classical and Modern Philology, Department of African and Indo-Pacific Studies.",
+    whoTitle: "Who the programme is for",
+    whoBody: "For students who want a rigorous philological education and a well-grounded understanding of the linguistic, literary, cultural, historical and socio-economic diversity of Africa. Teaching takes place in the Faculty of Classical and Modern Philology, in the Department of African and Indo-Pacific Studies.",
     strandsTitle: "Three strands",
     strands: [
       ["01", "Languages", "English to CEFR B2–C1; French or Portuguese as the second language; one or two African languages — Swahili, Malagasy, Afrikaans. Arabic and Hindi are among the electives."],
-      ["02", "Literatures and cultures", "Core courses in the first five semesters are taught in English. From the sixth semester you specialise in Anglophone, Francophone or Lusophone Africa. Module courses are in the language of the track."],
-      ["03", "Societies", "History, economy, politics and culture of African states, plus translation, sociolinguistics, and an optional pedagogical module for a teaching qualification."],
+      ["02", "Literatures and cultures", "Core courses in the first five semesters are taught in English. From the sixth semester, students specialise in Anglophone, Francophone or Lusophone Africa. Module courses are taught in the language of the specialisation."],
+      ["03", "Societies", "History, economics, politics and culture of African states, together with translation, sociolinguistics and an optional pedagogical module leading to a teaching qualification."],
     ],
     cities: "Lagos · Nairobi · Dakar · Maputo · Accra · Addis Ababa · Luanda · Cape Town · Abidjan · Dar es Salaam · Antananarivo",
     citiesNote: "Cities and languages — not clichés.",
     nowTitle: "This semester",
-    nowBody: "Winter semester 2026–2027. The weekly timetable covers years 1, 2, 3 and 4. The first-floor plan of the Rectorate is on its own page — “You are here” is a wayfinding mark on the drawing, not the programme office.",
+    nowBody: "Winter semester 2026–2027. The weekly timetable covers years 1 to 4. The first-floor plan of the Rectorate is on a separate page. “You are here” is a wayfinding mark on the drawing, not the programme office.",
     ctaSchedule: "Timetable by year",
     ctaMap: "Rectorate plan",
   },
@@ -233,13 +232,13 @@ export const PAGES = {
     },
     en: {
       kicker: "The degree",
-      title: "A philology aimed at Africa",
-      lead: "African Studies is a bachelor’s programme in the Faculty of Classical and Modern Philology — a philological education in the languages, literatures, cultures and societies of the continent.",
+      title: "Philology focused on Africa",
+      lead: "African Studies is a BA programme in the Faculty of Classical and Modern Philology: a philological education in the languages, literatures, cultures and societies of the continent.",
       blocks: [
-        ["What it is", "The degree combines a broad foundation in linguistics, literary studies and cultural studies with specialised work on Anglophone, Francophone and Lusophone literatures, linguistics and translation. It is the only programme in Bulgaria with a full cycle of English as the first foreign language and French or Portuguese as the second, together with African languages. It began in the 2017/2018 academic year."],
-        ["How it is organised", "Eight semesters; courses are compulsory, elective and optional. Introductory linguistics and literary theory set the philological frame. The core of the first five semesters is taught in English. Three modules — Anglophone, Francophone and Lusophone Africa — run from the sixth semester through the eighth. Module courses are in the language of the track."],
-        ["Qualification", "The bachelor’s degree is awarded after a successful state examination. The professional qualification is philologist in African studies; with the pedagogical module, also teacher of English and French, or of English and Portuguese. The language competence the programme aims at is CEFR B2–C1."],
-        ["Mobility", "Students may join exchanges with African universities that have agreements with Sofia University. The programme names Phoenix Perpeticum, Kvadrat 500 and the Diplomatic Institute as partners."],
+        ["What it is", "The degree combines a broad foundation in linguistics, literary studies and cultural studies with specialised work on Anglophone, Francophone and Lusophone literatures, linguistics and translation. It is the only programme in Bulgaria offering a full cycle of English as the first foreign language and French or Portuguese as the second, together with African languages. It began in the 2017/2018 academic year."],
+        ["How it is organised", "The degree lasts eight semesters. Courses are compulsory, elective or optional. Introductory linguistics and literary theory set the philological framework. Core teaching in the first five semesters is in English. Three modules — Anglophone, Francophone and Lusophone Africa — run from the sixth semester to the eighth. Module courses are taught in the language of the specialisation."],
+        ["Qualification", "The bachelor’s degree is awarded after a successful state examination. The professional qualification is philologist in African studies; with the pedagogical module, graduates may also qualify as teachers of English and French, or of English and Portuguese. The programme aims at language competence at CEFR levels B2–C1."],
+        ["Mobility", "Students may take part in exchanges with African universities that have agreements with Sofia University. The programme names Phoenix Perpeticum, Kvadrat 500 and the Diplomatic Institute as partners."],
       ],
     },
   },
@@ -284,25 +283,25 @@ export const PAGES = {
     en: {
       kicker: "Curriculum",
       title: "Eight semesters, then three modules",
-      lead: "This page does not copy every line of the cohort plan — that plan is updated by year of admission. Below is the structure the university describes.",
+      lead: "This page does not reproduce every line of the year-of-entry curriculum, which is updated for each intake. Below is the structure described by the university.",
       phases: [
-        ["1–2", "Starting philology", "Languages, introductory disciplines, academic English."],
-        ["3–5", "Core", "Linguistics, literatures, societies, translation — in English."],
+        ["1–2", "Foundations", "Languages, introductory courses and academic English."],
+        ["3–5", "Core", "Linguistics, literatures, societies and translation — taught in English."],
         ["6–8", "Module", "Anglophone, Francophone or Lusophone Africa."],
       ],
-      core: "Compulsory and elective courses build the philological foundation. Introductory linguistics and literary theory are shared across philology. The core of these five semesters is taught in English, alongside English as the first language and French or Portuguese as the second.",
-      modulesTitle: "Tracks after semester five",
+      core: "Compulsory and elective courses build the philological foundation. Introductory linguistics and literary theory are shared across the philology degrees. Core teaching in these five semesters is in English, alongside English as the first language and French or Portuguese as the second.",
+      modulesTitle: "Specialisations after the fifth semester",
       modules: [
-        ["EN", "Anglophone Africa", "Literatures, cultures and societies of English-speaking Africa. Module courses are in English."],
-        ["FR", "Francophone Africa", "Francophone literatures and cultures. Module courses are in French."],
-        ["PT", "Lusophone Africa", "Portuguese-speaking Africa. Module courses are in Portuguese."],
+        ["EN", "Anglophone Africa", "Literatures, cultures and societies of English-speaking Africa. Module courses are taught in English."],
+        ["FR", "Francophone Africa", "Francophone literatures and cultures. Module courses are taught in French."],
+        ["PT", "Lusophone Africa", "Portuguese-speaking Africa. Module courses are taught in Portuguese."],
       ],
       teachTitle: "Pedagogical module",
-      teach: "An optional module for a teaching qualification in English and French, or English and Portuguese. It is not compulsory.",
+      teach: "An elective module leading to a teaching qualification in English and French, or in English and Portuguese. It is not compulsory.",
       stateTitle: "State examination",
-      state: "The bachelor’s degree is awarded after a successful state examination. That is the condition for the diploma of philologist in African studies — and for the teaching qualification, if the module was chosen.",
-      themesTitle: "Themes taught in the programme",
-      themesNote: "This is not a full curriculum. It lists fields connected with the African Studies team. Exact courses, hours and credits are in the Sofia University cohort plans.",
+      state: "The bachelor’s degree is awarded after a successful state examination. This is the requirement for the diploma of philologist in African studies — and for the teaching qualification, if the module was chosen.",
+      themesTitle: "Subjects taught on the programme",
+      themesNote: "This is not a full curriculum. It lists fields connected with the African Studies team. Exact courses, hours and credits are set out in Sofia University’s year-of-entry curricula.",
       themes: [
         "Academic English, practical syntax, English language",
         "Introduction to Anglophone African literatures",
@@ -322,21 +321,21 @@ export const PAGES = {
 };
 
 export const TEAM = [
-  { initials: "ГРС", latin: "GRS", name: { bg: "Доц. д-р Галина Русева-Соколова", en: "Assoc. Prof. Dr Galina Ruseva-Sokolova" }, role: { bg: "Ръководител на катедрата", en: "Head of department" }, bio: { bg: "Специалист по предмодерна литература на Северна Индия. Научните ѝ интереси обхващат културните контакти между Европа и Индия, индуизма в съпоставителна перспектива и религиозната антропология.", en: "A specialist in premodern North Indian literature and culture. Her research includes India–Europe cross-cultural studies, Hinduism in a comparative perspective, and religious anthropology." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=95857e95-1027-4b51-8ee8-089321626f72", hours: { bg: "Приемно време: сряда, 12:00–14:00, онлайн.", en: "Office hours: Wednesday, 12:00–14:00, online." }, mail: "g.sokolova@uni-sofia.bg" },
-  { initials: "ГЖ", latin: "GJ", name: { bg: "Доц. д-р Георги Жечев", en: "Assoc. Prof. Dr Gueorgui Jetchev" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Фонетика и фонология на френския език; романски и славянски фонологични процеси; многоезичие и франкофония в Югоизточна Европа. Ръководи магистърската програма „Франкофония, многоезичие и интеркултурна медиация“.", en: "French phonetics and phonology; Romance and Slavic phonological processes; multilingualism and francophonie in South-East Europe. Directs the master’s programme Francophonie, Plurilingualism and Intercultural Mediation." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=2c251f98-76f9-48cf-aec8-9daec58d1205" },
-  { initials: "ПХ", latin: "PH", name: { bg: "Гл. ас. д-р Пенка Христова", en: "Chief Asst. Prof. Dr Penka Hristova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Социолингвистика на Африка; аспекти на африканистиката; практическа синтактика; академичен английски; езикова политика; английският като лингва франка в Африка; християнството в съвременна Африка.", en: "Sociolinguistics of Africa; aspects of African studies; practical syntax; academic English; language policy; English as a lingua franca in Africa; Christianity in contemporary Africa." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=4357654f-dd25-43e9-99f9-fc22b7685439" },
-  { initials: "МП", latin: "MP", name: { bg: "Гл. ас. д-р Марина Полякова", en: "Chief Asst. Prof. Dr Marina Polyakova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Английски, френски, литература, медии, комуникации и социални изследвания на пола. Афро-диаспорни, постколониални и деколониални изследвания; модернизъм и постмодернизъм; автобиография; етнически литератури и женско писане.", en: "English, French, literature, media, communications and gender studies. Afro-diasporic, postcolonial and decolonial studies; modernism and postmodernism; autobiography; ethnic literatures and women’s writing." } },
-  { initials: "СП", latin: "SP", name: { bg: "Гл. ас. д-р Стилияна Петкова", en: "Chief Asst. Prof. Dr Stiliyana Petkova" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Франкофонски африкански литератури; превод от френски.", en: "Francophone African literatures; translation from French." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=67fc1f76-ff41-4059-9590-608a0ee31bd3" },
-  { initials: "ММ", latin: "MM", name: { bg: "Гл. ас. д-р Мартин Миланов", en: "Chief Asst. Prof. Dr Martin Milanov" }, role: { bg: "Преподавател", en: "Faculty" }, bio: { bg: "Външна политика на ЕС и Китай; международни организации и многостранна дипломация; геополитика в XXI век.", en: "EU and China foreign policy; international organisations and multilateral diplomacy; geopolitics in the 21st century." } },
-  { initials: "АЕ", latin: "AE", name: { bg: "Д-р Александър Елизариев", en: "Dr Aleksandar Elizarev" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Суахили I–IV, основен акцент за тази програма; диалог Африка–Азия. В по-широк катедрен контекст работи и върху хинди, пенджаби и сикхизъм.", en: "Swahili I–IV, the primary teaching for this BA; the Africa–Asia dialogue. In the wider department he also works on Hindi, Punjabi and Sikhism." } },
+  { initials: "ГРС", latin: "GRS", name: { bg: "Доц. д-р Галина Русева-Соколова", en: "Assoc. Prof. Dr Galina Ruseva-Sokolova" }, role: { bg: "Ръководител на катедрата", en: "Head of department" }, bio: { bg: "Специалист по предмодерна литература на Северна Индия. Научните ѝ интереси обхващат културните контакти между Европа и Индия, индуизма в съпоставителна перспектива и религиозната антропология.", en: "A specialist in premodern literature of North India. Her research covers cultural contacts between Europe and India, Hinduism in a comparative perspective, and religious anthropology." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=95857e95-1027-4b51-8ee8-089321626f72", hours: { bg: "Приемно време: сряда, 12:00–14:00, онлайн.", en: "Office hours: Wednesday, 12:00–14:00, online." }, mail: "g.sokolova@uni-sofia.bg" },
+  { initials: "ГЖ", latin: "GJ", name: { bg: "Доц. д-р Георги Жечев", en: "Assoc. Prof. Dr Gueorgui Jetchev" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Фонетика и фонология на френския език; романски и славянски фонологични процеси; многоезичие и франкофония в Югоизточна Европа. Ръководи магистърската програма „Франкофония, многоезичие и интеркултурна медиация“.", en: "French phonetics and phonology; Romance and Slavic phonological processes; multilingualism and Francophonie in South-East Europe. He directs the master’s programme Francophonie, Plurilingualism and Intercultural Mediation." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=2c251f98-76f9-48cf-aec8-9daec58d1205" },
+  { initials: "ПХ", latin: "PH", name: { bg: "Гл. ас. д-р Пенка Христова", en: "Chief Asst. Prof. Dr Penka Hristova" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Социолингвистика на Африка; аспекти на африканистиката; практическа синтактика; академичен английски; езикова политика; английският като лингва франка в Африка; християнството в съвременна Африка.", en: "Sociolinguistics of Africa; aspects of African studies; practical syntax; academic English; language policy; English as a lingua franca in Africa; Christianity in contemporary Africa." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=4357654f-dd25-43e9-99f9-fc22b7685439" },
+  { initials: "МП", latin: "MP", name: { bg: "Гл. ас. д-р Марина Полякова", en: "Chief Asst. Prof. Dr Marina Polyakova" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Английски, френски, литература, медии, комуникации и социални изследвания на пола. Афро-диаспорни, постколониални и деколониални изследвания; модернизъм и постмодернизъм; автобиография; етнически литератури и женско писане.", en: "English, French, literature, media, communications and gender studies. Afro-diasporic, postcolonial and decolonial studies; modernism and postmodernism; autobiography; ethnic literatures and women’s writing." } },
+  { initials: "СП", latin: "SP", name: { bg: "Гл. ас. д-р Стилияна Петкова", en: "Chief Asst. Prof. Dr Stiliyana Petkova" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Франкофонски африкански литератури; превод от френски.", en: "Francophone African literatures; translation from French." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=67fc1f76-ff41-4059-9590-608a0ee31bd3" },
+  { initials: "ММ", latin: "MM", name: { bg: "Гл. ас. д-р Мартин Миланов", en: "Chief Asst. Prof. Dr Martin Milanov" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Външна политика на ЕС и Китай; международни организации и многостранна дипломация; геополитика в XXI век.", en: "EU and China foreign policy; international organisations and multilateral diplomacy; geopolitics in the 21st century." } },
+  { initials: "АЕ", latin: "AE", name: { bg: "Д-р Александър Елизариев", en: "Dr Aleksandar Elizarev" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Суахили I–IV, основен акцент за тази програма; диалог Африка–Азия. В по-широк катедрен контекст работи и върху хинди, пенджаби и сикхизъм.", en: "Swahili I–IV, the main language teaching on this BA; the Africa–Asia dialogue. Elsewhere in the department he also works on Hindi, Punjabi and Sikhism." } },
   { initials: "ДГ", latin: "DG", name: { bg: "Дениза Георгиева", en: "Deniza Georgieva" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Психология на миграцията (Африка–Европа).", en: "Psychology of migration (Africa–Europe)." } },
   { initials: "ДП", latin: "DP", name: { bg: "Деян Петров", en: "Deyan Petrov" }, role: { bg: "Изследовател", en: "Researcher" }, bio: { bg: "Музикант, социален изследовател и преподавател. Антропология на африканските изкуства, митологии и култури. Работи върху социокултурното значение на африканските ритми като форма на език.", en: "Musician, social researcher and lecturer. Anthropology of African arts, mythologies and cultures, with a focus on African rhythms as a form of language." } },
-  { initials: "ДХ", latin: "DH", name: { bg: "Десислава Христова", en: "Dessislava Hristova" }, role: { bg: "Инспектор учебна дейност", en: "Academic inspector" }, bio: { bg: "Учебна администрация на програмата.", en: "Academic administration of the programme." } },
+  { initials: "ДХ", latin: "DH", name: { bg: "Десислава Христова", en: "Dessislava Hristova" }, role: { bg: "Инспектор учебна дейност", en: "Academic affairs inspector" }, bio: { bg: "Учебна администрация на програмата.", en: "Academic administration of the programme." } },
 ];
 
 export const COUNCIL = [
   { bg: "Доц. д-р Георги Жечев", en: "Assoc. Prof. Dr Gueorgui Jetchev" },
-  { bg: "Проф. д-р Мадлен Данова, заместник-ректор", en: "Prof. Dr Madeleine Danova, vice-rector" },
+  { bg: "Проф. д-р Мадлен Данова, заместник-ректор", en: "Prof. Dr Madeleine Danova, Vice-Rector" },
   { bg: "Проф. д-р Яна Андреева", en: "Prof. Dr Yana Andreeva" },
 ];
 
@@ -362,7 +361,6 @@ export const WIKI = {
   bg: "https://bg.wikipedia.org/wiki/%D0%90%D1%84%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0",
   en: "https://en.wikipedia.org/wiki/African_studies",
   fr: "https://fr.wikipedia.org/wiki/Africanisme_(sciences_humaines_et_naturelles)",
-  de: "https://de.wikipedia.org/wiki/Afrikanistik",
 };
 
 export const SOCIAL = [

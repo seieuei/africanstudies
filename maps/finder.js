@@ -21,46 +21,31 @@ const COPY = {
     label: "Find a room",
     placeholder: "Hall, room or service",
     clear: "Clear search",
-    empty: "Nothing matches",
+    empty: "No matching rooms",
     other: "another floor",
     zoomIn: "Zoom in",
     zoomOut: "Zoom out",
-    fit: "Whole plan",
+    fit: "Show the whole plan",
     close: "Close",
-    notOnPlan: "Not on this plan. Follow the signs for that floor.",
+    notOnPlan: "This room is not on the first-floor plan. Follow the signs for that floor.",
     here: "You are here",
     floors: { 1: "First floor", 2: "Second floor", 3: "Third floor", 4: "Fourth floor", 5: "Fifth floor" },
     wings: { north: "North wing", south: "South wing", center: "Centre", library: "Library", service: "Services" },
   },
   fr: {
-    label: "Chercher une salle",
+    label: "Rechercher une salle",
     placeholder: "Salle, bureau ou service",
     clear: "Effacer la recherche",
     empty: "Aucun résultat",
     other: "autre étage",
-    zoomIn: "Zoom avant",
-    zoomOut: "Zoom arrière",
-    fit: "Tout le plan",
+    zoomIn: "Agrandir",
+    zoomOut: "Réduire",
+    fit: "Afficher tout le plan",
     close: "Fermer",
-    notOnPlan: "Pas sur ce plan. Suivez les indications de l’étage.",
+    notOnPlan: "Cette salle ne figure pas sur ce plan. Suivez les indications de l’étage.",
     here: "Vous êtes ici",
     floors: { 1: "Premier étage", 2: "Deuxième étage", 3: "Troisième étage", 4: "Quatrième étage", 5: "Cinquième étage" },
     wings: { north: "Aile nord", south: "Aile sud", center: "Centre", library: "Bibliothèque", service: "Services" },
-  },
-  de: {
-    label: "Raum suchen",
-    placeholder: "Saal, Raum oder Dienst",
-    clear: "Suche löschen",
-    empty: "Keine Treffer",
-    other: "anderes Stockwerk",
-    zoomIn: "Vergrößern",
-    zoomOut: "Verkleinern",
-    fit: "Gesamter Plan",
-    close: "Schließen",
-    notOnPlan: "Nicht auf diesem Plan. Folgen Sie den Hinweisen zum Stockwerk.",
-    here: "Sie sind hier",
-    floors: { 1: "Erstes Stockwerk", 2: "Zweites Stockwerk", 3: "Drittes Stockwerk", 4: "Viertes Stockwerk", 5: "Fünftes Stockwerk" },
-    wings: { north: "Nordflügel", south: "Südflügel", center: "Mitte", library: "Bibliothek", service: "Dienste" },
   },
 };
 
@@ -92,7 +77,7 @@ export function searchPlaces(places, query) {
   for (const place of places) {
     let score = 0;
     if (place.code && fold(place.code) === q) score = 100;
-    for (const field of [place.nameBg, place.nameEn, place.nameFr, place.nameDe, ...place.aliases]) {
+    for (const field of [place.nameBg, place.nameEn, place.nameFr, ...place.aliases]) {
       if (!field) continue;
       score = Math.max(score, rankText(fold(field), q));
     }
@@ -145,7 +130,6 @@ export function hitTest(places, x, y) {
 function text(lang, place) {
   if (lang === "bg") return place.nameBg;
   if (lang === "fr") return place.nameFr || place.nameEn;
-  if (lang === "de") return place.nameDe || place.nameEn;
   return place.nameEn;
 }
 
@@ -156,7 +140,6 @@ function otherName(lang, place) {
 function placeNote(lang, place) {
   if (lang === "bg") return place.noteBg;
   if (lang === "fr") return place.noteFr || place.noteEn || place.noteBg;
-  if (lang === "de") return place.noteDe || place.noteEn || place.noteBg;
   return place.noteEn || place.noteBg;
 }
 
@@ -183,9 +166,9 @@ function el(tag, attrs, children) {
 
 export async function mountFinder(root, lang) {
   if (!root) return;
-  const t = COPY[lang] || COPY.en;
+  const t = COPY[lang] || COPY.bg;
   const imgUrl = new URL("./rectorate-first-floor.jpg", import.meta.url).href;
-  const dataUrl = new URL("./places.json", import.meta.url).href;
+  const dataUrl = new URL("./places.json?v=20261228b", import.meta.url).href;
 
   root.className = "finder";
   root.replaceChildren();
