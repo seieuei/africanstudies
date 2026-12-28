@@ -7,7 +7,8 @@ try {
   if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
   var q = new URLSearchParams(location.search).get("lang");
   var s = localStorage.getItem("as-lang");
-  var lang = ["bg","en","fr","de"].includes(q) ? q : (["bg","en","fr","de"].includes(s) ? s : "bg");
+  var allowed = ["bg","en","fr"];
+  var lang = allowed.includes(q) ? q : (q ? "bg" : (allowed.includes(s) ? s : "bg"));
   document.documentElement.lang = lang;
 } catch (e) {}
 </script>
@@ -25,13 +26,12 @@ try {
 <link rel="alternate" hreflang="bg" href="https://africanstudies.eu/ekip.html">
 <link rel="alternate" hreflang="en" href="https://africanstudies.eu/ekip.html?lang=en">
 <link rel="alternate" hreflang="fr" href="https://africanstudies.eu/ekip.html?lang=fr">
-<link rel="alternate" hreflang="de" href="https://africanstudies.eu/ekip.html?lang=de">
 <link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/ekip.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=20261228">
+<link rel="stylesheet" href="assets/site.css?v=20261228b">
 </head>
 <body data-page="ekip">
 <a class="skip" href="#main">Към съдържанието</a>
@@ -39,6 +39,6 @@ try {
   <p>Бакалавърска програма „Африканистика“, Софийски университет. За пълното съдържание включете JavaScript. Страници: <a href="index.html">Начало</a>, <a href="programa.html">Програма</a>, <a href="plan.html">План</a>, <a href="razpis.html">Разписание</a>, <a href="rektorat.html">Ректорат</a>, <a href="ekip.html">Екип</a>, <a href="priem.html">Прием</a>, <a href="kariera.html">Реализация</a>, <a href="mosaic.html">African Mosaic</a>, <a href="kontakt.html">Контакт</a>.</p>
 </noscript>
 <div id="app"></div>
-<script type="module" src="assets/render.js?v=20261228"></script>
+<script type="module" src="assets/render.js?v=20261228b"></script>
 </body>
 </html>

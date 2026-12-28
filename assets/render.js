@@ -1,15 +1,16 @@
 import {
   COPY, COUNCIL, DAYS, KINDS, LINKS, NOTES, PAGES, PAGE_META, SCHEDULE, SOCIAL, TEAM, UI, WIKI, YEARS, pick,
-} from "./content.js";
+} from "./content.js?v=20261228b";
 
 const SITE = "https://africanstudies.eu";
+const LANGS = ["bg", "en", "fr"];
 const page = document.body.dataset.page || "home";
 const params = new URLSearchParams(location.search);
 const asked = params.get("lang");
 const stored = localStorage.getItem("as-lang");
-const lang = ["bg", "en", "fr", "de"].includes(asked)
+const lang = LANGS.includes(asked)
   ? asked
-  : ["bg", "en", "fr", "de"].includes(stored) ? stored : "bg";
+  : asked ? "bg" : LANGS.includes(stored) ? stored : "bg";
 localStorage.setItem("as-lang", lang);
 document.documentElement.lang = lang;
 const theme = localStorage.getItem("as-theme") === "dark" ? "dark" : "light";
@@ -95,7 +96,7 @@ function applyDocumentMeta() {
     "og:title": meta.title,
     "og:description": meta.description,
     "og:url": pageUrl(),
-    "og:locale": { bg: "bg_BG", en: "en_GB", fr: "fr_FR", de: "de_DE" }[lang],
+    "og:locale": { bg: "bg_BG", en: "en_GB", fr: "fr_FR" }[lang],
     "og:type": "website",
     "og:site_name": lang === "bg" ? "Африканистика" : c.brand,
   };
@@ -109,7 +110,7 @@ function applyDocumentMeta() {
     node.setAttribute("content", value);
   }
   document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((node) => node.remove());
-  for (const code of ["bg", "en", "fr", "de"]) {
+  for (const code of LANGS) {
     const link = document.createElement("link");
     link.setAttribute("rel", "alternate");
     link.setAttribute("hreflang", code);
@@ -140,7 +141,7 @@ function shell(inner) {
   const moreLinks = MORE.map(([href, id, navIndex]) => navLink(href, id, navIndex)).join("");
   const drawer = DRAWER.map(([href, id, navIndex]) => navLink(href, id, navIndex)).join("");
   const moreOn = MORE.some(([, id]) => id === page);
-  const langs = [["bg", "БГ"], ["en", "EN"], ["fr", "FR"], ["de", "DE"]]
+  const langs = [["bg", "БГ"], ["en", "EN"], ["fr", "FR"]]
     .map(([id, label]) => `<button type="button" class="lang${id === lang ? " on" : ""}" data-lang="${id}" aria-pressed="${id === lang}">${label}</button>`)
     .join("");
   const wiki = WIKI[lang] || WIKI.en;
@@ -454,7 +455,7 @@ document.querySelectorAll("[data-year]").forEach((btn) => {
 });
 
 if (page === "rektorat") {
-  import("../maps/finder.js").then(({ mountFinder }) => {
+  import("../maps/finder.js?v=20261228b").then(({ mountFinder }) => {
     mountFinder(document.getElementById("finder"), lang);
   });
 }
