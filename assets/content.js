@@ -1,7 +1,7 @@
 // @ts-nocheck
 /** BA in African Studies, Sofia University. */
-import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js?v=20261228b";
-export { UI, NOTES, PAGE_META } from "./locales.js?v=20261228b";
+import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js?v=20261228c";
+export { UI, NOTES, PAGE_META } from "./locales.js?v=20261228c";
 
 export const YEARS = [1, 2, 3, 4];
 

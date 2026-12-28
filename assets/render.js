@@ -1,6 +1,6 @@
 import {
   COPY, COUNCIL, DAYS, KINDS, LINKS, NOTES, PAGES, PAGE_META, SCHEDULE, SOCIAL, TEAM, UI, WIKI, YEARS, pick,
-} from "./content.js?v=20261228b";
+} from "./content.js?v=20261228c";
 
 const SITE = "https://africanstudies.eu";
 const LANGS = ["bg", "en", "fr"];
@@ -131,6 +131,25 @@ function applyDocumentMeta() {
 
 const SUN = `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>`;
 const MOON = `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z"/></svg>`;
+const HERO_PATTERN = `<div class="hero-pattern" aria-hidden="true"><svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice"><defs><pattern id="geo" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M40 6l18 18-18 18-18-18z" fill="none" stroke="#E5A93B" stroke-opacity=".28" stroke-width="1.2"/><path d="M8 40h16M56 40h16M40 8v16M40 56v16" stroke="#C8553D" stroke-opacity=".22" stroke-width="1.2"/><circle cx="40" cy="40" r="3.2" fill="#2A7B5F" fill-opacity=".35"/></pattern></defs><rect width="1200" height="640" fill="url(#geo)"/><path d="M980 0h220v640H860c40-90 70-170 80-280 8-92 18-230 40-360z" fill="#1B2A4A" fill-opacity=".35"/><path d="M0 520c180-40 280 20 430-10 160-32 250-90 410-70 90 12 170 48 360 20v180H0z" fill="#14213D" fill-opacity=".45"/></svg></div>`;
+const PAGE_TONE = {
+  programa: "tone-ochre",
+  plan: "tone-indigo",
+  razpis: "tone-indigo",
+  rektorat: "tone-indigo",
+  ekip: "tone-indigo",
+  priem: "tone-terracotta",
+  kariera: "tone-emerald",
+  mosaic: "tone-ochre",
+  kontakt: "tone-terracotta",
+};
+const CARD_ACCENTS = ["accent-terracotta", "accent-ochre", "accent-emerald", "accent-indigo"];
+const PATH_ICONS = [
+  `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 19V7l8-4 8 4v12l-8 4z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3v20"/></svg>`,
+  `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 12h16M12 4c2.5 2.8 2.5 13.2 0 16M12 4c-2.5 2.8-2.5 13.2 0 16"/></svg>`,
+  `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 19V8l7-4 7 4v11"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M9 19v-6h6v6"/></svg>`,
+  `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 6h16v12H4z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M8 10h8M8 14h5"/></svg>`,
+];
 
 function navLink(href, id, navIndex) {
   return `<a class="${id === page ? "on" : ""}" href="${href}">${esc(labelFor(id, navIndex))}</a>`;
@@ -148,7 +167,7 @@ function shell(inner) {
   const social = SOCIAL.map((s) => `<a href="${esc(s.wiki ? wiki : s.href)}">${esc(s.label)}</a>`).join(" · ");
   return `
   <header class="mast">
-    <div class="kente" aria-hidden="true"></div>
+    <div class="accent-bar" aria-hidden="true"></div>
     <div class="bar">
       <a class="brand" href="index.html"><span class="mark">${lang === "bg" ? "СУ" : "SU"}</span><span><span class="word">${esc(c.brand)}</span><span class="sub">${esc(c.brandEn)}</span></span></a>
       <nav class="nav" aria-label="${esc(ui.navLabel)}">
@@ -179,7 +198,7 @@ function shell(inner) {
   </header>
   <main id="main" tabindex="-1">${inner}</main>
   <footer class="foot">
-    <div class="kente" aria-hidden="true"></div>
+    <div class="accent-bar" aria-hidden="true"></div>
     <div class="foot-in">
       <div>
         <p class="word">${esc(c.brand)}</p>
@@ -205,17 +224,27 @@ function shell(inner) {
 }
 
 function head(kicker, title, lead) {
-  return `<header class="pagehead"><div class="wrap"><p class="kicker">${esc(kicker)}</p><h1>${esc(title)}</h1><div class="af-rule" aria-hidden="true"></div>${lead ? `<p class="lead">${esc(lead)}</p>` : ""}</div></header>`;
+  const tone = PAGE_TONE[page] || "tone-indigo";
+  return `<header class="pagehead ${tone}"><div class="wrap"><p class="kicker">${esc(kicker)}</p><h1>${esc(title)}</h1><div class="af-rule" aria-hidden="true"></div>${lead ? `<p class="lead">${esc(lead)}</p>` : ""}</div></header>`;
+}
+
+function formKind(slot) {
+  const bg = slot.form?.bg || "";
+  if (bg.includes("профил учител")) return "teach";
+  if (bg.includes("Лекция и")) return "both";
+  if (bg.startsWith("Лекция")) return "lec";
+  return "sem";
 }
 
 function home() {
   return `
-  <section class="hero-band"><div class="hero">
+  <section class="hero-band">${HERO_PATTERN}<div class="hero">
     <div>
       <p class="kicker">${esc(c.homeKicker)}</p>
       <h1>${esc(c.homeTitle)}</h1>
       <div class="af-rule" aria-hidden="true"></div>
       <p class="lead">${esc(c.homeLead)}</p>
+      <p class="hero-free">${esc(c.free)}</p>
       <div class="row">
         <a class="btn solid" href="razpis.html">${esc(c.ctaSchedule)}</a>
         <a class="btn ghost" href="rektorat.html">${esc(c.ctaMap)}</a>
@@ -225,11 +254,11 @@ function home() {
   </div></section>
   <div class="wrap">
     <div class="grid-2">
-      <section><h2>${esc(c.whoTitle)}</h2><p>${esc(c.whoBody)}</p><p><strong>${esc(c.free)}</strong></p><p class="muted">${esc(c.freeBody)}</p></section>
-      <aside class="card"><h2>${esc(c.nowTitle)}</h2><p>${esc(c.nowBody)}</p></aside>
+      <section class="who-panel"><h2>${esc(c.whoTitle)}</h2><p>${esc(c.whoBody)}</p><div class="callout tuition"><p><strong>${esc(c.free)}</strong></p><p class="muted">${esc(c.freeBody)}</p></div></section>
+      <aside class="card accent-ochre now-panel"><h2>${esc(c.nowTitle)}</h2><p>${esc(c.nowBody)}</p></aside>
     </div>
     <h2>${esc(c.strandsTitle)}</h2>
-    <div class="grid-3">${c.strands.map(([n, t, b]) => `<article class="card"><p class="kicker">${esc(n)}</p><h3>${esc(t)}</h3><p>${esc(b)}</p></article>`).join("")}</div>
+    <div class="grid-3">${c.strands.map(([n, t, b]) => `<article class="card strand-card"><p class="kicker">${esc(n)}</p><h3>${esc(t)}</h3><p>${esc(b)}</p></article>`).join("")}</div>
     <p class="muted">${esc(c.citiesNote)}</p>
     <p class="cities">${esc(c.cities)}</p>
   </div>`;
@@ -237,19 +266,22 @@ function home() {
 
 function programa() {
   const p = PAGES.programa[lang];
-  return head(p.kicker, p.title, p.lead) + `<div class="wrap grid-2">${p.blocks.map(([t, b]) => `<section class="card"><h2>${esc(t)}</h2><p>${esc(b)}</p></section>`).join("")}</div>`;
+  const tracks = PAGES.plan[lang].modules;
+  const pills = tracks.map(([code, title]) => `<span class="pill ${code.toLowerCase()}">${esc(code)} · ${esc(title)}</span>`).join("");
+  return head(p.kicker, p.title, p.lead) + `<div class="wrap"><div class="pills">${pills}</div><div class="grid-2">${p.blocks.map(([t, b], i) => `<section class="card ${CARD_ACCENTS[i % CARD_ACCENTS.length]}"><h2>${esc(t)}</h2><p>${esc(b)}</p></section>`).join("")}</div></div>`;
 }
 
 function plan() {
   const p = PAGES.plan[lang];
   return head(p.kicker, p.title, p.lead) + `<div class="wrap">
-    <div class="grid-3">${p.phases.map(([n, t, b]) => `<article class="phase"><p>${esc(n)}</p><h2>${esc(t)}</h2><p>${esc(b)}</p></article>`).join("")}</div>
-    <p>${esc(p.core)}</p>
+    <div class="grid-3">${p.phases.map(([n, t, b], i) => `<article class="phase tone-${i}"><p>${esc(n)}</p><h2>${esc(t)}</h2><p>${esc(b)}</p></article>`).join("")}</div>
+    <div class="callout ochre"><p>${esc(p.core)}</p></div>
     <h2>${esc(p.modulesTitle)}</h2>
-    <div class="grid-3">${p.modules.map(([code, t, b]) => `<article class="card"><p class="kicker">${esc(code)}</p><h3>${esc(t)}</h3><p>${esc(b)}</p></article>`).join("")}</div>
+    <div class="pills">${p.modules.map(([code, t]) => `<span class="pill ${code.toLowerCase()}">${esc(code)} · ${esc(t)}</span>`).join("")}</div>
+    <div class="grid-3">${p.modules.map(([code, t, b], i) => `<article class="card ${CARD_ACCENTS[i % CARD_ACCENTS.length]}"><p class="kicker">${esc(code)}</p><h3>${esc(t)}</h3><p>${esc(b)}</p></article>`).join("")}</div>
     <div class="grid-2" style="margin-top:1rem">
-      <section class="card"><h2>${esc(p.teachTitle)}</h2><p>${esc(p.teach)}</p></section>
-      <section class="card"><h2>${esc(p.stateTitle)}</h2><p>${esc(p.state)}</p></section>
+      <section class="card accent-emerald"><h2>${esc(p.teachTitle)}</h2><p>${esc(p.teach)}</p></section>
+      <section class="card accent-indigo"><h2>${esc(p.stateTitle)}</h2><p>${esc(p.state)}</p></section>
     </div>
     <h2>${esc(p.themesTitle)}</h2>
     <p class="muted">${esc(p.themesNote)}</p>
@@ -258,7 +290,7 @@ function plan() {
   </div>`;
 }
 
-const EDGE = { fr: "#1f6b3a", en: "#1a4a62", pt: "#c9a227", sw: "#0f3d38", ling: "#1a463c", lit: "#7a2e3a", myth: "#b8432e", af: "#12352c", teach: "#3d5346" };
+const EDGE = { fr: "#1e6b52", en: "#1b2a4a", pt: "#d99b26", sw: "#b84a32", ling: "#2a7b5f", lit: "#9a3b28", myth: "#c8553d", af: "#14213d", teach: "#6b4e0c" };
 
 function razpis() {
   const year = Number(new URLSearchParams(location.search).get("year") || 1);
@@ -269,15 +301,15 @@ function razpis() {
   const cards = DAYS.map((d, i) => {
     const daySlots = slots.filter((s) => s.day === i);
     const body = daySlots.length ? daySlots.map(slotCard).join("") : `<p class="muted">${esc(ui.noClasses)}</p>`;
-    return `<section><h2>${esc(pick(lang, d))}</h2>${body}</section>`;
+    return `<section class="day-block"><h2>${esc(pick(lang, d))}</h2>${body}</section>`;
   }).join("");
-  const rows = slots.map((s) => `<tr><td>${esc(pick(lang, DAYS[s.day]))}</td><td>${esc(s.start)}–${esc(s.end)}</td><td>${esc(pick(lang, s.course))}${s.note ? `<div class="note">${esc(pick(lang, s.note))}</div>` : ""}</td><td>${esc(pick(lang, s.form))}</td><td>${esc(pick(lang, s.teacher))}</td><td>${esc(pick(lang, s.room))}</td></tr>`).join("");
+  const rows = slots.map((s) => `<tr><td>${esc(pick(lang, DAYS[s.day]))}</td><td>${esc(s.start)}–${esc(s.end)}</td><td>${esc(pick(lang, s.course))}${s.note ? `<div class="note">${esc(pick(lang, s.note))}</div>` : ""}</td><td><span class="badge ${formKind(s)}">${esc(pick(lang, s.form))}</span></td><td>${esc(pick(lang, s.teacher))}</td><td>${esc(pick(lang, s.room))}</td></tr>`).join("");
   return head(ui.scheduleKicker, ui.scheduleTitle, ui.scheduleLead) +
     `<div class="wrap"><div class="tabs" id="years">${tabs}</div><ul class="legend">${legend}</ul>${weekGrid(slots)}<div class="m-only">${cards}</div><h2>${esc(ui.listTitle)}</h2><div class="table-wrap"><table><thead><tr>${ui.cols.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div><h2>${esc(ui.notesTitle)}</h2>${NOTES[lang].map((n) => `<p class="card">${esc(n)}</p>`).join("")}</div>`;
 }
 
 function slotCard(s) {
-  return `<article class="card slot" style="border-left-color:${EDGE[s.kind]}"><p class="when">${esc(s.start)}–${esc(s.end)} · ${esc(pick(lang, s.form))}</p><h3>${esc(pick(lang, s.course))}</h3><p>${esc(pick(lang, s.teacher))}</p><p class="muted">${esc(pick(lang, s.room))}</p>${s.note ? `<p class="note">${esc(pick(lang, s.note))}</p>` : ""}</article>`;
+  return `<article class="card slot" style="border-left-color:${EDGE[s.kind]}"><p class="when">${esc(s.start)}–${esc(s.end)} · <span class="badge ${formKind(s)}">${esc(pick(lang, s.form))}</span></p><h3>${esc(pick(lang, s.course))}</h3><p>${esc(pick(lang, s.teacher))}</p><p class="muted">${esc(pick(lang, s.room))}</p>${s.note ? `<p class="note">${esc(pick(lang, s.note))}</p>` : ""}</article>`;
 }
 
 function mins(t) { const [h, m] = t.split(":").map(Number); return h * 60 + m; }
@@ -319,7 +351,7 @@ function rektorat() {
     ["533 / 536", ui.roomBlock],
   ];
   return head(ui.mapKicker, ui.mapTitle, ui.mapLead) +
-    `<div class="wrap"><div id="finder"><figure class="card mapfig"><img src="maps/rectorate-first-floor.jpg" alt="${esc(ui.mapAlt)}"></figure></div><p class="muted">${esc(ui.mapCaption)}</p><p><a href="maps/rectorate-first-floor.pdf">${esc(ui.mapPdf)}</a></p><h2>${esc(ui.roomsTitle)}</h2><p class="muted">${esc(ui.roomsLead)}</p><div class="grid-2">${rooms.map(([n, b]) => `<article class="card"><h3>${esc(n)}</h3><p>${esc(b)}</p></article>`).join("")}</div><p><a href="razpis.html">${esc(ui.toSchedule)}</a></p></div>`;
+    `<div class="wrap"><div class="map-frame"><div id="finder"><figure class="card mapfig"><img src="maps/rectorate-first-floor.jpg" alt="${esc(ui.mapAlt)}"></figure></div></div><p class="muted">${esc(ui.mapCaption)}</p><p><a href="maps/rectorate-first-floor.pdf">${esc(ui.mapPdf)}</a></p><h2>${esc(ui.roomsTitle)}</h2><p class="muted">${esc(ui.roomsLead)}</p><div class="grid-2">${rooms.map(([n, b]) => `<article class="card room-card"><h3>${esc(n)}</h3><p>${esc(b)}</p></article>`).join("")}</div><p><a href="razpis.html">${esc(ui.toSchedule)}</a></p></div>`;
 }
 
 function memberInitials(m) {
@@ -328,37 +360,38 @@ function memberInitials(m) {
 
 function ekip() {
   return head(ui.teamKicker, ui.teamTitle, ui.teamLead) +
-    `<div class="wrap"><p><a href="${LINKS.facultyList}">${esc(ui.facultyLink)}</a></p><div class="grid-2">${TEAM.map((m) => `<article class="card"><p class="kicker">${esc(memberInitials(m))}</p><h2>${esc(pick(lang, m.name))}</h2><p class="muted">${esc(pick(lang, m.role))}</p><p>${esc(pick(lang, m.bio))}</p>${m.hours ? `<p>${esc(pick(lang, m.hours))}</p>` : ""}${m.mail ? `<p><a href="mailto:${esc(m.mail)}">${esc(m.mail)}</a></p>` : ""}${m.href ? `<p><a href="${esc(m.href)}">authors.uni-sofia.bg</a></p>` : ""}</article>`).join("")}</div><h2>${esc(ui.councilTitle)}</h2><ul>${COUNCIL.map((p) => `<li>${esc(pick(lang, p))}</li>`).join("")}</ul></div>`;
+    `<div class="wrap"><p><a href="${LINKS.facultyList}">${esc(ui.facultyLink)}</a></p><div class="grid-2">${TEAM.map((m, i) => `<article class="card team-card ${CARD_ACCENTS[i % CARD_ACCENTS.length]}"><div class="avatar tone-${i % 4}">${esc(memberInitials(m))}</div><div><h2>${esc(pick(lang, m.name))}</h2><p class="role-pill">${esc(pick(lang, m.role))}</p><p>${esc(pick(lang, m.bio))}</p>${m.hours ? `<p>${esc(pick(lang, m.hours))}</p>` : ""}${m.mail ? `<p><a href="mailto:${esc(m.mail)}">${esc(m.mail)}</a></p>` : ""}${m.href ? `<p><a href="${esc(m.href)}">authors.uni-sofia.bg</a></p>` : ""}</div></article>`).join("")}</div><section class="council-band"><h2>${esc(ui.councilTitle)}</h2><ul>${COUNCIL.map((p) => `<li>${esc(pick(lang, p))}</li>`).join("")}</ul></section></div>`;
 }
 
 function priem() {
   return head(ui.applyKicker, ui.applyTitle, ui.applyLead) +
     `<div class="wrap">
       <ul class="points">${ui.applyPoints.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
-      <p><strong>${esc(c.free)}</strong> ${esc(c.freeBody)}</p>
+      <div class="callout tuition"><p><strong>${esc(c.free)}</strong> ${esc(c.freeBody)}</p></div>
       <div class="grid-2">
-        <section class="card"><h2>${esc(ui.applyBgTitle)}</h2><p>${esc(ui.applyBgBody)}</p></section>
-        <section class="card"><h2>${esc(ui.applyIntTitle)}</h2><p>${esc(ui.applyIntBody)}</p></section>
+        <section class="card accent-terracotta"><h2>${esc(ui.applyBgTitle)}</h2><p>${esc(ui.applyBgBody)}</p></section>
+        <section class="card accent-ochre"><h2>${esc(ui.applyIntTitle)}</h2><p>${esc(ui.applyIntBody)}</p></section>
       </div>
       <h2>${esc(ui.feesTitle)}</h2>
-      <p>${esc(ui.feesBody)} <a href="${LINKS.fees}">${esc(ui.feesLink)}</a></p>
+      <div class="callout ochre"><p>${esc(ui.feesBody)} <a href="${LINKS.fees}">${esc(ui.feesLink)}</a></p></div>
       <h2>${esc(ui.officialTitle)}</h2>
-      <ul>${ui.applyLinks.map(([l, h]) => `<li><a href="${h}">${esc(l)}</a></li>`).join("")}</ul>
+      <div class="link-cards">${ui.applyLinks.map(([l, h]) => `<a class="link-card" href="${h}">${esc(l)}</a>`).join("")}</div>
     </div>`;
 }
 
 function kariera() {
   return head(ui.careersKicker, ui.careersTitle, ui.careersLead) +
-    `<div class="wrap"><ul class="points">${ui.careerPoints.map((t) => `<li>${esc(t)}</li>`).join("")}</ul><div class="grid-2">${ui.careerBlocks.map(([t, b]) => `<article class="card"><h2>${esc(t)}</h2><p>${esc(b)}</p></article>`).join("")}</div></div>`;
+    `<div class="wrap"><ul class="points">${ui.careerPoints.map((t) => `<li>${esc(t)}</li>`).join("")}</ul><div class="grid-2">${ui.careerBlocks.map(([t, b], i) => `<article class="card pathway ${CARD_ACCENTS[i % CARD_ACCENTS.length]}"><div class="pathway-icon tone-${i % 4}">${PATH_ICONS[i % PATH_ICONS.length]}</div><h2>${esc(t)}</h2><p>${esc(b)}</p></article>`).join("")}</div></div>`;
 }
 
 function mosaic() {
   return head("ISSN 3033-1412", "African Mosaic", ui.mosaicLead) +
     `<div class="wrap">
+      <p class="issn-badge">ISSN 3033-1412</p>
       <p class="muted">${esc(ui.mosaicCover)}</p>
-      <div class="grid-2">
-        <article class="card"><h2>${esc(ui.vol1)}</h2><p>${esc(ui.vol1Body)}</p><p><a href="mosaic/african-mosaic-2024.pdf">PDF</a></p></article>
-        <article class="card"><h2>${esc(ui.vol2)}</h2><p>${esc(ui.vol2Body)}</p><p><a href="mosaic/african-mosaic-2025.pdf">PDF</a></p></article>
+      <div class="journal">
+        <article class="cover vol1"><span class="issn">ISSN 3033-1412</span><div><h2>${esc(ui.vol1)}</h2><p>${esc(ui.vol1Body)}</p></div><p><a class="btn pdf" href="mosaic/african-mosaic-2024.pdf">PDF</a></p></article>
+        <article class="cover vol2"><span class="issn">ISSN 3033-1412</span><div><h2>${esc(ui.vol2)}</h2><p>${esc(ui.vol2Body)}</p></div><p><a class="btn pdf" href="mosaic/african-mosaic-2025.pdf">PDF</a></p></article>
       </div>
       <p><a href="${LINKS.mosaicNews}">${esc(ui.mosaicNews)}</a></p>
     </div>`;
@@ -366,7 +399,7 @@ function mosaic() {
 
 function kontakt() {
   return head(ui.contactKicker, ui.contactTitle, ui.contactLead) +
-    `<div class="wrap grid-2"><section class="card band"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p>${esc(ui.headHours)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`;
+    `<div class="wrap grid-2"><section class="card band"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card accent-ochre"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p class="callout hours-callout">${esc(ui.headHours)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`;
 }
 
 applyDocumentMeta();
@@ -455,7 +488,7 @@ document.querySelectorAll("[data-year]").forEach((btn) => {
 });
 
 if (page === "rektorat") {
-  import("../maps/finder.js?v=20261228b").then(({ mountFinder }) => {
+  import("../maps/finder.js?v=20261228c").then(({ mountFinder }) => {
     mountFinder(document.getElementById("finder"), lang);
   });
 }

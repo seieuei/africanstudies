@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="African Studies">
-  <rect width="32" height="32" fill="#12352c"/>
-  <rect y="0" width="32" height="4" fill="#14110e"/>
-  <rect y="4" width="32" height="3" fill="#c9a227"/>
-  <rect y="7" width="32" height="4" fill="#1f6b3a"/>
-  <rect y="11" width="32" height="3" fill="#b4332a"/>
-  <path fill="#f6efe2" d="M16 15l7 7-7 7-7-7z"/>
+  <rect width="32" height="32" fill="#14213D"/>
+  <rect y="0" width="32" height="4" fill="#D99B26"/>
+  <rect y="4" width="32" height="3" fill="#1E6B52"/>
+  <rect y="7" width="32" height="3" fill="#C8553D"/>
+  <path fill="#FAF6EF" d="M16 14l7 7-7 7-7-7z"/>
 </svg>
