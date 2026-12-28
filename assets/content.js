@@ -1,7 +1,7 @@
 // @ts-nocheck
 /** BA in African Studies, Sofia University. */
-import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js?v=20261228c";
-export { UI, NOTES, PAGE_META } from "./locales.js?v=20261228c";
+import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js?v=20261228d";
+export { UI, NOTES, PAGE_META } from "./locales.js?v=20261228d";
 
 export const YEARS = [1, 2, 3, 4];
 
@@ -146,7 +146,7 @@ export const COPY = {
       ["Град", "София"],
     ],
     whoTitle: "За кого е",
-    whoBody: "За студенти, които искат сериозно филологическо образование и обосновано разбиране за езиковото, литературното, културното, историческото и социално-икономическото многообразие на Африка. Обучението е във Факултета по класически и нови филологии, катедра „Африканистика и Индо-тихоокеански изследвания“.",
+    whoBody: "За студенти, които искат сериозно филологическо образование и задълбочено разбиране за езиковото, литературното, културното, историческото и социално-икономическото многообразие на Африка. Обучението е във Факултета по класически и нови филологии, катедра „Африканистика и Индо-тихоокеански изследвания“.",
     strandsTitle: "Три посоки",
     strands: [
       ["01", "Езици", "Английски до B2–C1; френски или португалски като втори език; един или два африкански езика — суахили, малагашки, африканс. Арабски и хинди са сред избираемите."],
@@ -266,7 +266,7 @@ export const PAGES = {
       themesTitle: "Теми, които се преподават",
       themesNote: "Това не е пълен учебен план, а области, свързани с екипа. Точните дисциплини, часове и кредити са във випусковите планове на СУ.",
       themes: [
-        "Академичен английски, практическа синтактика, английски език",
+        "Академичен английски, практически синтаксис, английски език",
         "Увод в англофонските африкански литератури",
         "Източноафрикански литератури",
         "Франкофонски африкански литератури",
@@ -323,7 +323,7 @@ export const PAGES = {
 export const TEAM = [
   { initials: "ГРС", latin: "GRS", name: { bg: "Доц. д-р Галина Русева-Соколова", en: "Assoc. Prof. Dr Galina Ruseva-Sokolova" }, role: { bg: "Ръководител на катедрата", en: "Head of department" }, bio: { bg: "Специалист по предмодерна литература на Северна Индия. Научните ѝ интереси обхващат културните контакти между Европа и Индия, индуизма в съпоставителна перспектива и религиозната антропология.", en: "A specialist in premodern literature of North India. Her research covers cultural contacts between Europe and India, Hinduism in a comparative perspective, and religious anthropology." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=95857e95-1027-4b51-8ee8-089321626f72", hours: { bg: "Приемно време: сряда, 12:00–14:00, онлайн.", en: "Office hours: Wednesday, 12:00–14:00, online." }, mail: "g.sokolova@uni-sofia.bg" },
   { initials: "ГЖ", latin: "GJ", name: { bg: "Доц. д-р Георги Жечев", en: "Assoc. Prof. Dr Gueorgui Jetchev" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Фонетика и фонология на френския език; романски и славянски фонологични процеси; многоезичие и франкофония в Югоизточна Европа. Ръководи магистърската програма „Франкофония, многоезичие и интеркултурна медиация“.", en: "French phonetics and phonology; Romance and Slavic phonological processes; multilingualism and Francophonie in South-East Europe. He directs the master’s programme Francophonie, Plurilingualism and Intercultural Mediation." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=2c251f98-76f9-48cf-aec8-9daec58d1205" },
-  { initials: "ПХ", latin: "PH", name: { bg: "Гл. ас. д-р Пенка Христова", en: "Chief Asst. Prof. Dr Penka Hristova" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Социолингвистика на Африка; аспекти на африканистиката; практическа синтактика; академичен английски; езикова политика; английският като лингва франка в Африка; християнството в съвременна Африка.", en: "Sociolinguistics of Africa; aspects of African studies; practical syntax; academic English; language policy; English as a lingua franca in Africa; Christianity in contemporary Africa." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=4357654f-dd25-43e9-99f9-fc22b7685439" },
+  { initials: "ПХ", latin: "PH", name: { bg: "Гл. ас. д-р Пенка Христова", en: "Chief Asst. Prof. Dr Penka Hristova" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Социолингвистика на Африка; аспекти на африканистиката; практически синтаксис; академичен английски; езикова политика; английският като лингва франка в Африка; християнството в съвременна Африка.", en: "Sociolinguistics of Africa; aspects of African studies; practical syntax; academic English; language policy; English as a lingua franca in Africa; Christianity in contemporary Africa." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=4357654f-dd25-43e9-99f9-fc22b7685439" },
   { initials: "МП", latin: "MP", name: { bg: "Гл. ас. д-р Марина Полякова", en: "Chief Asst. Prof. Dr Marina Polyakova" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Английски, френски, литература, медии, комуникации и социални изследвания на пола. Афро-диаспорни, постколониални и деколониални изследвания; модернизъм и постмодернизъм; автобиография; етнически литератури и женско писане.", en: "English, French, literature, media, communications and gender studies. Afro-diasporic, postcolonial and decolonial studies; modernism and postmodernism; autobiography; ethnic literatures and women’s writing." } },
   { initials: "СП", latin: "SP", name: { bg: "Гл. ас. д-р Стилияна Петкова", en: "Chief Asst. Prof. Dr Stiliyana Petkova" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Франкофонски африкански литератури; превод от френски.", en: "Francophone African literatures; translation from French." }, href: "https://authors.uni-sofia.bg/AuthorPublications.aspx?id=67fc1f76-ff41-4059-9590-608a0ee31bd3" },
   { initials: "ММ", latin: "MM", name: { bg: "Гл. ас. д-р Мартин Миланов", en: "Chief Asst. Prof. Dr Martin Milanov" }, role: { bg: "Преподавател", en: "Lecturer" }, bio: { bg: "Външна политика на ЕС и Китай; международни организации и многостранна дипломация; геополитика в XXI век.", en: "EU and China foreign policy; international organisations and multilateral diplomacy; geopolitics in the 21st century." } },
