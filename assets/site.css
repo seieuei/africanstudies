@@ -181,8 +181,8 @@ html[data-theme="dark"] .mast { background: color-mix(in srgb, #0e1628 88%, #1b2
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(90deg, rgba(20, 33, 61, 0.78) 0%, rgba(20, 33, 61, 0.7) 52%, rgba(20, 33, 61, 0.5) 100%),
-    linear-gradient(125deg, rgba(200, 85, 61, 0.46) 0%, rgba(217, 155, 38, 0.32) 34%, rgba(163, 59, 107, 0.42) 66%, rgba(27, 42, 74, 0.55) 100%);
+    linear-gradient(90deg, rgba(20, 33, 61, 0.7) 0%, rgba(20, 33, 61, 0.52) 48%, rgba(20, 33, 61, 0.28) 100%),
+    linear-gradient(125deg, rgba(200, 85, 61, 0.34) 0%, rgba(217, 155, 38, 0.2) 34%, rgba(163, 59, 107, 0.28) 66%, rgba(27, 42, 74, 0.38) 100%);
 }
 .hero-cover {
   display: none;
@@ -233,7 +233,15 @@ html[data-theme="dark"] .band-indigo { background: #0b1220; color: #faf6ef; }
   font-family: var(--sans);
 }
 html[data-theme="dark"] .kicker { color: #f0c36a; }
-.hero-band .kicker { color: #f0c36a; }
+.hero-band .kicker,
+html[data-theme="dark"] .hero-band .kicker { color: #fff4cc; }
+@media (max-width: 799px) {
+  .hero-overlay {
+    background-image:
+      linear-gradient(180deg, rgba(20, 33, 61, 0.6), rgba(20, 33, 61, 0.68)),
+      linear-gradient(125deg, rgba(200, 85, 61, 0.28) 0%, rgba(217, 155, 38, 0.16) 40%, rgba(27, 42, 74, 0.42) 100%);
+  }
+}
 .hero-band .lead { color: #faf6ef; }
 .hero-band .hero-free {
   color: #14213d;
@@ -902,13 +910,29 @@ html[data-theme="dark"] .band-ochre p { color: #faf6ef; }
   padding: 0.4rem 0 1rem;
 }
 .gallery-link { display: block; overflow: hidden; }
-.gallery-link img, .photo-thumb img, .event-teaser img, .band-photo img {
+.gallery-link img, .photo-thumb img, .band-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.gallery-link img { aspect-ratio: 4 / 3; height: 100%; }
+.event-teaser { overflow: hidden; }
+.event-teaser-media {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  margin-bottom: 0.7rem;
+  background: #1b2a4a;
+}
+.event-teaser-media picture,
+.event-teaser-media img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-.gallery-link img { aspect-ratio: 4 / 3; }
 .band-photo { margin: 0 0 1.1rem; }
 .band-photo img { max-height: 22rem; border-radius: 1.1rem; }
 .event-list { display: grid; gap: 1.2rem; }
@@ -927,7 +951,21 @@ html[data-theme="dark"] .band-ochre p { color: #faf6ef; }
   border-radius: 0.8rem;
   overflow: hidden;
 }
-.photo-thumb img { aspect-ratio: 4 / 3; }
+.photo-thumb img { aspect-ratio: 4 / 3; height: 100%; }
+.photo-thumb.is-poster {
+  background: #14213d;
+  display: block;
+  aspect-ratio: 1600 / 745;
+}
+.photo-thumb.is-poster picture,
+.photo-thumb.is-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: #14213d;
+}
 .event-title-card {
   min-height: 8.5rem;
   border-radius: 1rem;
@@ -993,7 +1031,27 @@ html[data-theme="dark"] .band-cream .social-links a {
 }
 .lightbox-close { grid-column: 1 / -1; justify-self: end; padding: 0.4rem 0.9rem; }
 body.lightbox-open { overflow: hidden; }
-.event-teaser img { aspect-ratio: 4 / 3; border-radius: 0.8rem; margin-bottom: 0.7rem; }
+.pagehead.faq-pagehead,
+html[data-theme="dark"] .pagehead.faq-pagehead {
+  background-color: #1b2a4a;
+  background-image: none;
+  color: #faf6ef;
+  box-shadow: inset 0 6px 0 #c8553d, inset 0 12px 0 #d99b26, inset 0 18px 0 #1e6b52;
+}
+.faq-pagehead h1,
+.faq-pagehead .lead,
+.faq-pagehead .kicker,
+html[data-theme="dark"] .faq-pagehead h1,
+html[data-theme="dark"] .faq-pagehead .lead,
+html[data-theme="dark"] .faq-pagehead .kicker { color: #faf6ef; }
+.faq-pagehead .kicker,
+html[data-theme="dark"] .faq-pagehead .kicker { color: #fff4cc; }
+.faq-item { border-left: 6px solid #c8553d; }
+.faq-item:nth-child(3n+2) { border-left-color: #d99b26; }
+.faq-item:nth-child(3n) { border-left-color: #1e6b52; }
+.faq-photo { margin: 0 0 1rem; }
+.faq-photo picture, .faq-photo img { display: block; width: 100%; }
+.faq-photo img { max-height: 16rem; object-fit: cover; border-radius: 1rem; }
 @media (min-width: 800px) {
   .gallery-band { grid-template-columns: repeat(4, 1fr); }
   .photo-grid { grid-template-columns: repeat(3, 1fr); }

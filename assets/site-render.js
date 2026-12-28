@@ -335,7 +335,8 @@ function shell(inner) {
 
 function head(kicker, title, lead) {
   const tone = PAGE_TONE[page] || "tone-indigo";
-  return `<header class="pagehead ${tone}"><div class="wrap"><p class="kicker">${esc(kicker)}</p><h1>${esc(title)}</h1><div class="af-rule" aria-hidden="true"></div>${lead ? `<p class="lead">${esc(lead)}</p>` : ""}</div></header>`;
+  const extra = page === "vaprosi" ? " faq-pagehead" : "";
+  return `<header class="pagehead ${tone}${extra}"><div class="wrap"><p class="kicker">${esc(kicker)}</p><h1>${esc(title)}</h1><div class="af-rule" aria-hidden="true"></div>${lead ? `<p class="lead">${esc(lead)}</p>` : ""}</div></header>`;
 }
 
 function divider() {
@@ -471,9 +472,9 @@ function home() {
     </div>`)}
   ${gallery.length ? `${divider()}<section class="band band-indigo band-bleed"><div class="wrap"><h2>${esc(ui.galleryTitle)}</h2><p>${esc(ui.galleryLead)}</p></div><div class="gallery-band">${gallery.map((img) => `<a class="gallery-link" href="sabitiya.html">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 700px) 46vw, 12vw" })}</a>`).join("")}</div><div class="wrap"><p><a class="btn pdf" href="sabitiya.html">${esc(ui.galleryCta)}</a></p></div></section>` : ""}
   ${latest.length ? band("cream", `<h2>${esc(ui.latestEventsTitle)}</h2><div class="grid-3">${latest.map((event, i) => {
-    const img = eventImages(event)[0];
+    const img = eventImages(event).find((item) => !item.poster) || null;
     const media = img
-      ? `<a href="sabitiya.html#${esc(event.id)}">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 800px) 100vw, 22rem" })}</a>`
+      ? `<a class="event-teaser-media" href="sabitiya.html#${esc(event.id)}">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 800px) 100vw, 22rem" })}</a>`
       : `<div class="event-title-card tone-${i % 4}"><p>${esc(loc(event, "title"))}</p></div>`;
     return `<article class="card event-teaser">${media}<p class="kicker">${esc(formatEventDate(event))}</p><h3>${esc(loc(event, "title"))}</h3><p>${esc(loc(event, "place"))}</p></article>`;
   }).join("")}</div><p><a href="sabitiya.html">${esc(ui.latestEventsCta)}</a></p>`) : ""}
@@ -638,7 +639,9 @@ function vaprosi() {
     const official = LINKS[item.official[0]] || LINKS.su;
     return `<details class="faq-item"><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p><p><a href="${esc(item.site[0])}">${esc(ui.faqSite)}: ${esc(item.site[1])}</a> · <a href="${esc(official)}">${esc(ui.faqOfficial)}: ${esc(item.official[1])}</a></p></details>`;
   }).join("");
-  return head(ui.faqKicker, ui.faqTitle, ui.faqLead) + band("cream", `<div class="faq-list">${blocks}</div>`);
+  const photo = findImage("burgas-festival-05");
+  const figure = photo ? `<figure class="faq-photo">${pictureTag(photo, { thumb: false, lazy: true, sizes: "(max-width: 800px) 100vw, 40rem" })}</figure>` : "";
+  return head(ui.faqKicker, ui.faqTitle, ui.faqLead) + band("cream", `${figure}<div class="faq-list">${blocks}</div>`);
 }
 
 function jsonLdFor() {
@@ -665,7 +668,7 @@ function jsonLdFor() {
     "@type": "EducationalOccupationalProgram",
     "@id": `${SITE}/#programme`,
     name: lang === "bg" ? "Африканистика" : lang === "fr" ? "Études africaines" : "African Studies",
-    url: langHref(lang, "programa"),
+    url: `${SITE}${langHref(lang, "programa")}`,
     provider: { "@id": `${SITE}/#university` },
     educationalProgramMode: "full-time",
     inLanguage: "en",
@@ -684,13 +687,14 @@ function jsonLdFor() {
   const graph = [university, programme, periodical];
   if (page === "sabitiya" && EVENTS?.events) {
     for (const event of EVENTS.events) {
+      if (event.date_note || !loc(event, "place")) continue;
       graph.push({
         "@type": "Event",
         name: loc(event, "title"),
         startDate: event.date,
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
         eventStatus: "https://schema.org/EventScheduled",
-        location: loc(event, "place") ? { "@type": "Place", name: loc(event, "place") } : undefined,
+        location: { "@type": "Place", name: loc(event, "place") },
         description: loc(event, "description"),
         url: event.source_url,
         organizer: { "@id": `${SITE}/#department` },
@@ -734,7 +738,7 @@ function eventCard(event, index) {
   const place = loc(event, "place");
   const videos = event.videos || [];
   const grid = images.length
-    ? `<div class="photo-grid">${images.map((img, i) => `<a class="photo-thumb" href="${esc(img.webp)}" data-lightbox="${esc(event.id)}" data-index="${i}" aria-label="${esc(ui.eventsOpenPhoto)}: ${esc(loc(img, "alt"))}">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 700px) 46vw, 14rem" })}</a>`).join("")}</div>`
+    ? `<div class="photo-grid">${images.map((img, i) => `<a class="photo-thumb${img.poster ? " is-poster" : ""}" href="${esc(img.webp)}" data-lightbox="${esc(event.id)}" data-index="${i}" aria-label="${esc(ui.eventsOpenPhoto)}: ${esc(loc(img, "alt"))}">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 700px) 46vw, 14rem" })}</a>`).join("")}</div>`
     : `<div class="event-title-card tone-${index % 4}"><p class="kicker">${esc(formatEventDate(event))}</p><h3>${esc(loc(event, "title"))}</h3></div>`;
   return `<article class="card event-card" id="${esc(event.id)}">
     <p class="kicker">${esc(formatEventDate(event))}</p>

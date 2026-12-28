@@ -168,7 +168,7 @@ export async function mountFinder(root, lang) {
   if (!root) return;
   const t = COPY[lang] || COPY.bg;
   const imgUrl = new URL("./rectorate-first-floor.jpg", import.meta.url).href;
-  const dataUrl = new URL("./places.json?v=20261229b", import.meta.url).href;
+  const dataUrl = new URL("./places.json?v=20261229c", import.meta.url).href;
 
   root.className = "finder";
   root.replaceChildren();

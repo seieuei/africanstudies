@@ -9,7 +9,7 @@ export const FAQ = {
     },
     {
       q: "Колко трае обучението и на какъв език е?",
-      a: "Степента е бакалавър, срокът е 8 семестъра, а основният език на обучение е английски. Градът е София.",
+      a: "Програмата е бакалавърска и продължава 8 семестъра. Основният език на обучение е английски. Обучението е в София.",
       site: ["plan.html", "Учебен план"],
       official: ["degreeEn", "African Studies (in English) на сайта на СУ"],
     },
@@ -39,9 +39,9 @@ export const FAQ = {
     },
     {
       q: "Има ли такса?",
-      a: "За български граждани и граждани на ЕС програмата е безплатна, както посочва самата програма. В официалната таблица на СУ с такси в евро за студенти от държави извън ЕС за 2025/2026 г. „African Studies (in English)“ е посочена със сума 2 900 евро (редовна форма). Тази сума важи само за тази учебна година и този документ.",
+      a: "За български граждани и граждани на ЕС програмата е безплатна, както посочва самата програма. В официалната таблица на СУ за 2025/2026 г. таксата за студенти от държави извън ЕС, редовна форма, за „African Studies (in English)“ е 2 900 евро. Тази сума важи само за учебната 2025/2026 г. и за този документ. Актуалните такси са на официалната страница на СУ.",
       site: ["priem.html", "Прием"],
-      official: ["fees", "Таблица с такси 2025/2026 (PDF, СУ)"],
+      official: ["feesCurrentBg", "Актуални такси на сайта на СУ"],
     },
     {
       q: "Къде е разписанието и къде се провеждат часовете?",
@@ -71,7 +71,7 @@ export const FAQ = {
     },
     {
       q: "How long is the degree, and in which language is it taught?",
-      a: "The degree is a bachelor’s programme lasting 8 semesters. The language of instruction is English. The city is Sofia.",
+      a: "The programme is a bachelor’s degree lasting 8 semesters. It is taught in English, in Sofia.",
       site: ["plan.html", "Curriculum"],
       official: ["degreeEn", "African Studies (in English) on the SU site"],
     },
@@ -95,15 +95,15 @@ export const FAQ = {
     },
     {
       q: "How do I apply?",
-      a: "African Studies has no separate admissions process outside Sofia University. You apply for the BA in African Studies (taught in English) in the Faculty of Classical and Modern Philology. Ranking rules are published on the university admissions pages.",
+      a: "African Studies has no separate admissions process outside Sofia University. You apply for the BA in African Studies (taught in English) in the Faculty of Classical and Modern Philology. The scoring and ranking rules are published on the university admissions pages.",
       site: ["priem.html", "Admissions"],
       official: ["bachelorsEn", "Bachelor’s degree programmes in English"],
     },
     {
       q: "Is there a tuition fee?",
-      a: "As the programme itself states, the BA is tuition-free for Bulgarian and EU citizens. In Sofia University’s official euro fee table for non-EU students in 2025/2026, “African Studies (in English)” is listed at €2,900 (full-time). That amount applies only to that academic year and that document.",
+      a: "As the programme itself states, the BA is tuition-free for Bulgarian and EU citizens. In Sofia University’s official fee table for 2025/2026, the full-time fee for non-EU students in “African Studies (in English)” is €2,900. That amount applies only to the 2025/2026 academic year and to that document. Current fees are on the official Sofia University page.",
       site: ["priem.html", "Admissions"],
-      official: ["fees", "Fee table 2025/2026 (PDF, SU)"],
+      official: ["feesCurrent", "Current tuition fees on the SU site"],
     },
     {
       q: "Where is the timetable, and where are classes held?",
@@ -127,13 +127,13 @@ export const FAQ = {
   fr: [
     {
       q: "En quoi consiste la formation ?",
-      a: "Les études africaines sont la seule licence de ce type en Bulgarie : un cursus philologique complet, avec l’anglais comme première langue et le français ou le portugais comme deuxième, ainsi que des langues, des littératures et des sociétés africaines. Les enseignements ont lieu à la Faculté de lettres classiques et modernes.",
+      a: "Les études africaines sont la seule licence de ce type en Bulgarie : un cursus philologique complet, avec l’anglais comme première langue et le français ou le portugais comme deuxième, ainsi que des langues, des littératures et des sociétés africaines. Les enseignements ont lieu à la Faculté de philologie classique et moderne.",
       site: ["programa.html", "Programme"],
       official: ["degreeEn", "African Studies (in English) sur le site de l’Université de Sofia"],
     },
     {
       q: "Quelle est la durée, et en quelle langue se fait l’enseignement ?",
-      a: "Il s’agit d’une licence de 8 semestres. La langue d’enseignement est l’anglais. La ville est Sofia.",
+      a: "La formation est une licence de 8 semestres. Elle est enseignée en anglais, à Sofia.",
       site: ["plan.html", "Plan d’études"],
       official: ["degreeEn", "African Studies (in English) sur le site de l’Université de Sofia"],
     },
@@ -157,15 +157,15 @@ export const FAQ = {
     },
     {
       q: "Comment candidater ?",
-      a: "Les études africaines n’organisent pas d’admission distincte en dehors de l’Université de Sofia. Vous candidatez à la licence Études africaines (en anglais) de la Faculté de lettres classiques et modernes. Le classement est publié sur les pages d’admission de l’université.",
+      a: "Les études africaines n’organisent pas d’admission distincte en dehors de l’Université de Sofia. Vous candidatez à la licence Études africaines (en anglais) de la Faculté de philologie classique et moderne. Le classement est publié sur les pages d’admission de l’université.",
       site: ["priem.html", "Admission"],
       official: ["international", "Étudiants internationaux"],
     },
     {
       q: "Y a-t-il des droits d’inscription ?",
-      a: "Pour les citoyens bulgares et de l’UE, la formation est gratuite, comme le programme lui-même l’indique. Dans le tableau officiel des droits en euros pour les étudiants hors UE en 2025/2026, « African Studies (in English) » est indiqué à 2 900 euros (temps plein). Ce montant ne vaut que pour cette année universitaire et ce document.",
+      a: "Pour les citoyens bulgares et de l’UE, la formation est gratuite, comme le programme lui-même l’indique. Dans le tableau officiel de l’Université de Sofia pour 2025/2026, les droits pour les étudiants hors UE, à temps plein, en « African Studies (in English) » sont de 2 900 euros. Ce montant ne vaut que pour l’année universitaire 2025/2026 et pour ce document. Les droits en vigueur figurent sur la page officielle de l’Université de Sofia.",
       site: ["priem.html", "Admission"],
-      official: ["fees", "Tableau des droits 2025/2026 (PDF, Université de Sofia)"],
+      official: ["feesCurrent", "Droits d’inscription en vigueur sur le site de l’Université de Sofia"],
     },
     {
       q: "Où trouver l’emploi du temps, et où ont lieu les cours ?",
@@ -177,11 +177,11 @@ export const FAQ = {
       q: "Où se trouve le Rectorat ?",
       a: "Le Rectorat de l’Université de Sofia se trouve au 15, boulevard Tsar Osvoboditel, Sofia 1504. « Vous êtes ici » sur le plan est un repère d’orientation, et non le bureau du programme.",
       site: ["rektorat.html", "Rectorat"],
-      official: ["fcml", "Faculté de lettres classiques et modernes"],
+      official: ["fcml", "Faculté de philologie classique et moderne"],
     },
     {
       q: "Comment contacter le programme ?",
-      a: "Pour toute question sur la licence, écrivez à african.studies@fcml.uni-sofia.bg. La directrice du département est la Dr (maître de conférences) Galina Ruseva-Sokolova. Heures de réception : mercredi, 12:00–14:00, en ligne.",
+      a: "Pour toute question sur la licence, écrivez à african.studies@fcml.uni-sofia.bg. La directrice du département est Galina Ruseva-Sokolova, Dr (maître de conférences). Heures de réception : mercredi, 12:00–14:00, en ligne.",
       site: ["kontakt.html", "Contact"],
       official: ["deptEn", "Le département sur le site de l’Université de Sofia"],
     },

@@ -355,6 +355,8 @@ export const LINKS = {
   plans: "https://www.uni-sofia.bg/index.php/bul/universitet_t/fakulteti/fakultet_po_klasicheski_i_novi_filologii/uchebni_planove/afrikanistika",
   facultyList: "https://www.uni-sofia.bg/index.php/bul/universitet_t/fakulteti/fakultet_po_klasicheski_i_novi_filologii/katedri/afrikanistika_i_indo_tihookeanski_izsledvaniya/prepodavateli",
   fees: "https://www.uni-sofia.bg/index.php/eng/content/download/336010/2164479/version/2/file/Fees+2025-2026+English+RD+19-550-24.09.25.pdf",
+  feesCurrent: "https://www.uni-sofia.bg/index.php/eng/admission/international_students/tuition_fees_in_sofia_university_for_the_academic_2026_2027_year",
+  feesCurrentBg: "https://www.uni-sofia.bg/index.php/bul/priem/godishni_taksi_za_uchebnata_2026_2027_g",
   admitBg: "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie",
   ranking: "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2026/baloobrazuvane",
   bachelorsEn: "https://www.uni-sofia.bg/index.php/eng/admission/international_students/bachelor_s_degree_programs_in_english",
