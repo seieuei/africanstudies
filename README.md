@@ -17,4 +17,4 @@ If an older copy is already on the server, replace leftover folders and files so
 - Light and dark mode. The choice stays in the browser.
 - `sitemap.xml` and `robots.txt` for the current pages.
 
-Plain HTML, CSS and JavaScript. No build step. Asset links use `?v=20261228d` so a new upload is not held by an old cache.
+Plain HTML, CSS and JavaScript. No build step. Asset links use `?v=20261228e` so a new upload is not held by an old cache.

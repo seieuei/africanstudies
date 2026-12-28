@@ -1,6 +1,6 @@
 import {
   COPY, COUNCIL, DAYS, KINDS, LINKS, NOTES, PAGES, PAGE_META, SCHEDULE, SOCIAL, TEAM, UI, WIKI, YEARS, pick,
-} from "./content.js?v=20261228d";
+} from "./content.js?v=20261228e";
 
 const SITE = "https://africanstudies.eu";
 const LANGS = ["bg", "en", "fr"];
@@ -497,7 +497,7 @@ document.querySelectorAll("[data-year]").forEach((btn) => {
 });
 
 if (page === "rektorat") {
-  import("../maps/finder.js?v=20261228d").then(({ mountFinder }) => {
+  import("../maps/finder.js?v=20261228e").then(({ mountFinder }) => {
     mountFinder(document.getElementById("finder"), lang);
   });
 }
