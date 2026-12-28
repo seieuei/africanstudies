@@ -1,7 +1,7 @@
 // @ts-nocheck
 /** BA in African Studies, Sofia University. */
-import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js?v=20261228e";
-export { UI, NOTES, PAGE_META } from "./locales.js?v=20261228e";
+import { extendContent, courseLD, noteLD, roomLD, teacherLD, formLD } from "./locales.js";
+export { UI, NOTES, PAGE_META } from "./locales.js";
 
 export const YEARS = [1, 2, 3, 4];
 
@@ -128,9 +128,12 @@ export const COPY = {
       ["/kontakt", "Контакт"],
     ],
     more: [
+      ["/sabitiya", "Събития"],
+      ["/vaprosi", "Въпроси"],
       ["/kariera", "Реализация"],
       ["/mosaic", "African Mosaic"],
     ],
+    ctaApply: "Прием",
     disclaimer: "Този сайт представя бакалавърската програма „Африканистика“ към Факултета по класически и нови филологии. Прием, такси и учебни планове определя Софийският университет — винаги сверявайте с официалните страници.",
     address: "София 1504, бул. „Цар Освободител“ 15",
     email: "african.studies@fcml.uni-sofia.bg",
@@ -183,9 +186,12 @@ export const COPY = {
       ["/kontakt", "Contact"],
     ],
     more: [
+      ["/sabitiya", "Events"],
+      ["/vaprosi", "FAQ"],
       ["/kariera", "Careers"],
       ["/mosaic", "African Mosaic"],
     ],
+    ctaApply: "Apply",
     disclaimer: "This site presents the BA in African Studies in the Faculty of Classical and Modern Philology. Admissions, fees and curricula are set by Sofia University — always check the official pages.",
     address: "15 Tsar Osvoboditel Blvd, Sofia 1504",
     email: "african.studies@fcml.uni-sofia.bg",
@@ -363,10 +369,14 @@ export const WIKI = {
   fr: "https://fr.wikipedia.org/wiki/Africanisme_(sciences_humaines_et_naturelles)",
 };
 
+export const FACEBOOK_URL = "https://www.facebook.com/AfrcanStusiesSU/";
+export const INSTAGRAM_URL = "https://www.instagram.com/africastudiessu1324/";
+export const YOUTUBE_URL = "https://www.youtube.com/@africanstudiesSU";
+
 export const SOCIAL = [
-  { label: "Facebook", href: "https://www.facebook.com/share/1CTLe3jWhG/?mibextid=wwXIfr" },
-  { label: "YouTube", href: "https://www.youtube.com/@africanstudiesSU" },
-  { label: "Instagram", href: "https://www.instagram.com/africastudiessu1324" },
+  { label: "Facebook", href: FACEBOOK_URL },
+  { label: "Instagram", href: INSTAGRAM_URL },
+  { label: "YouTube", href: YOUTUBE_URL },
   { label: "LinkedIn", href: "https://www.linkedin.com/company/144598947/" },
   { label: "Wikipedia", href: WIKI.bg, wiki: true },
 ];

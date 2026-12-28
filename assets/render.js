@@ -1,6 +1,6 @@
 import {
   COPY, COUNCIL, DAYS, KINDS, LINKS, NOTES, PAGES, PAGE_META, SCHEDULE, SOCIAL, TEAM, UI, WIKI, YEARS, pick,
-} from "./content.js?v=20261228e";
+} from "./content.js?v=20261229a";
 
 const SITE = "https://africanstudies.eu";
 const LANGS = ["bg", "en", "fr"];
@@ -26,6 +26,7 @@ const PRIMARY = [
   ["ekip.html", "ekip", 5],
 ];
 const MORE = [
+  ["sabitiya.html", "sabitiya", null],
   ["rektorat.html", "rektorat", 4],
   ["kariera.html", "kariera", null],
   ["mosaic.html", "mosaic", null],
@@ -48,6 +49,89 @@ const PATHS = {
   kariera: "/kariera.html",
   mosaic: "/mosaic.html",
   kontakt: "/kontakt.html",
+  sabitiya: "/sabitiya.html",
+};
+
+const CACHE = "20261229a";
+let EVENTS = null;
+const PHOTO_DIMS = {
+  "photos/hero-djembe.jpg": [944, 630],
+  "photos/hero-djembe.webp": [944, 630],
+  "events/2026-burgas-festival/burgas-festival-poster.jpg": [1600, 745],
+  "events/2026-burgas-festival/burgas-festival-poster.webp": [1600, 745],
+  "events/2026-burgas-festival/burgas-festival-poster-thumb.webp": [600, 279],
+  "events/2026-burgas-festival/burgas-festival-01.jpg": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-01.webp": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-01-thumb.webp": [600, 450],
+  "events/2026-burgas-festival/burgas-festival-02.jpg": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-02.webp": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-02-thumb.webp": [600, 450],
+  "events/2026-burgas-festival/burgas-festival-03.jpg": [900, 1600],
+  "events/2026-burgas-festival/burgas-festival-03.webp": [900, 1600],
+  "events/2026-burgas-festival/burgas-festival-03-thumb.webp": [338, 600],
+  "events/2026-burgas-festival/burgas-festival-04.jpg": [1200, 1600],
+  "events/2026-burgas-festival/burgas-festival-04.webp": [1200, 1600],
+  "events/2026-burgas-festival/burgas-festival-04-thumb.webp": [450, 600],
+  "events/2026-burgas-festival/burgas-festival-05.jpg": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-05.webp": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-05-thumb.webp": [600, 450],
+  "events/2026-burgas-festival/burgas-festival-06.jpg": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-06.webp": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-06-thumb.webp": [600, 450],
+  "events/2026-burgas-festival/burgas-festival-07.jpg": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-07.webp": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-07-thumb.webp": [600, 450],
+  "events/2026-burgas-festival/burgas-festival-08.jpg": [1200, 1600],
+  "events/2026-burgas-festival/burgas-festival-08.webp": [1200, 1600],
+  "events/2026-burgas-festival/burgas-festival-08-thumb.webp": [450, 600],
+  "events/2026-burgas-festival/burgas-festival-09.jpg": [1200, 1600],
+  "events/2026-burgas-festival/burgas-festival-09.webp": [1200, 1600],
+  "events/2026-burgas-festival/burgas-festival-09-thumb.webp": [450, 600],
+  "events/2026-burgas-festival/burgas-festival-10.jpg": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-10.webp": [1600, 1200],
+  "events/2026-burgas-festival/burgas-festival-10-thumb.webp": [600, 450],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-01.jpg": [720, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-01.webp": [720, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-01-thumb.webp": [480, 600],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-02.jpg": [728, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-02.webp": [728, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-02-thumb.webp": [485, 600],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-03.jpg": [719, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-03.webp": [719, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-03-thumb.webp": [479, 600],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-04.jpg": [720, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-04.webp": [720, 900],
+  "events/2026-ambassador-yordanov/ambassador-yordanov-04-thumb.webp": [480, 600],
+  "events/2026-swahili-visit/swahili-visit-01.jpg": [1439, 1080],
+  "events/2026-swahili-visit/swahili-visit-01.webp": [1439, 1080],
+  "events/2026-swahili-visit/swahili-visit-01-thumb.webp": [600, 450],
+  "events/2025-cultural-events/cultural-events-2025-01.jpg": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-01.webp": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-01-thumb.webp": [600, 450],
+  "events/2025-cultural-events/cultural-events-2025-02.jpg": [1600, 720],
+  "events/2025-cultural-events/cultural-events-2025-02.webp": [1600, 720],
+  "events/2025-cultural-events/cultural-events-2025-02-thumb.webp": [600, 270],
+  "events/2025-cultural-events/cultural-events-2025-03.jpg": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-03.webp": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-03-thumb.webp": [600, 450],
+  "events/2025-cultural-events/cultural-events-2025-04.jpg": [720, 1600],
+  "events/2025-cultural-events/cultural-events-2025-04.webp": [720, 1600],
+  "events/2025-cultural-events/cultural-events-2025-04-thumb.webp": [270, 600],
+  "events/2025-cultural-events/cultural-events-2025-06.jpg": [1600, 720],
+  "events/2025-cultural-events/cultural-events-2025-06.webp": [1600, 720],
+  "events/2025-cultural-events/cultural-events-2025-06-thumb.webp": [600, 270],
+  "events/2025-cultural-events/cultural-events-2025-07.jpg": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-07.webp": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-07-thumb.webp": [600, 450],
+  "events/2025-cultural-events/cultural-events-2025-08.jpg": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-08.webp": [1600, 1200],
+  "events/2025-cultural-events/cultural-events-2025-08-thumb.webp": [600, 450],
+  "events/2025-cultural-events/cultural-events-2025-09.jpg": [1600, 1065],
+  "events/2025-cultural-events/cultural-events-2025-09.webp": [1600, 1065],
+  "events/2025-cultural-events/cultural-events-2025-09-thumb.webp": [600, 399],
+  "events/2025-cultural-events/cultural-events-2025-10.jpg": [1600, 1065],
+  "events/2025-cultural-events/cultural-events-2025-10.webp": [1600, 1065],
+  "events/2025-cultural-events/cultural-events-2025-10-thumb.webp": [600, 399],
 };
 
 function esc(s) {
@@ -61,8 +145,10 @@ function esc(s) {
 }
 
 function labelFor(id, navIndex) {
-  if (id === "kariera") return c.more[0][1];
+  if (id === "sabitiya") return c.more[0][1];
+  if (id === "kariera") return c.more[1][1];
   if (id === "mosaic") return "African Mosaic";
+  if (id === "home") return c.nav[0][1];
   return c.nav[navIndex][1];
 }
 
@@ -85,6 +171,15 @@ function applyDocumentMeta() {
   };
   set('meta[name="description"]', "content", meta.description);
   document.head.querySelector('meta[name="description"]').setAttribute("name", "description");
+  if (page === "home" || page === "sabitiya") {
+    let ogImage = document.head.querySelector('meta[property="og:image"]');
+    if (!ogImage) {
+      ogImage = document.createElement("meta");
+      ogImage.setAttribute("property", "og:image");
+      document.head.append(ogImage);
+    }
+    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg`);
+  }
   let canonical = document.head.querySelector('link[rel="canonical"]');
   if (!canonical) {
     canonical = document.createElement("link");
@@ -142,6 +237,7 @@ const PAGE_TONE = {
   kariera: "tone-emerald",
   mosaic: "tone-ochre",
   kontakt: "tone-terracotta",
+  sabitiya: "tone-emerald",
 };
 const CARD_ACCENTS = ["accent-terracotta", "accent-ochre", "accent-emerald", "accent-indigo"];
 const PATH_ICONS = [
@@ -164,7 +260,7 @@ function shell(inner) {
     .map(([id, label]) => `<button type="button" class="lang${id === lang ? " on" : ""}" data-lang="${id}" aria-pressed="${id === lang}">${label}</button>`)
     .join("");
   const wiki = WIKI[lang] || WIKI.en;
-  const social = SOCIAL.map((s) => `<a href="${esc(s.wiki ? wiki : s.href)}">${esc(s.label)}</a>`).join(" · ");
+  const social = SOCIAL.map((s) => `<a href="${esc(s.wiki ? wiki : s.href)}"${s.wiki ? "" : ` rel="noopener noreferrer"`}>${esc(s.label)}</a>`).join(" · ");
   return `
   <header class="mast">
     <div class="accent-bar" aria-hidden="true"></div>
@@ -215,8 +311,13 @@ function shell(inner) {
         <p><a href="${lang === "bg" ? LINKS.degree : LINKS.degreeEn}">${esc(ui.degreeLink)}</a></p>
         <p><a href="${LINKS.fcml}">${esc(c.faculty)}</a></p>
         <p><a href="${LINKS.su}">${esc(ui.suLink)}</a></p>
-        <p><a href="kariera.html">${esc(c.more[0][1])}</a></p>
+        <p><a href="sabitiya.html">${esc(c.more[0][1])}</a></p>
+        <p><a href="kariera.html">${esc(c.more[1][1])}</a></p>
         <p><a href="mosaic.html">African Mosaic</a></p>
+        <div class="social-block">
+          <p class="social-title">${esc(ui.socialTitle)}</p>
+          <p class="social-links">${SOCIAL.filter((s) => !s.wiki).map((s) => `<a href="${esc(s.href)}" rel="noopener noreferrer">${esc(s.label)}</a>`).join("")}</p>
+        </div>
       </div>
     </div>
     <p class="wrap sand">${esc(c.disclaimer)}</p>
@@ -244,9 +345,101 @@ function formKind(slot) {
   return "sem";
 }
 
+function loc(obj, key) {
+  return obj?.[`${key}_${lang}`] || obj?.[`${key}_en`] || obj?.[key] || "";
+}
+
+function dims(path, fallback = [600, 450]) {
+  return PHOTO_DIMS[path] || fallback;
+}
+
+function sortedEvents() {
+  return [...(EVENTS?.events || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+}
+
+function eventImages(event) {
+  return (event.images || []).filter((img) => !(event.id === "2026-bridges-forum" && img.poster));
+}
+
+function findImage(pathPart) {
+  for (const event of EVENTS?.events || []) {
+    const hit = (event.images || []).find((img) => img.jpg.includes(pathPart) || img.webp.includes(pathPart));
+    if (hit) return hit;
+  }
+  return null;
+}
+
+function formatEventDate(event) {
+  const date = new Date(`${event.date}T00:00:00`);
+  const locale = { bg: "bg-BG", en: "en-GB", fr: "fr-FR" }[lang];
+  const formatted = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric" }).format(date);
+  return event.date_note ? `${ui.eventsApprox}: ${formatted}` : formatted;
+}
+
+function sourceLabel(url) {
+  return String(url).includes("instagram.com") ? ui.eventsSourceIg : ui.eventsSourceFb;
+}
+
+function videoLabel(video) {
+  return loc(video, "title") || (video.platform === "instagram" ? ui.videoInstagram : ui.videoFacebook);
+}
+
+function pictureTag(img, { thumb = false, lazy = true, className = "", sizes = "100vw" } = {}) {
+  const full = thumb ? img.thumb : img.webp;
+  const [w, h] = dims(thumb ? img.thumb : img.jpg, thumb ? [600, 450] : [1600, 1200]);
+  const srcset = thumb
+    ? `${img.thumb} 600w`
+    : `${img.thumb} 600w, ${img.webp} ${dims(img.webp, [1600, 1200])[0]}w`;
+  return `<picture>
+    <source type="image/webp" srcset="${esc(srcset)}" sizes="${esc(sizes)}">
+    <img class="${esc(className)}" src="${esc(thumb ? img.thumb : img.jpg)}" alt="${esc(loc(img, "alt"))}" width="${w}" height="${h}"${lazy ? ` loading="lazy" decoding="async"` : ""}>
+  </picture>`;
+}
+
+function bandPhoto(pathPart, fallbackAlt) {
+  const img = findImage(pathPart);
+  if (!img) return "";
+  const alt = loc(img, "alt") || fallbackAlt;
+  const [w, h] = dims(img.jpg, [1600, 1200]);
+  return `<figure class="band-photo"><picture>
+    <source type="image/webp" srcset="${esc(img.thumb)} 600w, ${esc(img.webp)} ${dims(img.webp, [w, h])[0]}w" sizes="(max-width: 800px) 100vw, 36rem">
+    <img src="${esc(img.jpg)}" alt="${esc(alt)}" width="${w}" height="${h}" loading="lazy" decoding="async">
+  </picture></figure>`;
+}
+
+function galleryThumbs() {
+  const picks = [
+    "burgas-festival-01",
+    "burgas-festival-05",
+    "burgas-festival-07",
+    "cultural-events-2025-01",
+    "cultural-events-2025-02",
+    "cultural-events-2025-03",
+    "cultural-events-2025-08",
+    "swahili-visit-01",
+  ];
+  return picks.map((key) => findImage(key)).filter(Boolean);
+}
+
+function socialBlock() {
+  const links = SOCIAL.filter((s) => !s.wiki).map((s) => `<a class="social-pill" href="${esc(s.href)}" rel="noopener noreferrer">${esc(s.label)}</a>`).join("");
+  return `<section class="social-block card fill-indigo"><h2>${esc(ui.socialTitle)}</h2><p class="social-links">${links}</p></section>`;
+}
+
 function home() {
+  const hero = EVENTS?.hero;
+  const heroAlt = hero ? loc(hero, "alt") : c.homeTitle;
+  const gallery = galleryThumbs();
+  const latest = sortedEvents().slice(0, 3);
   return `
-  <section class="hero-band">${HERO_PATTERN}<div class="hero">
+  <section class="hero-band">
+    <picture class="hero-photo">
+      <source srcset="photos/hero-djembe.webp" type="image/webp">
+      <img src="photos/hero-djembe.jpg" alt="${esc(heroAlt)}" width="944" height="630">
+    </picture>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    ${HERO_PATTERN}
+    <div class="hero">
     <div>
       <p class="kicker">${esc(c.homeKicker)}</p>
       <h1>${esc(c.homeTitle)}</h1>
@@ -259,7 +452,6 @@ function home() {
       </div>
     </div>
     <div class="hero-art">
-      <img class="hero-cover" src="mosaic/cover-2024.png" alt="${esc(c.homeTitle)}">
       <dl class="facts">${c.facts.map(([k, v]) => `<div class="fact"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join("")}</dl>
     </div>
   </div></section>
@@ -267,6 +459,14 @@ function home() {
       <section class="who-panel"><h2>${esc(c.whoTitle)}</h2><p>${esc(c.whoBody)}</p><div class="callout tuition"><p><strong>${esc(c.free)}</strong></p><p class="muted">${esc(c.freeBody)}</p></div></section>
       <aside class="card fill-ochre now-panel"><h2>${esc(c.nowTitle)}</h2><p>${esc(c.nowBody)}</p></aside>
     </div>`)}
+  ${gallery.length ? `${divider()}<section class="band band-indigo band-bleed"><div class="wrap"><h2>${esc(ui.galleryTitle)}</h2><p>${esc(ui.galleryLead)}</p></div><div class="gallery-band">${gallery.map((img) => `<a class="gallery-link" href="sabitiya.html">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 700px) 46vw, 12vw" })}</a>`).join("")}</div><div class="wrap"><p><a class="btn pdf" href="sabitiya.html">${esc(ui.galleryCta)}</a></p></div></section>` : ""}
+  ${latest.length ? band("cream", `<h2>${esc(ui.latestEventsTitle)}</h2><div class="grid-3">${latest.map((event, i) => {
+    const img = eventImages(event)[0];
+    const media = img
+      ? `<a href="sabitiya.html#${esc(event.id)}">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 800px) 100vw, 22rem" })}</a>`
+      : `<div class="event-title-card tone-${i % 4}"><p>${esc(loc(event, "title"))}</p></div>`;
+    return `<article class="card event-teaser">${media}<p class="kicker">${esc(formatEventDate(event))}</p><h3>${esc(loc(event, "title"))}</h3><p>${esc(loc(event, "place"))}</p></article>`;
+  }).join("")}</div><p><a href="sabitiya.html">${esc(ui.latestEventsCta)}</a></p>`) : ""}
   ${band("emerald", `<h2>${esc(c.strandsTitle)}</h2>
     <div class="grid-3">${c.strands.map(([n, t, b], i) => `<article class="card ${i === 1 ? "fill-ochre" : "fill-indigo"} strand-card"><p class="kicker">${esc(n)}</p><h3>${esc(t)}</h3><p>${esc(b)}</p></article>`).join("")}</div>`)}
   ${band("ochre", `<p class="muted">${esc(c.citiesNote)}</p>
@@ -278,7 +478,9 @@ function programa() {
   const tracks = PAGES.plan[lang].modules;
   const pills = tracks.map(([code, title]) => `<span class="pill ${code.toLowerCase()}">${esc(code)} · ${esc(title)}</span>`).join("");
   const fills = ["fill-terracotta", "fill-ochre", "fill-emerald", "fill-indigo"];
-  return head(p.kicker, p.title, p.lead) + band("cream", `<div class="pills">${pills}</div><div class="grid-2">${p.blocks.map(([t, b], i) => `<section class="card ${fills[i % fills.length]}"><h2>${esc(t)}</h2><p>${esc(b)}</p></section>`).join("")}</div>`);
+  return head(p.kicker, p.title, p.lead)
+    + band("cream", `<div class="pills">${pills}</div>${bandPhoto("burgas-festival-05", ui.photoFestival)}<div class="grid-2">${p.blocks.map(([t, b], i) => `<section class="card ${fills[i % fills.length]}"><h2>${esc(t)}</h2><p>${esc(b)}</p></section>`).join("")}</div>`)
+    + band("ochre", bandPhoto("ambassador-yordanov-01", ui.photoLecture));
 }
 
 function plan() {
@@ -378,7 +580,8 @@ function ekip() {
 function priem() {
   return head(ui.applyKicker, ui.applyTitle, ui.applyLead) +
     band("terracotta", `<ul class="points">${ui.applyPoints.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
-      <div class="callout tuition"><p><strong>${esc(c.free)}</strong> ${esc(c.freeBody)}</p></div>`) +
+      <div class="callout tuition"><p><strong>${esc(c.free)}</strong> ${esc(c.freeBody)}</p></div>
+      ${bandPhoto("ambassador-yordanov-03", ui.photoLecture)}`) +
     band("cream", `<div class="grid-2">
         <section class="card fill-terracotta"><h2>${esc(ui.applyBgTitle)}</h2><p>${esc(ui.applyBgBody)}</p></section>
         <section class="card fill-ochre"><h2>${esc(ui.applyIntTitle)}</h2><p>${esc(ui.applyIntBody)}</p></section>
@@ -391,7 +594,7 @@ function priem() {
 
 function kariera() {
   return head(ui.careersKicker, ui.careersTitle, ui.careersLead) +
-    band("emerald", `<ul class="points">${ui.careerPoints.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>`) +
+    band("emerald", `<ul class="points">${ui.careerPoints.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>${bandPhoto("burgas-festival-02", ui.photoFestival)}`) +
     band("cream", `<div class="grid-2">${ui.careerBlocks.map(([t, b], i) => `<article class="card pathway ${["fill-emerald", "fill-terracotta", "fill-indigo", "fill-ochre"][i % 4]}"><div class="pathway-icon tone-${i % 4}">${PATH_ICONS[i % PATH_ICONS.length]}</div><h2>${esc(t)}</h2><p>${esc(b)}</p></article>`).join("")}</div>`);
 }
 
@@ -408,22 +611,166 @@ function mosaic() {
 
 function kontakt() {
   return head(ui.contactKicker, ui.contactTitle, ui.contactLead) +
-    band("cream", `<div class="grid-2"><section class="card fill-indigo"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card fill-ochre"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p class="callout hours-callout">${esc(ui.headHours)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`);
+    band("cream", `<div class="grid-2"><section class="card fill-indigo"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card fill-ochre"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p class="callout hours-callout">${esc(ui.headHours)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`)
+    + band("ochre", socialBlock());
 }
 
-applyDocumentMeta();
+function eventCard(event, index) {
+  const images = eventImages(event);
+  const place = loc(event, "place");
+  const videos = event.videos || [];
+  const grid = images.length
+    ? `<div class="photo-grid">${images.map((img, i) => `<button type="button" class="photo-thumb" data-lightbox="${esc(event.id)}" data-index="${i}" aria-label="${esc(ui.eventsOpenPhoto)}: ${esc(loc(img, "alt"))}">${pictureTag(img, { thumb: true, lazy: true, sizes: "(max-width: 700px) 46vw, 14rem" })}</button>`).join("")}</div>`
+    : `<div class="event-title-card tone-${index % 4}"><p class="kicker">${esc(formatEventDate(event))}</p><h3>${esc(loc(event, "title"))}</h3></div>`;
+  return `<article class="card event-card" id="${esc(event.id)}">
+    <p class="kicker">${esc(formatEventDate(event))}</p>
+    <h2>${esc(loc(event, "title"))}</h2>
+    ${place ? `<p class="event-place">${esc(place)}</p>` : ""}
+    <p>${esc(loc(event, "description"))}</p>
+    ${grid}
+    <p><a href="${esc(event.source_url)}" rel="noopener noreferrer">${esc(sourceLabel(event.source_url))}</a></p>
+    ${videos.length ? `<div class="video-row"><p class="kicker">${esc(ui.eventsVideos)}</p>${videos.map((video) => `<a class="btn solid" href="${esc(video.url)}" target="_blank" rel="noopener noreferrer">${esc(videoLabel(video))}</a>`).join("")}</div>` : ""}
+  </article>`;
+}
 
-const views = { home, programa, plan, razpis, rektorat, ekip, priem, kariera, mosaic, kontakt };
-document.getElementById("app").innerHTML = shell((views[page] || home)());
+function sabitiya() {
+  if (!EVENTS) {
+    return head(ui.eventsKicker, ui.eventsTitle, ui.eventsLead) + band("cream", `<p>${esc(ui.eventsLoadError)}</p>`);
+  }
+  const extra = (EVENTS.videos_unassigned || []).map((video) => `<a class="btn solid" href="${esc(video.url)}" target="_blank" rel="noopener noreferrer">${esc(video.platform === "instagram" ? ui.videoInstagram : ui.videoFacebook)}</a>`).join("");
+  return head(ui.eventsKicker, ui.eventsTitle, ui.eventsLead)
+    + band("cream", `<div class="event-list">${sortedEvents().map(eventCard).join("")}</div>`)
+    + (extra ? band("indigo", `<aside class="more-videos"><h2>${esc(ui.eventsMoreVideos)}</h2><p>${esc(ui.eventsMoreVideosLead)}</p><div class="video-row">${extra}</div><p class="social-links">${SOCIAL.filter((s) => s.label === "Facebook" || s.label === "Instagram" || s.label === "YouTube").map((s) => `<a href="${esc(s.href)}" rel="noopener noreferrer">${esc(s.label)}</a>`).join(" · ")}</p></aside>`) : "");
+}
 
-document.querySelectorAll("#app a[href]").forEach((a) => {
-  const href = a.getAttribute("href");
-  if (!href || href.startsWith("http") || href.startsWith("mailto") || href.startsWith("#")) return;
-  const url = new URL(href, location.href);
-  if (!/\.html?$/.test(url.pathname) && url.pathname !== "/" && !url.pathname.endsWith("/")) return;
-  url.searchParams.set("lang", lang);
-  a.setAttribute("href", url.pathname.replace(/^\//, "") + url.search);
-});
+async function loadEvents() {
+  try {
+    const res = await fetch(`events/events.json?v=${CACHE}`);
+    if (!res.ok) throw new Error(String(res.status));
+    EVENTS = await res.json();
+  } catch {
+    EVENTS = null;
+  }
+}
+
+function lightboxItems(eventId) {
+  const event = (EVENTS?.events || []).find((item) => item.id === eventId);
+  return event ? eventImages(event) : [];
+}
+
+function mountLightbox() {
+  if (!document.querySelector("[data-lightbox]")) return;
+  const box = document.createElement("div");
+  box.className = "lightbox";
+  box.id = "lightbox";
+  box.hidden = true;
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-modal", "true");
+  box.setAttribute("aria-label", ui.lightboxLabel);
+  box.innerHTML = `<div class="lightbox-panel">
+    <button type="button" class="lightbox-close" aria-label="${esc(ui.lightboxClose)}">${esc(ui.lightboxClose)}</button>
+    <button type="button" class="lightbox-prev" aria-label="${esc(ui.lightboxPrev)}">‹</button>
+    <figure>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-next" aria-label="${esc(ui.lightboxNext)}">›</button>
+  </div>`;
+  document.body.append(box);
+  const img = box.querySelector("#lightbox-img");
+  const caption = box.querySelector("#lightbox-caption");
+  let items = [];
+  let index = 0;
+  let opener = null;
+
+  function paint() {
+    const item = items[index];
+    if (!item) return;
+    img.src = item.webp;
+    img.alt = loc(item, "alt");
+    const [w, h] = dims(item.webp, [1600, 1200]);
+    img.width = w;
+    img.height = h;
+    caption.textContent = loc(item, "alt");
+  }
+
+  function open(eventId, start, trigger) {
+    items = lightboxItems(eventId);
+    if (!items.length) return;
+    index = start;
+    opener = trigger;
+    paint();
+    box.hidden = false;
+    document.body.classList.add("lightbox-open");
+    box.querySelector(".lightbox-close").focus();
+  }
+
+  function close() {
+    box.hidden = true;
+    document.body.classList.remove("lightbox-open");
+    opener?.focus();
+  }
+
+  function step(delta) {
+    if (!items.length) return;
+    index = (index + delta + items.length) % items.length;
+    paint();
+  }
+
+  document.querySelectorAll("[data-lightbox]").forEach((btn) => {
+    btn.addEventListener("click", () => open(btn.dataset.lightbox, Number(btn.dataset.index || 0), btn));
+  });
+  box.querySelector(".lightbox-close").addEventListener("click", close);
+  box.querySelector(".lightbox-prev").addEventListener("click", () => step(-1));
+  box.querySelector(".lightbox-next").addEventListener("click", () => step(1));
+  box.addEventListener("click", (event) => {
+    if (event.target === box) close();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (box.hidden) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      close();
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      step(-1);
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      step(1);
+    } else if (event.key === "Tab") {
+      const focusable = [...box.querySelectorAll("button")];
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+}
+
+async function start() {
+  await loadEvents();
+  applyDocumentMeta();
+  const views = { home, programa, plan, razpis, rektorat, ekip, priem, kariera, mosaic, kontakt, sabitiya };
+  document.getElementById("app").innerHTML = shell((views[page] || home)());
+
+  document.querySelectorAll("#app a[href]").forEach((a) => {
+    const href = a.getAttribute("href");
+    if (!href || href.startsWith("http") || href.startsWith("mailto") || href.startsWith("#")) return;
+    const url = new URL(href, location.href);
+    if (!/\.html?$/.test(url.pathname) && url.pathname !== "/" && !url.pathname.endsWith("/")) return;
+    url.searchParams.set("lang", lang);
+    a.setAttribute("href", url.pathname.replace(/^\//, "") + url.search + url.hash);
+  });
+  mountLightbox();
+  bindChrome();
+}
+
+function bindChrome() {
 
 document.querySelectorAll("[data-lang]").forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -478,6 +825,7 @@ document.addEventListener("click", (event) => {
 });
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
+  if (!document.getElementById("lightbox")?.hidden) return;
   closeMore();
   if (!drawer.hasAttribute("hidden")) {
     drawer.hidden = true;
@@ -497,7 +845,10 @@ document.querySelectorAll("[data-year]").forEach((btn) => {
 });
 
 if (page === "rektorat") {
-  import("../maps/finder.js?v=20261228e").then(({ mountFinder }) => {
+  import("../maps/finder.js?v=20261229a").then(({ mountFinder }) => {
     mountFinder(document.getElementById("finder"), lang);
   });
 }
+}
+
+start();
