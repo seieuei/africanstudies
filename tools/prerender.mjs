@@ -7,7 +7,7 @@ import { renderPage } from "../assets/site-render.js";
 import { COPY, UI } from "../assets/content.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const CACHE = "20261229e";
+const CACHE = "20261229g";
 const LANGS = ["bg", "en", "fr"];
 const PAGES = [
   "home", "programa", "plan", "razpis", "rektorat", "ekip", "priem",

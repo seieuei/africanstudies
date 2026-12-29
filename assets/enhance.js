@@ -172,7 +172,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 if (page === "rektorat") {
-  import("../maps/finder.js?v=20261229e").then(({ mountFinder }) => {
+  import("../maps/finder.js?v=20261229g").then(({ mountFinder }) => {
     mountFinder(document.getElementById("finder"), lang);
   });
 }
