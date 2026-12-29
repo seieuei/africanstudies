@@ -817,11 +817,14 @@ html[data-theme="dark"] .link-card { background: #17243c; color: #f3ece0; }
 .card, .card h2, .card h3, .card p, .card a, .card li { color: #1b2a4a; }
 .card { background: #fff; }
 .card .muted, .card .when { color: #3f4a5c; }
-.card.fill-terracotta, .card.fill-terracotta h2, .card.fill-terracotta h3, .card.fill-terracotta p, .card.fill-terracotta a { background: #b84a32; color: #fff; }
-.card.fill-emerald, .card.fill-emerald h2, .card.fill-emerald h3, .card.fill-emerald p, .card.fill-emerald a { background: #1e6b52; color: #fff; }
-.card.fill-indigo, .card.fill-indigo h2, .card.fill-indigo h3, .card.fill-indigo p, .card.fill-indigo a { background: #1b2a4a; color: #faf6ef; }
-.card.fill-ochre, .card.fill-ochre h2, .card.fill-ochre h3, .card.fill-ochre p, .card.fill-ochre a, .card.fill-ochre .kicker { background: #d99b26; color: #1b2a4a; }
-.card.fill-ochre { background: #d99b26; }
+.card.fill-terracotta { background: #b84a32; color: #fff; }
+.card.fill-terracotta h2, .card.fill-terracotta h3, .card.fill-terracotta p, .card.fill-terracotta a { background: transparent; color: #fff; }
+.card.fill-emerald { background: #1e6b52; color: #fff; }
+.card.fill-emerald h2, .card.fill-emerald h3, .card.fill-emerald p, .card.fill-emerald a { background: transparent; color: #fff; }
+.card.fill-indigo { background: #1b2a4a; color: #faf6ef; }
+.card.fill-indigo h2, .card.fill-indigo h3, .card.fill-indigo p, .card.fill-indigo a { background: transparent; color: #faf6ef; }
+.card.fill-ochre { background: #d99b26; color: #1b2a4a; }
+.card.fill-ochre h2, .card.fill-ochre h3, .card.fill-ochre p, .card.fill-ochre a, .card.fill-ochre .kicker { background: transparent; color: #1b2a4a; }
 .callout, .callout p, .callout strong, .callout a { color: #1b2a4a; }
 .callout.tuition, .callout.ochre, .callout.hours-callout { background: #fff8ee; }
 .table-wrap, table, th, td { color: #1b2a4a; background: #fff; }
@@ -845,27 +848,27 @@ html[data-theme="dark"] .card a,
 html[data-theme="dark"] .card li { color: #f3ece0; }
 html[data-theme="dark"] .card { background: #17243c; }
 html[data-theme="dark"] .card .muted, html[data-theme="dark"] .card .when { color: #c9bba6; }
-html[data-theme="dark"] .card.fill-terracotta,
+html[data-theme="dark"] .card.fill-terracotta { background: #8f3b28; color: #fff; }
 html[data-theme="dark"] .card.fill-terracotta h2,
 html[data-theme="dark"] .card.fill-terracotta h3,
 html[data-theme="dark"] .card.fill-terracotta p,
-html[data-theme="dark"] .card.fill-terracotta a { background: #8f3b28; color: #fff; }
-html[data-theme="dark"] .card.fill-emerald,
+html[data-theme="dark"] .card.fill-terracotta a { background: transparent; color: #fff; }
+html[data-theme="dark"] .card.fill-emerald { background: #165744; color: #fff; }
 html[data-theme="dark"] .card.fill-emerald h2,
 html[data-theme="dark"] .card.fill-emerald h3,
 html[data-theme="dark"] .card.fill-emerald p,
-html[data-theme="dark"] .card.fill-emerald a { background: #165744; color: #fff; }
-html[data-theme="dark"] .card.fill-indigo,
+html[data-theme="dark"] .card.fill-emerald a { background: transparent; color: #fff; }
+html[data-theme="dark"] .card.fill-indigo { background: #1b2a4a; color: #faf6ef; }
 html[data-theme="dark"] .card.fill-indigo h2,
 html[data-theme="dark"] .card.fill-indigo h3,
 html[data-theme="dark"] .card.fill-indigo p,
-html[data-theme="dark"] .card.fill-indigo a { background: #1b2a4a; color: #faf6ef; }
-html[data-theme="dark"] .card.fill-ochre,
+html[data-theme="dark"] .card.fill-indigo a { background: transparent; color: #faf6ef; }
+html[data-theme="dark"] .card.fill-ochre { background: #c4922a; color: #14213d; }
 html[data-theme="dark"] .card.fill-ochre h2,
 html[data-theme="dark"] .card.fill-ochre h3,
 html[data-theme="dark"] .card.fill-ochre p,
 html[data-theme="dark"] .card.fill-ochre a,
-html[data-theme="dark"] .card.fill-ochre .kicker { background: #c4922a; color: #14213d; }
+html[data-theme="dark"] .card.fill-ochre .kicker { background: transparent; color: #14213d; }
 html[data-theme="dark"] .callout,
 html[data-theme="dark"] .callout p,
 html[data-theme="dark"] .callout strong,
