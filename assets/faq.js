@@ -132,7 +132,7 @@ export const FAQ = {
       official: ["degreeEn", "African Studies (in English) sur le site de l’Université de Sofia"],
     },
     {
-      q: "Quelle est la durée, et en quelle langue se fait l’enseignement ?",
+      q: "Quelle est la durée de la formation, et en quelle langue est-elle dispensée ?",
       a: "La formation est une licence de 8 semestres. Elle est enseignée en anglais, à Sofia.",
       site: ["plan.html", "Plan d’études"],
       official: ["degreeEn", "African Studies (in English) sur le site de l’Université de Sofia"],
@@ -157,13 +157,13 @@ export const FAQ = {
     },
     {
       q: "Comment candidater ?",
-      a: "Les études africaines n’organisent pas d’admission distincte en dehors de l’Université de Sofia. Vous candidatez à la licence Études africaines (en anglais) de la Faculté de philologie classique et moderne. Le classement est publié sur les pages d’admission de l’université.",
+      a: "Les études africaines n’organisent pas d’admission distincte en dehors de l’Université de Sofia. Vous candidatez à la licence Études africaines (en anglais) de la Faculté de philologie classique et moderne. Les règles de calcul du score et le classement sont publiés sur les pages d’admission de l’université.",
       site: ["priem.html", "Admission"],
-      official: ["international", "Étudiants internationaux"],
+      official: ["bachelorsEn", "Licences enseignées en anglais"],
     },
     {
       q: "Y a-t-il des droits d’inscription ?",
-      a: "Pour les citoyens bulgares et de l’UE, la formation est gratuite, comme le programme lui-même l’indique. Dans le tableau officiel de l’Université de Sofia pour 2025/2026, les droits pour les étudiants hors UE, à temps plein, en « African Studies (in English) » sont de 2 900 euros. Ce montant ne vaut que pour l’année universitaire 2025/2026 et pour ce document. Les droits en vigueur figurent sur la page officielle de l’Université de Sofia.",
+      a: "Pour les citoyens bulgares et de l’UE, la formation est gratuite, comme le programme lui-même l’indique. Dans le tableau officiel de l’Université de Sofia pour 2025/2026, « African Studies (in English) » figure avec un montant de 2 900 euros pour les étudiants hors UE à temps plein. Ce montant ne vaut que pour l’année universitaire 2025/2026 et pour ce document. Les droits en vigueur figurent sur la page officielle de l’Université de Sofia.",
       site: ["priem.html", "Admission"],
       official: ["feesCurrent", "Droits d’inscription en vigueur sur le site de l’Université de Sofia"],
     },
@@ -181,7 +181,7 @@ export const FAQ = {
     },
     {
       q: "Comment contacter le programme ?",
-      a: "Pour toute question sur la licence, écrivez à african.studies@fcml.uni-sofia.bg. La directrice du département est Galina Ruseva-Sokolova, Dr (maître de conférences). Heures de réception : mercredi, 12:00–14:00, en ligne.",
+      a: "Pour toute question sur la licence, écrivez à african.studies@fcml.uni-sofia.bg. La directrice du département est Galina Ruseva-Sokolova, maîtresse de conférences. Heures de réception : mercredi, 12:00–14:00, en ligne.",
       site: ["kontakt.html", "Contact"],
       official: ["deptEn", "Le département sur le site de l’Université de Sofia"],
     },
