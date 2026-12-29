@@ -12,16 +12,50 @@ export function formLD(bg) {
   return FORM[bg] || { fr: bg };
 }
 
+const FEMALE_STAFF = new Set([
+  "Elena Dineva",
+  "Ilina Chalakova",
+  "Marina Polyakova",
+  "Penka Hristova",
+  "Sonya Boyanova",
+  "Stiliyana Petkova",
+  "Alexandra Glavanova",
+  "Galina Sokolova",
+  "Galina Ruseva-Sokolova",
+  "Donka Mangacheva",
+  "Zhana Krasteva",
+  "Tsvetomira Venkova",
+  "Alexandra Bagasheva",
+  "Madeleine Danova",
+  "Nelly Tincheva",
+  "Svetlana Stoycheva",
+  "Svetlana Stoycheva Anderson",
+  "Magdalena Kostova-Panayotova",
+  "Sonya Karabelova",
+  "Yana Andreeva",
+  "Deniza Georgieva",
+]);
+
 export function teacherLD(en) {
-  const table = [
-    ["Chief Asst. Prof. Dr ", "Dr (maître-assistant) "],
-    ["Assoc. Prof. Dr ", "Dr (maître de conférences) "],
-    ["Prof. DSc ", "Prof. D. Sc. "],
-    ["Prof. Dr ", "Prof. "],
-    ["Researcher ", "Chercheur "],
+  const rules = [
+    ["Chief Asst. Prof. Dr ", "Maître-assistant ", "Maître-assistante "],
+    ["Assoc. Prof. Dr ", "Maître de conférences ", "Maîtresse de conférences "],
+    ["Prof. Dr ", "Professeur ", "Professeure "],
+    ["Prof. ", "Professeur ", "Professeure "],
+    ["Dr ", "Docteur ", "Docteure "],
+    ["Researcher ", "Chercheur ", "Chercheuse "],
   ];
-  for (const [from, to] of table) {
-    if (en.startsWith(from)) return to + en.slice(from.length);
+  if (en.startsWith("Prof. DSc ")) {
+    const name = en.slice("Prof. DSc ".length);
+    return FEMALE_STAFF.has(name)
+      ? `Professeure ${name}, docteure ès sciences`
+      : `Professeur ${name}, docteur ès sciences`;
+  }
+  for (const [from, male, female] of rules) {
+    if (!en.startsWith(from)) continue;
+    const name = en.slice(from.length);
+    const femaleName = [...FEMALE_STAFF].some((person) => name === person || name.startsWith(`${person},`));
+    return (femaleName ? female : male) + name;
   }
   return en;
 }
@@ -62,7 +96,7 @@ const COURSE = {
   "Language genealogy and typology – African languages": "Généalogie et typologie des langues — langues africaines",
   "Portuguese, part I": "Portugais, partie I",
   "Aspects of the study of Africa, part II": "Aspects de l’étude de l’Afrique, partie II",
-  "Language contact": "Contact des langues",
+  "Language contact": "Contacts de langues",
   "English – practical grammar": "Anglais — grammaire pratique",
   "Intercultural communication": "Communication interculturelle",
   "Fourth foreign language – Swahili, part IV": "Quatrième langue étrangère — swahili, partie IV",
@@ -95,7 +129,7 @@ const NOTE = {
   "Anglophone Africa module.": "Module Afrique anglophone.",
   "Historical and contemporary development of African literatures.": "Développement historique et contemporain des littératures africaines.",
   "Economic development of Africa.": "Développement économique de l’Afrique.",
-  "The two regional-economy courses meet as a single class.": "Les deux cours d’économie régionale ont lieu ensemble, en un seul cours.",
+  "The two regional-economy courses meet as a single class.": "Les deux cours d’économie régionale sont regroupés en un seul cours.",
 };
 
 const KIND_FR = {
@@ -115,7 +149,7 @@ export const COPY_EXTRA = {
     langName: "Français",
     otherLang: "BG",
     skip: "Aller au contenu",
-    uni: "Université de Sofia Saint-Clément-d’Ohrid",
+    uni: "Université de Sofia « Saint-Clément-d’Ohrid »",
     faculty: "Faculté de philologie classique et moderne",
     dept: "Département d’études africaines et indo-pacifiques",
     brand: "Études africaines",
@@ -126,7 +160,7 @@ export const COPY_EXTRA = {
     nav: [
       ["/", "Accueil"],
       ["/programa", "Programme"],
-      ["/plan", "Cursus"],
+      ["/plan", "Plan d’études"],
       ["/razpis", "Emploi du temps"],
       ["/rektorat", "Rectorat"],
       ["/ekip", "Équipe"],
@@ -146,7 +180,7 @@ export const COPY_EXTRA = {
     homeKicker: "Licence · Faculté de philologie classique et moderne · depuis 2017/2018",
     homeTitle: "Études africaines",
     homeLead: "La seule licence de ce type en Bulgarie : un cursus philologique complet, avec l’anglais comme première langue et le français ou le portugais comme deuxième, ainsi que des langues, des littératures et des sociétés africaines.",
-    free: "Exonération des droits pour les citoyens bulgares et de l’Union européenne",
+    free: "Gratuit pour les citoyens bulgares et de l’Union européenne",
     freeBody: "Pour les citoyens bulgares et de l’Union européenne, la formation est gratuite, comme l’indique le programme lui-même. L’Université de Sofia publie les droits d’inscription applicables aux candidats hors UE.",
     facts: [
       ["Diplôme", "Licence"],
@@ -255,7 +289,7 @@ const TEAM_EXTRA = {
     fr: { role: "Chercheur", bio: "Musicien, chercheur en sciences sociales et enseignant. Anthropologie des arts, des mythologies et des cultures africains. Il travaille sur la signification socioculturelle des rythmes africains comme forme de langage." },
   },
   ДХ: {
-    fr: { role: "Inspectrice des études", bio: "Administration pédagogique du programme." },
+    fr: { role: "Inspectrice de la scolarité", bio: "Administration pédagogique du programme." },
   },
 };
 
@@ -277,9 +311,9 @@ export function extendContent({ COPY, PAGES, TEAM, COUNCIL, KINDS }) {
     }
   }
   const council = {
-    "Assoc. Prof. Dr Gueorgui Jetchev": "Dr (maître de conférences) Gueorgui Jetchev",
-    "Prof. Dr Madeleine Danova, Vice-Rector": "Prof. Madeleine Danova, vice-rectrice",
-    "Prof. Dr Yana Andreeva": "Prof. Yana Andreeva",
+    "Assoc. Prof. Dr Gueorgui Jetchev": "Maître de conférences Gueorgui Jetchev",
+    "Prof. Dr Madeleine Danova, Vice-Rector": "Professeure Madeleine Danova, vice-rectrice",
+    "Prof. Dr Yana Andreeva": "Professeure Yana Andreeva",
   };
   for (const person of COUNCIL) {
     const row = council[person.en];
@@ -293,8 +327,8 @@ export const NOTES = {
     "Източник: разпис за зимния семестър 2026–2027, 02.10.2026. Началните часове 08:30, 12:15 и 14:30 са на точната минута.",
     "Петък на III курс е празен. Понеделник и вторник на IV курс са празни.",
     "Социолингвистиката на I курс в четвъртък е упражнение от два часа през седмица. Религиите на III курс са онлайн или в зала 286.",
-    "Часовете за профил „Учител“ на IV курс не са в мрежата: записаните студенти са в мобилност по „Еразъм+“ и часовете ще се проведат през следващата академична година. В забележката са изброени: методика на обучението по чужд език; компетентностен подход и иновации в образованието; академично писане; медиите в чуждоезиковото обучение; педагогическо взаимодействие в мултикултурна среда; хоспитиране; текуща педагогическа практика.",
-    "Модулът „Франкофонска Африка“ за IV курс не тече този зимен семестър по същата причина. Включва превод на художествени текстове и франкофонски литератури от Мадагаскар и Индийския океан. В мрежата остават само обявените занятия, включително преводът на художествени текстове в модул „Англофонска Африка“.",
+    "Часовете за профил „Учител“ на IV курс не са в разписанието: записаните студенти са в мобилност по „Еразъм+“ и часовете ще се проведат през следващата академична година. В забележката са изброени: методика на обучението по чужд език; компетентностен подход и иновации в образованието; академично писане; медиите в чуждоезиковото обучение; педагогическо взаимодействие в мултикултурна среда; хоспитиране; текуща педагогическа практика.",
+    "Модулът „Франкофонска Африка“ за IV курс не тече този зимен семестър по същата причина. Включва превод на художествени текстове и франкофонски литератури от Мадагаскар и Индийския океан. В разписанието остават само обявените занятия, включително преводът на художествени текстове в модул „Англофонска Африка“.",
   ],
   en: [
     "Source: winter-semester timetable 2026–2027, dated 2 October 2026. Classes listed at 08:30, 12:15 and 14:30 begin at those exact times.",
@@ -307,8 +341,8 @@ export const NOTES = {
     "Source : emploi du temps du semestre d’hiver 2026–2027, daté du 2 octobre 2026. Les cours indiqués à 08:30, 12:15 et 14:30 commencent à ces heures précises.",
     "La IIIe année n’a pas cours le vendredi. La IVe année n’a pas cours le lundi ni le mardi.",
     "La sociolinguistique de Ire année, le jeudi, est un enseignement de deux heures une semaine sur deux. Les religions de IIIe année ont lieu en ligne ou en salle 286.",
-    "Les enseignements du parcours enseignant en IVe année ne figurent pas dans la grille : les étudiants inscrits sont en mobilité Erasmus+, et ces cours auront lieu l’année universitaire suivante. La note énumère la méthodologie de l’enseignement des langues étrangères ; l’approche par compétences et les innovations en éducation ; l’écriture académique ; les médias dans l’enseignement des langues ; l’interaction pédagogique en milieu multiculturel ; l’observation de cours ; la pratique pédagogique en cours.",
-    "Le module Afrique francophone de IVe année n’est pas ouvert cet hiver, pour la même raison. Il comprend la traduction de textes littéraires et les littératures francophones de Madagascar et de l’océan Indien. Seuls les cours inscrits dans la grille ont lieu, y compris la traduction littéraire du module Afrique anglophone.",
+    "Les enseignements du parcours enseignant en IVe année ne figurent pas dans l’emploi du temps : les étudiants inscrits sont en mobilité Erasmus+, et ces cours auront lieu l’année universitaire suivante. La note énumère la méthodologie de l’enseignement des langues étrangères ; l’approche par compétences et les innovations en éducation ; l’écriture académique ; les médias dans l’enseignement des langues ; l’interaction pédagogique en milieu multiculturel ; l’observation de cours ; le stage de pratique pédagogique.",
+    "Le module Afrique francophone de IVe année n’est pas ouvert cet hiver, pour la même raison. Il comprend la traduction de textes littéraires et les littératures francophones de Madagascar et de l’océan Indien. Seuls les cours inscrits à l’emploi du temps ont lieu, y compris la traduction littéraire du module Afrique anglophone.",
   ],
 };
 
@@ -465,7 +499,7 @@ export const UI = {
     suLink: "Sofia University",
     mapKicker: "Rectorate",
     mapTitle: "First floor",
-    mapLead: "This drawing shows the first floor of the Sofia University Rectorate, 15 Tsar Osvoboditel Blvd. “You are here” is a wayfinding mark on the plan, not the African Studies office.",
+    mapLead: "This drawing shows the first floor of the Sofia University Rectorate, 15 Tsar Osvoboditel Blvd. “You are here” is a wayfinding mark on the plan, not the programme office.",
     mapAlt: "First-floor plan of the Rectorate",
     mapCaption: "First floor. The legend on the same sheet also lists rooms on the upper floors.",
     mapPdf: "Download the plan (PDF)",
@@ -579,14 +613,14 @@ export const UI = {
     noClasses: "Pas de cours.",
     noClassesShort: "Pas de cours",
     listTitle: "Liste complète",
-    cols: ["Jour", "Horaire", "Enseignement", "Type", "Enseignant", "Salle"],
+    cols: ["Jour", "Horaire", "Enseignement", "Forme", "Enseignant", "Salle"],
     notesTitle: "Notes du programme",
     planLink: "Plans d’études par année d’admission à l’Université de Sofia",
     degreeLink: "La formation sur le site de l’Université de Sofia",
     suLink: "Université de Sofia",
     mapKicker: "Rectorat",
     mapTitle: "Premier étage",
-    mapLead: "Ce dessin représente le premier étage du Rectorat de l’Université de Sofia, 15, boulevard Tsar Osvoboditel. « Vous êtes ici » est un repère d’orientation sur le plan, et non le bureau des études africaines.",
+    mapLead: "Ce dessin représente le premier étage du Rectorat de l’Université de Sofia, 15, boulevard Tsar Osvoboditel. « Vous êtes ici » est un repère d’orientation sur le plan, et non le bureau du programme d’études africaines.",
     mapAlt: "Plan du premier étage du Rectorat",
     mapCaption: "Premier étage. La légende de la même feuille indique également des salles aux étages supérieurs.",
     mapPdf: "Télécharger le plan (PDF)",
@@ -600,7 +634,7 @@ export const UI = {
     roomBlock: "Bloc I, distinct du Rectorat. La salle 536 est le Centre culturel africain et caribéen.",
     teamKicker: "Équipe",
     teamTitle: "L’équipe des études africaines",
-    teamLead: "Enseignants, chercheurs et inspectrice des études de la licence, au département d’études africaines et indo-pacifiques.",
+    teamLead: "Enseignants, chercheurs et inspectrice de la scolarité de la licence, au département d’études africaines et indo-pacifiques.",
     facultyLink: "Enseignants du département (Université de Sofia)",
     councilTitle: "Conseil de programme",
     applyKicker: "Admission",
@@ -617,22 +651,22 @@ export const UI = {
     applyIntTitle: "Candidats internationaux",
     applyIntBody: "L’Université de Sofia tient des pages distinctes pour les licences enseignées en anglais et pour les candidats hors UE. Ces procédures ne sont pas reprises ici.",
     feesTitle: "Droits d’inscription",
-    feesBody: "Pour les citoyens bulgares et de l’UE, la formation est gratuite, comme le programme lui-même l’indique. Dans le tableau officiel des droits en euros pour les étudiants hors UE en 2025/2026, formations en anglais, « African Studies (in English) » est indiqué à 2 900 euros (temps plein). Ce montant ne vaut que pour cette année universitaire et ce document.",
+    feesBody: "Pour les citoyens bulgares et de l’UE, la formation est gratuite, comme le programme lui-même l’indique. Dans le tableau officiel des droits en euros pour les étudiants hors UE en 2025/2026 (formations en anglais), les droits d’inscription à temps plein pour « African Studies (in English) » s’élèvent à 2 900 euros. Ce montant ne vaut que pour cette année universitaire et ce document.",
     feesLink: "Tableau des droits 2025/2026 (PDF, Université de Sofia)",
     officialTitle: "Pages officielles",
     applyLinks: [
       ["Le programme en bulgare (Université de Sofia)", LINKS.degree],
       ["African Studies (in English) sur le site de l’Université de Sofia", LINKS.degreeEn],
       ["Admission après le secondaire", LINKS.admitBg],
-      ["Calcul du score, campagne 2026", LINKS.ranking],
+      ["Calcul du score d’admission, campagne 2026", LINKS.ranking],
       ["Licences enseignées en anglais", LINKS.bachelorsEn],
       ["Étudiants internationaux", LINKS.international],
       ["Candidats hors UE", LINKS.nonEu],
       ["Faculté de philologie classique et moderne", LINKS.fcml],
     ],
     careersKicker: "Débouchés",
-    careersTitle: "Philologue en études africaines — et, si vous le choisissez, enseignant",
-    careersLead: "Le diplôme est philologique. Il s’agit de la description officielle de la formation, et non d’une plaquette de carrière.",
+    careersTitle: "Philologue en études africaines — et, en option, enseignant",
+    careersLead: "Le diplôme est philologique. Il s’agit de la description officielle de la formation, et non d’une brochure d’orientation professionnelle.",
     careerPoints: [
       "Philologue en études africaines.",
       "En option, avec le module pédagogique : enseignant d’anglais et de français, ou d’anglais et de portugais.",
@@ -640,21 +674,21 @@ export const UI = {
     careerBlocks: [
       ["Traduction et langues", "Traducteurs ; postes exigeant l’anglais et le français ou l’anglais et le portugais aux niveaux B2–C1 du CECR, y compris des langues utilisées en Afrique."],
       ["Institutions", "Spécialistes dans des organisations publiques et non gouvernementales et dans des institutions culturelles qui travaillent avec l’Afrique, pour l’Afrique ou en Afrique."],
-      ["Référents pays et médias", "Chargés de pays pour les États africains anglophones, francophones et lusophones ; journalistes, rédacteurs et spécialistes des médias ; entreprises et institutions publiques bulgares et étrangères."],
+      ["Chargés de pays et médias", "Chargés de pays pour les États africains anglophones, francophones et lusophones ; journalistes, rédacteurs et spécialistes des médias ; entreprises et institutions publiques bulgares et étrangères."],
       ["Enseignement", "Enseignants d’anglais et de français, ou d’anglais et de portugais, dans le secondaire ; enseignants du supérieur et des écoles de langues — lorsque la qualification et le module choisi le permettent."],
     ],
-    mosaicLead: "Revue électronique, académique et culturelle du département, consacrée à la diversité du continent africain. Publiée par les Presses de l’Université de Sofia.",
+    mosaicLead: "Revue électronique, académique et culturelle du département, consacrée à la diversité du continent africain. Publiée par les Presses universitaires de Sofia « Saint-Clément-d’Ohrid ».",
     mosaicCover: "Couverture : Letisia Nikolova Dimitrova, étudiante de la licence d’études africaines.",
-    vol1: "Volume 1 (2024)",
+    vol1: "Tome 1 (2024)",
     vol1Body: "Le premier numéro — textes académiques et culturels sur la musique, la danse, l’art et les sociétés du continent.",
-    vol2: "Volume 2 (2025)",
+    vol2: "Tome 2 (2025)",
     vol2Body: "Textes du colloque « L’Afrique dans un monde en mutation : transformations postcoloniales et développement durable » (21–22 novembre 2025, Université de Sofia).",
     mosaicNews: "Annonce du premier numéro",
     contactKicker: "Contact",
     contactTitle: "Écrire à l’équipe du programme",
     contactLead: "Pour toute question sur la licence d’études africaines, écrivez à l’adresse du programme.",
     headTitle: "Directrice du département",
-    headName: "Dr (maître de conférences) Galina Ruseva-Sokolova",
+    headName: "Maîtresse de conférences Galina Ruseva-Sokolova",
     headHours: "Heures de réception : mercredi, 12:00–14:00, en ligne.",
     eventsKicker: "Événements",
     eventsTitle: "Événements des études africaines",
@@ -698,7 +732,7 @@ export const PAGE_META = {
   programa: {
     bg: { title: "Програма · Африканистика", description: "Филологическата бакалавърска програма Африканистика: езици, литератури, култури и общества на Африка." },
     en: { title: "Programme · African Studies", description: "The philological BA in African Studies: languages, literatures, cultures and societies of Africa." },
-    fr: { title: "Programme · Études africaines", description: "La licence philologique d’études africaines : langues, littératures, cultures et sociétés de l’Afrique." },
+    fr: { title: "Programme · Études africaines", description: "La licence de philologie, études africaines : langues, littératures, cultures et sociétés de l’Afrique." },
   },
   plan: {
     bg: { title: "Учебен план · Африканистика", description: "Структура на осемте семестъра и трите модула на бакалавърската програма Африканистика." },
@@ -713,7 +747,7 @@ export const PAGE_META = {
   rektorat: {
     bg: { title: "Ректорат · Африканистика", description: "План на първия етаж на Ректората и търсене на зали за студентите по Африканистика." },
     en: { title: "Rectorate · African Studies", description: "First-floor plan of the Rectorate and room search for African Studies students." },
-    fr: { title: "Rectorat · Études africaines", description: "Plan du premier étage du Rectorat et recherche de salles pour les études africaines." },
+    fr: { title: "Rectorat · Études africaines", description: "Plan du premier étage du Rectorat et recherche de salles pour les étudiants en études africaines." },
   },
   ekip: {
     bg: { title: "Екип · Африканистика", description: "Преподаватели, изследователи и програмен съвет на бакалавърската програма Африканистика." },

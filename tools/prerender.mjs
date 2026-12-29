@@ -7,7 +7,7 @@ import { renderPage } from "../assets/site-render.js";
 import { COPY, UI } from "../assets/content.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const CACHE = "20261229g";
+const CACHE = "20261229h";
 const LANGS = ["bg", "en", "fr"];
 const PAGES = [
   "home", "programa", "plan", "razpis", "rektorat", "ekip", "priem",
@@ -28,11 +28,27 @@ function outPath(lang, page) {
 function absolutize(html, lang) {
   const prefix = lang === "bg" ? "" : `/${lang}`;
   return html
-    .replace(/(src|href)="(assets|photos|events|mosaic|maps)\//g, '$1="/$2/')
-    .replace(/srcset="(events|photos)\//g, 'srcset="/$1/')
-    .replace(/, (events|photos)\//g, ", /$1/")
+    .replace(/(src|href)="(assets|photos|events|mosaic|maps|team)\//g, '$1="/$2/')
+    .replace(/srcset="(events|photos|team)\//g, 'srcset="/$1/')
+    .replace(/, (events|photos|team)\//g, ", /$1/")
     .replace(/href="index\.html(#[^"]*)?"/g, (_, hash = "") => `href="${prefix || ""}/${hash}"`.replace('href="/#', 'href="/#'))
     .replace(/href="([a-z]+)\.html(#[^"]*)?"/g, (_, name, hash = "") => `href="${prefix}/${name}.html${hash}"`);
+}
+
+function frenchTypography(html) {
+  const nb = "\u00A0";
+  const polish = (text) => text
+    .replace(/« /g, `«${nb}`)
+    .replace(/ »/g, `${nb}»`)
+    .replace(/ ([;:?!])/g, `${nb}$1`)
+    .replace(/(\d) (\d{3})\b/g, `$1${nb}$2`);
+  return html.replace(/(<script\b[^>]*>[\s\S]*?<\/script>)|(<style\b[^>]*>[\s\S]*?<\/style>)|(<[^>]+>)|([^<]+)/gi, (chunk, script, style, tag, text) => {
+    if (script || style) return chunk;
+    if (tag) {
+      return tag.replace(/\b(alt|aria-label|content|title|data-label|data-close|data-menu)="([^"]*)"/g, (_, name, value) => `${name}="${polish(value)}"`);
+    }
+    return polish(text);
+  });
 }
 
 function documentHtml(lang, page, rendered) {
@@ -112,10 +128,11 @@ for (const lang of LANGS) {
   if (lang !== "bg") fs.mkdirSync(path.join(ROOT, lang), { recursive: true });
   for (const page of PAGES) {
     const rendered = renderPage({ page, lang, events });
-    const html = documentHtml(lang, page, rendered).replace(
+    let html = documentHtml(lang, page, rendered).replace(
       'id="menu"',
       `id="menu" data-menu="${COPY[lang].menu}" data-close="${COPY[lang].close}"`,
     );
+    if (lang === "fr") html = frenchTypography(html);
     fs.writeFileSync(outPath(lang, page), html);
   }
 }
