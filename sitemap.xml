@@ -4,54 +4,325 @@
   <url>
     <loc>https://africanstudies.eu/</loc>
     <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/programa.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/programa.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/programa.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/programa.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/programa.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/programa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/programa.html"/>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/plan.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/plan.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/plan.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/plan.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/plan.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/plan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/plan.html"/>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/razpis.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/razpis.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/razpis.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/razpis.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/razpis.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/razpis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/razpis.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/rektorat.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/rektorat.html"/>
     <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/rektorat.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/rektorat.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/rektorat.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/rektorat.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/rektorat.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/ekip.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/ekip.html"/>
     <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/ekip.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/ekip.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/ekip.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/ekip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/ekip.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/priem.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/priem.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/priem.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/priem.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/priem.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/priem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/priem.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/sabitiya.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/sabitiya.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/sabitiya.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/sabitiya.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/sabitiya.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/sabitiya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/sabitiya.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/vaprosi.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/vaprosi.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/vaprosi.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/vaprosi.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/vaprosi.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/vaprosi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/vaprosi.html"/>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/kariera.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/kariera.html"/>
     <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/kariera.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/kariera.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/kariera.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/kariera.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/kariera.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/mosaic.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/mosaic.html"/>
     <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/mosaic.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/mosaic.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/mosaic.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/mosaic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/mosaic.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://africanstudies.eu/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/kontakt.html"/>
     <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/en/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/kontakt.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://africanstudies.eu/fr/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://africanstudies.eu/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africanstudies.eu/en/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africanstudies.eu/fr/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africanstudies.eu/kontakt.html"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

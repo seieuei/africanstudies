@@ -1,0 +1,350 @@
+{
+  "generated": "2026-12-29",
+  "note": "Event photos and videos published publicly by the African Studies programme on its Facebook page (facebook.com/AfrcanStusiesSU) and Instagram account (@africastudiessu1324). Image paths are relative to the site root. Each image has a .jpg, a .webp and a 600 px -thumb.webp version.",
+  "hero": {
+    "jpg": "photos/hero-djembe.jpg",
+    "webp": "photos/hero-djembe.webp",
+    "source_url": "https://www.facebook.com/photo/?fbid=122179967654756808&set=a.122152781396756808",
+    "alt_bg": "Изпълнители в пъстри традиционни носии свирят на джембе пред публика в зала с колони.",
+    "alt_en": "Performers in colourful traditional dress play djembes for an audience in a hall with columns.",
+    "alt_fr": "Des artistes en tenues traditionnelles colorées jouent du djembé devant un public dans une salle à colonnes."
+  },
+  "events": [
+    {
+      "id": "2026-burgas-festival",
+      "date": "2026-11-24",
+      "title_bg": "Маски, барабани и истории от Африка",
+      "title_en": "Masks, Drums and Stories from Africa",
+      "title_fr": "Masques, tambours et histoires d’Afrique",
+      "place": "Филиал Бургас на Софийския университет „Св. Климент Охридски“, фестивал „Бургас – Световна сцена на езиците и културите“ (GloCal Burgas 2026)",
+      "place_bg": "Филиал Бургас на Софийския университет „Св. Климент Охридски“, фестивал „Бургас – Световна сцена на езиците и културите“ (GloCal Burgas 2026)",
+      "place_en": "Sofia University “St. Kliment Ohridski” Burgas branch, festival “Burgas – World Stage of Languages and Cultures” (GloCal Burgas 2026)",
+      "place_fr": "Antenne de Bourgas de l’Université de Sofia « Saint-Clément-d’Ohrid », festival « Bourgas – Scène mondiale des langues et des cultures » (GloCal Burgas 2026)",
+      "description_bg": "На 24 ноември 2026 г. специалност „Африканистика“ проведе работилници за африкански маски и барабани на фестивала GloCal Burgas 2026 във филиала на Софийския университет в Бургас, съвместно с Факултета по класически и нови филологии. В събитието участваха студентката Димитра Христова, изследователят Деян Петров и гл. ас. д-р Стиляна Петкова.",
+      "description_en": "On 24 November 2026, the African Studies programme ran workshops on African masks and drums at the GloCal Burgas 2026 festival at the Sofia University Burgas branch, together with the Faculty of Classical and Modern Philology. Student Dimitra Hristova, researcher Deyan Petrov and Chief Assistant Professor Dr Stilyana Petkova took part.",
+      "description_fr": "Le 24 novembre 2026, la filière d’études africaines a animé des ateliers sur les masques et les tambours africains lors du festival GloCal Burgas 2026, à l’antenne de Bourgas de l’Université de Sofia, en collaboration avec la Faculté de philologie classique et moderne. L’étudiante Dimitra Hristova, le chercheur Deyan Petrov et la Dre Stilyana Petkova, assistante en chef, y ont participé.",
+      "source_url": "https://www.facebook.com/AfrcanStusiesSU/posts/pfbid02P2zqTwsPxWNQaBWvTvrGYDUMdZB1vEq7ZfxREKgEK5TUz9xijzvAyjNZrdQgT497l",
+      "images": [
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-poster.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-poster.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-poster-thumb.webp",
+          "poster": true,
+          "alt_bg": "Плакат на фестивала „Бургас – Световна сцена на езиците и културите“ (#GloCalBurgas).",
+          "alt_en": "Poster of the festival “Burgas – World Stage of Languages and Cultures” (#GloCalBurgas).",
+          "alt_fr": "Affiche du festival « Bourgas – Scène mondiale des langues et des cultures » (#GloCalBurgas)."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-01.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-01.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-01-thumb.webp",
+          "alt_bg": "Участници рисуват африкански маски около работна маса.",
+          "alt_en": "Participants painting African masks around a workshop table.",
+          "alt_fr": "Des participants peignent des masques africains autour d’une table d’atelier."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-02.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-02.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-02-thumb.webp",
+          "alt_bg": "Щанд с африкански тъкани и занаятчийски изделия и участник в традиционна носия.",
+          "alt_en": "A stand with African textiles and crafts, with a participant in traditional dress.",
+          "alt_fr": "Un stand de textiles et d’objets artisanaux africains, avec un participant en tenue traditionnelle."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-03.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-03.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-03-thumb.webp",
+          "alt_bg": "Работилница за рисуване на маски, снимана от дъното на залата.",
+          "alt_en": "The mask-painting workshop seen from the back of the room.",
+          "alt_fr": "L’atelier de peinture de masques vu du fond de la salle."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-04.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-04.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-04-thumb.webp",
+          "alt_bg": "Публиката е насядала в кръг за работилницата по барабани.",
+          "alt_en": "The audience seated in a circle for the drum workshop.",
+          "alt_fr": "Le public assis en cercle pour l’atelier de tambour."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-05.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-05.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-05-thumb.webp",
+          "alt_bg": "Кръг от барабанисти с джембета, а зад тях – стойка с пъстри африкански дрехи.",
+          "alt_en": "A drumming circle with djembes, with a rack of colourful African clothing behind.",
+          "alt_fr": "Un cercle de tambours avec des djembés, devant un portant de vêtements africains colorés."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-06.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-06.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-06-thumb.webp",
+          "alt_bg": "Участници в кръга по барабани свирят на джембе пред стойка с африкански носии.",
+          "alt_en": "Participants in the drum circle play djembes in front of a rack of African garments.",
+          "alt_fr": "Des participants du cercle de tambours jouent du djembé devant un portant de vêtements africains."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-07.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-07.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-07-thumb.webp",
+          "alt_bg": "Двама барабанисти свирят на джембе пред стойка с пъстри африкански дрехи.",
+          "alt_en": "Two drummers play djembes in front of a rack of colourful African clothing.",
+          "alt_fr": "Deux percussionnistes jouent du djembé devant un portant de vêtements africains colorés."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-08.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-08.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-08-thumb.webp",
+          "alt_bg": "Барабанист с джембе на сцената пред прожекционен екран.",
+          "alt_en": "A drummer with a djembe on stage in front of a projection screen.",
+          "alt_fr": "Un percussionniste avec un djembé sur scène devant un écran de projection."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-09.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-09.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-09-thumb.webp",
+          "alt_bg": "Участници работят по творческа задача около дълга маса.",
+          "alt_en": "Participants working on a creative activity around a long table.",
+          "alt_fr": "Des participants travaillent à une activité créative autour d’une longue table."
+        },
+        {
+          "jpg": "events/2026-burgas-festival/burgas-festival-10.jpg",
+          "webp": "events/2026-burgas-festival/burgas-festival-10.webp",
+          "thumb": "events/2026-burgas-festival/burgas-festival-10-thumb.webp",
+          "alt_bg": "Публиката следи представяне в залата, а на сцената са подредени барабани и африкански носии.",
+          "alt_en": "The audience watching a presentation in the hall, with drums and African garments arranged on stage.",
+          "alt_fr": "Le public suit une présentation dans la salle, avec des tambours et des vêtements africains disposés sur scène."
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.facebook.com/reel/1183551107533495",
+          "platform": "facebook",
+          "title_bg": "Кратък трейлър от участието на „Африканистика“ във фестивала в Бургас",
+          "title_en": "Short trailer from the African Studies participation in the Burgas festival",
+          "title_fr": "Courte bande-annonce de la participation des études africaines au festival de Bourgas"
+        },
+        {
+          "url": "https://www.facebook.com/reel/29348428668127763",
+          "platform": "facebook",
+          "title_bg": "Кратък трейлър от участието на „Африканистика“ във фестивала в Бургас",
+          "title_en": "Short trailer from the African Studies participation in the Burgas festival",
+          "title_fr": "Courte bande-annonce de la participation des études africaines au festival de Bourgas"
+        }
+      ]
+    },
+    {
+      "id": "2026-ambassador-yordanov",
+      "date": "2026-11-17",
+      "title_bg": "Среща с посланик Янко Йорданов",
+      "title_en": "Meeting with Ambassador Yanko Yordanov",
+      "title_fr": "Rencontre avec l’ambassadeur Yanko Yordanov",
+      "place": "Зала 2, Ректорат на Софийския университет „Св. Климент Охридски“",
+      "place_bg": "Зала 2, Ректорат на Софийския университет „Св. Климент Охридски“",
+      "place_en": "Hall 2, Rectorate, Sofia University “St. Kliment Ohridski”",
+      "place_fr": "Salle 2, rectorat de l’Université de Sofia « Saint-Clément-d’Ohrid »",
+      "description_bg": "На 17 ноември 2026 г. в зала 2 на Ректората се проведоха среща и лекция с Янко Йорданов, бивш посланик на България в Нигерия. Срещата беше по покана на заместник-ректора проф. Мадлен Данова.",
+      "description_en": "On 17 November 2026, a meeting and lecture with Yanko Yordanov, former Bulgarian ambassador to Nigeria, took place in Hall 2 of the Rectorate. The meeting was held at the invitation of Vice-Rector Prof. Madlen Danova.",
+      "description_fr": "Le 17 novembre 2026, une rencontre suivie d’une conférence avec Yanko Yordanov, ancien ambassadeur de Bulgarie au Nigeria, a eu lieu dans la salle 2 du rectorat. Cette rencontre était organisée à l’invitation de la vice-rectrice, la professeure Madlen Danova.",
+      "source_url": "https://www.facebook.com/AfrcanStusiesSU/posts/pfbid02gfyACLUKzVykrxDhWMFVFqv7cTkDZXfxpn8UmWRP2eWgPtxRqFs28JJXvGbDtA1bl",
+      "images": [
+        {
+          "jpg": "events/2026-ambassador-yordanov/ambassador-yordanov-01.jpg",
+          "webp": "events/2026-ambassador-yordanov/ambassador-yordanov-01.webp",
+          "thumb": "events/2026-ambassador-yordanov/ambassador-yordanov-01-thumb.webp",
+          "alt_bg": "Лектор говори от катедра в зала с дървена ламперия.",
+          "alt_en": "A speaker at a lectern in a wood-panelled hall.",
+          "alt_fr": "Un intervenant au pupitre dans une salle lambrissée."
+        },
+        {
+          "jpg": "events/2026-ambassador-yordanov/ambassador-yordanov-02.jpg",
+          "webp": "events/2026-ambassador-yordanov/ambassador-yordanov-02.webp",
+          "thumb": "events/2026-ambassador-yordanov/ambassador-yordanov-02-thumb.webp",
+          "alt_bg": "Жена говори пред участниците, а двама души седят на масата до нея.",
+          "alt_en": "A woman speaking to the participants, with two people seated at the table beside her.",
+          "alt_fr": "Une femme s’adresse aux participants, tandis que deux personnes sont assises à la table à côté d’elle."
+        },
+        {
+          "jpg": "events/2026-ambassador-yordanov/ambassador-yordanov-03.jpg",
+          "webp": "events/2026-ambassador-yordanov/ambassador-yordanov-03.webp",
+          "thumb": "events/2026-ambassador-yordanov/ambassador-yordanov-03-thumb.webp",
+          "alt_bg": "Участници около дълга заседателна маса слушат лектора.",
+          "alt_en": "Participants around a long conference table listening to the speaker.",
+          "alt_fr": "Des participants autour d’une longue table de conférence écoutent l’intervenant."
+        },
+        {
+          "jpg": "events/2026-ambassador-yordanov/ambassador-yordanov-04.jpg",
+          "webp": "events/2026-ambassador-yordanov/ambassador-yordanov-04.webp",
+          "thumb": "events/2026-ambassador-yordanov/ambassador-yordanov-04-thumb.webp",
+          "alt_bg": "Участниците, насядали около дългата маса в залата.",
+          "alt_en": "Participants seated around the long table in the hall.",
+          "alt_fr": "Les participants assis autour de la longue table dans la salle."
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2026-bridges-forum",
+      "date": "2026-11-03",
+      "title_bg": "Мостове на диалога между Африка и България",
+      "title_en": "Bridges of Dialogue between Africa and Bulgaria",
+      "title_fr": "Ponts de dialogue entre l’Afrique et la Bulgarie",
+      "place": "Огледална зала, Ректорат на Софийския университет „Св. Климент Охридски“",
+      "place_bg": "Огледална зала, Ректорат на Софийския университет „Св. Климент Охридски“",
+      "place_en": "Mirror Hall, Rectorate, Sofia University “St. Kliment Ohridski”",
+      "place_fr": "Salle des miroirs, rectorat de l’Université de Sofia « Saint-Clément-d’Ohrid »",
+      "description_bg": "На 3 ноември 2026 г. в Огледалната зала на Софийския университет се проведе форумът „Мостове на диалога между Африка и България“. Сред участниците бяха проф. Светла Колева и д-р Веселина Качакова от Българската академия на науките и Маргарита Николова от Министерството на външните работи.",
+      "description_en": "On 3 November 2026, the forum “Bridges of Dialogue between Africa and Bulgaria” was held in the Mirror Hall of Sofia University. The speakers included Prof. Svetla Koleva and Dr Veselina Kachakova of the Bulgarian Academy of Sciences, and Margarita Nikolova of the Ministry of Foreign Affairs.",
+      "description_fr": "Le 3 novembre 2026, le forum « Ponts de dialogue entre l’Afrique et la Bulgarie » s’est tenu dans la salle des miroirs de l’Université de Sofia. Parmi les intervenants figuraient la professeure Svetla Koleva et la Dre Veselina Kachakova, de l’Académie bulgare des sciences, ainsi que Margarita Nikolova, du ministère des Affaires étrangères.",
+      "source_url": "https://www.instagram.com/p/DfC5RWolMlc/",
+      "images": [
+        {
+          "jpg": "events/2026-bridges-forum/forum-bridges-poster.jpg",
+          "webp": "events/2026-bridges-forum/forum-bridges-poster.webp",
+          "thumb": "events/2026-bridges-forum/forum-bridges-poster-thumb.webp",
+          "poster": true,
+          "alt_bg": "Плакат на академичния форум „Мостове на диалога между Африка и България“, 3 ноември 2026 г., Огледална зала.",
+          "alt_en": "Poster of the academic forum “Bridges of Dialogue between Africa and Bulgaria”, 3 November 2026, Mirror Hall.",
+          "alt_fr": "Affiche du forum académique « Ponts de dialogue entre l’Afrique et la Bulgarie », 3 novembre 2026, salle des miroirs."
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.instagram.com/reel/DfUgUDQAPO9/",
+          "platform": "instagram",
+          "title_bg": "Видео от форума „Мостове на диалога между Африка и България“",
+          "title_en": "Recap video of the forum “Bridges of Dialogue between Africa and Bulgaria”",
+          "title_fr": "Vidéo récapitulative du forum « Ponts de dialogue entre l’Afrique et la Bulgarie »"
+        }
+      ]
+    },
+    {
+      "id": "2026-swahili-visit",
+      "date": "2026-11-09",
+      "title_bg": "Гостуване на Джейкъб Сиби-Окуму",
+      "title_en": "Visit by Jacob Sibi-Okumu",
+      "title_fr": "Visite de Jacob Sibi-Okumu",
+      "place": "Софийски университет „Св. Климент Охридски“",
+      "place_bg": "Софийски университет „Св. Климент Охридски“",
+      "place_en": "Sofia University “St. Kliment Ohridski”",
+      "place_fr": "Université de Sofia « Saint-Clément-d’Ohrid »",
+      "description_bg": "На 9 ноември 2026 г. Джейкъб Сиби-Окуму от Кения гостува на специалност „Африканистика“ и изнесе беседа на суахили, по време на която прозвуча и песента „Malaika“. Деян Петров участва в изпълнение на джембе.",
+      "description_en": "On 9 November 2026, Jacob Sibi-Okumu from Kenya visited the African Studies programme and gave a talk in Swahili, during which the song “Malaika” was sung. Deyan Petrov took part in a djembe performance.",
+      "description_fr": "Le 9 novembre 2026, Jacob Sibi-Okumu, venu du Kenya, a rendu visite à la filière d’études africaines et a donné une conférence en swahili, au cours de laquelle la chanson « Malaika » a été interprétée. Deyan Petrov a participé à une prestation de djembé.",
+      "source_url": "https://www.instagram.com/p/DfhF0IqF2ZD/",
+      "images": [
+        {
+          "jpg": "events/2026-swahili-visit/swahili-visit-01.jpg",
+          "webp": "events/2026-swahili-visit/swahili-visit-01.webp",
+          "thumb": "events/2026-swahili-visit/swahili-visit-01-thumb.webp",
+          "alt_bg": "Студенти и преподаватели в библиотека, обща снимка от гостуването.",
+          "alt_en": "Students and staff in a library, a group photo from the visit.",
+          "alt_fr": "Étudiants et enseignants dans une bibliothèque, photo de groupe prise lors de la visite."
+        }
+      ],
+      "videos": []
+    },
+    {
+      "id": "2025-cultural-events",
+      "date": "2025-02-10",
+      "date_note": "Uncertain event date. 2025-02-10 is the date the album was posted on Facebook; the album caption text says “22 October 2023”.",
+      "title_bg": "Културни събития на Африканистика",
+      "title_en": "African Studies Cultural Events",
+      "title_fr": "Événements culturels des études africaines",
+      "place": "",
+      "place_bg": "",
+      "place_en": "",
+      "place_fr": "",
+      "description_bg": "Албумът „African Studies Cultural Events“ събира снимки от културни събития на специалност „Африканистика“: музикални изпълнения, работилница по готварство, обща трапеза и дискусии.",
+      "description_en": "The album “African Studies Cultural Events” brings together photos from cultural events of the African Studies programme: musical performances, a cooking workshop, a shared meal and discussions.",
+      "description_fr": "L’album « African Studies Cultural Events » réunit des photos d’événements culturels de la filière d’études africaines : prestations musicales, atelier de cuisine, repas partagé et discussions.",
+      "source_url": "https://www.facebook.com/media/set/?set=a.122105333840756808",
+      "images": [
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-01.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-01.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-01-thumb.webp",
+          "alt_bg": "Изпълнител в традиционна носия с барабан в университетска аудитория.",
+          "alt_en": "A performer in traditional costume holding a drum in a university lecture hall.",
+          "alt_fr": "Un artiste en costume traditionnel tenant un tambour dans un amphithéâtre universitaire."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-02.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-02.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-02-thumb.webp",
+          "alt_bg": "Групова снимка на участници с джембета.",
+          "alt_en": "Group photo of participants with djembes.",
+          "alt_fr": "Photo de groupe des participants avec des djembés."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-03.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-03.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-03-thumb.webp",
+          "alt_bg": "Работилница по готварство с участници около кухненска маса.",
+          "alt_en": "A cooking workshop with participants around a kitchen table.",
+          "alt_fr": "Un atelier de cuisine avec des participants autour d’une table."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-04.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-04.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-04-thumb.webp",
+          "alt_bg": "Бюфет с етиопски ястия под знамето на Етиопия.",
+          "alt_en": "A buffet of Ethiopian dishes under the Ethiopian flag.",
+          "alt_fr": "Un buffet de plats éthiopiens sous le drapeau de l’Éthiopie."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-06.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-06.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-06-thumb.webp",
+          "alt_bg": "Лектор представя тема пред екран и банер на „Мултикулти“.",
+          "alt_en": "A speaker presenting in front of a screen and a Multikulti banner.",
+          "alt_fr": "Un intervenant présente un sujet devant un écran et une bannière Multikulti."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-07.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-07.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-07-thumb.webp",
+          "alt_bg": "Зала с банер на „Мултикулти“, китара и барабани, подготвена за дискусия.",
+          "alt_en": "A room with a Multikulti banner, a guitar and drums, set up for a discussion.",
+          "alt_fr": "Une salle avec une bannière Multikulti, une guitare et des tambours, préparée pour une discussion."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-08.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-08.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-08-thumb.webp",
+          "alt_bg": "Музиканти с китари и джембе свирят пред публика.",
+          "alt_en": "Musicians with guitars and a djembe performing for an audience.",
+          "alt_fr": "Des musiciens avec des guitares et un djembé jouent devant un public."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-09.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-09.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-09-thumb.webp",
+          "alt_bg": "Дискусия пред публика, снимана откъм зрителите.",
+          "alt_en": "A discussion in front of an audience, seen from the audience.",
+          "alt_fr": "Une discussion devant un public, vue depuis les spectateurs."
+        },
+        {
+          "jpg": "events/2025-cultural-events/cultural-events-2025-10.jpg",
+          "webp": "events/2025-cultural-events/cultural-events-2025-10.webp",
+          "thumb": "events/2025-cultural-events/cultural-events-2025-10-thumb.webp",
+          "alt_bg": "Участници в дискусия, седнали пред тухлена стена.",
+          "alt_en": "Participants in a discussion seated in front of a brick wall.",
+          "alt_fr": "Des participants à une discussion assis devant un mur de briques."
+        }
+      ],
+      "videos": []
+    }
+  ],
+  "videos_unassigned": [
+    {
+      "url": "https://www.facebook.com/AfrcanStusiesSU/videos/9136030126483494",
+      "platform": "facebook",
+      "note": "Public metadata did not identify which event this video belongs to."
+    },
+    {
+      "url": "https://www.instagram.com/reel/DfjKOGSCmim/",
+      "platform": "instagram",
+      "note": "The reel page requires a login, so the event could not be confirmed."
+    }
+  ]
+}
