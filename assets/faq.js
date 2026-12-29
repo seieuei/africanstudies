@@ -15,7 +15,7 @@ export const FAQ = {
     },
     {
       q: "Какви езици се изучават?",
-      a: "Английски до B2–C1; френски или португалски като втори език; един или два африкански езика — суахили, малагашки, африканс. Арабски и хинди са сред избираемите.",
+      a: "Английски до B2–C1; френски или португалски като втори език; един или два африкански езика — суахили, малгашки, африкаанс. Арабски и хинди са сред избираемите.",
       site: ["programa.html", "Програма"],
       official: ["degree", "Специалността на сайта на СУ"],
     },
@@ -39,7 +39,7 @@ export const FAQ = {
     },
     {
       q: "Има ли такса?",
-      a: "За български граждани и граждани на ЕС програмата е безплатна, както посочва самата програма. В официалната таблица на СУ за 2025/2026 г. таксата за студенти от държави извън ЕС, редовна форма, за „African Studies (in English)“ е 2 900 евро. Тази сума важи само за учебната 2025/2026 г. и за този документ. Актуалните такси са на официалната страница на СУ.",
+      a: "За български граждани и граждани на ЕС обучението е безплатно. В официалната таблица на СУ за 2025/2026 г. таксата за студенти от държави извън ЕС, редовна форма, за „African Studies (in English)“ е 2 900 евро. Тази сума важи само за учебната 2025/2026 г. и за този документ. В таблицата за 2026/2027 г. програмата е посочена без сума. Кандидатите трябва да потвърдят актуалната такса в университета.",
       site: ["priem.html", "Прием"],
       official: ["feesCurrentBg", "Актуални такси на сайта на СУ"],
     },
@@ -57,7 +57,7 @@ export const FAQ = {
     },
     {
       q: "Как да се свържа с програмата?",
-      a: "За запитвания към бакалавърската програма пишете на african.studies@fcml.uni-sofia.bg. Ръководител на катедрата е доц. д-р Галина Русева-Соколова. Приемно време: сряда, 12:00–14:00, онлайн.",
+      a: "За запитвания към бакалавърската програма пишете на african.studies@fcml.uni-sofia.bg. Ръководител на катедрата е доц. д-р Галина Русева-Соколова.",
       site: ["kontakt.html", "Контакт"],
       official: ["dept", "Катедрата на сайта на СУ"],
     },
@@ -89,7 +89,7 @@ export const FAQ = {
     },
     {
       q: "Is there a teaching qualification?",
-      a: "The pedagogical module is elective and leads to a teaching qualification in English and French, or in English and Portuguese. It is not compulsory. The bachelor’s degree is awarded after a state examination; the qualification is philologist in African studies.",
+      a: "The pedagogical module is optional and leads to a teaching qualification in English and French, or in English and Portuguese. It is not compulsory. The bachelor’s degree is awarded after a state examination; the qualification is philologist in African studies.",
       site: ["kariera.html", "Careers"],
       official: ["degreeEn", "African Studies (in English) on the SU site"],
     },
@@ -101,7 +101,7 @@ export const FAQ = {
     },
     {
       q: "Is there a tuition fee?",
-      a: "As the programme itself states, the BA is tuition-free for Bulgarian and EU citizens. In Sofia University’s official fee table for 2025/2026, the full-time fee for non-EU students in “African Studies (in English)” is €2,900. That amount applies only to the 2025/2026 academic year and to that document. Current fees are on the official Sofia University page.",
+      a: "Tuition is free for Bulgarian and EU citizens. In Sofia University’s official fee table for 2025/2026, the full-time fee for non-EU students in “African Studies (in English)” is €2,900. That amount applies only to the 2025/2026 academic year and to that document. The 2026/2027 table lists the programme without an amount. Applicants should confirm the current fee with the university.",
       site: ["priem.html", "Admissions"],
       official: ["feesCurrent", "Current tuition fees on the SU site"],
     },
@@ -119,7 +119,7 @@ export const FAQ = {
     },
     {
       q: "How can I contact the programme?",
-      a: "For enquiries about the BA, write to african.studies@fcml.uni-sofia.bg. The head of department is Assoc. Prof. Dr Galina Ruseva-Sokolova. Office hours: Wednesday, 12:00–14:00, online.",
+      a: "For enquiries about the BA, write to african.studies@fcml.uni-sofia.bg. The head of department is Assoc. Prof. Dr Galina Ruseva-Sokolova.",
       site: ["kontakt.html", "Contact"],
       official: ["deptEn", "The department on the SU site"],
     },
@@ -163,7 +163,7 @@ export const FAQ = {
     },
     {
       q: "Y a-t-il des droits d’inscription ?",
-      a: "Pour les citoyens bulgares et de l’UE, la formation est gratuite, comme le programme lui-même l’indique. Dans le tableau officiel de l’Université de Sofia pour 2025/2026, « African Studies (in English) » figure avec un montant de 2 900 euros pour les étudiants hors UE à temps plein. Ce montant ne vaut que pour l’année universitaire 2025/2026 et pour ce document. Les droits en vigueur figurent sur la page officielle de l’Université de Sofia.",
+      a: "La formation est gratuite pour les citoyens bulgares et de l’Union européenne. Dans le tableau officiel de l’Université de Sofia pour 2025/2026, « African Studies (in English) » figure avec un montant de 2 900 euros pour les étudiants hors UE à temps plein. Ce montant ne vaut que pour l’année universitaire 2025/2026 et pour ce document. Le tableau 2026/2027 indique la formation sans montant. Les candidats doivent confirmer les droits en vigueur auprès de l’université.",
       site: ["priem.html", "Admission"],
       official: ["feesCurrent", "Droits d’inscription en vigueur sur le site de l’Université de Sofia"],
     },
@@ -181,7 +181,7 @@ export const FAQ = {
     },
     {
       q: "Comment contacter le programme ?",
-      a: "Pour toute question sur la licence, écrivez à african.studies@fcml.uni-sofia.bg. La directrice du département est Galina Ruseva-Sokolova, maîtresse de conférences. Heures de réception : mercredi, 12:00–14:00, en ligne.",
+      a: "Pour toute question sur la licence, écrivez à african.studies@fcml.uni-sofia.bg. La directrice du département est Galina Ruseva-Sokolova, maîtresse de conférences.",
       site: ["kontakt.html", "Contact"],
       official: ["deptEn", "Le département sur le site de l’Université de Sofia"],
     },

@@ -52,7 +52,7 @@ const PATHS = {
   sabitiya: "/sabitiya.html",
 };
 
-const CACHE = "20261229h";
+const CACHE = "20261229i";
 let EVENTS = null;
 const PHOTO_DIMS = {
   "photos/hero-djembe.jpg": [944, 630],
@@ -178,7 +178,7 @@ function applyDocumentMeta() {
       ogImage.setAttribute("property", "og:image");
       document.head.append(ogImage);
     }
-    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229h`);
+    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229i`);
   }
   let canonical = document.head.querySelector('link[rel="canonical"]');
   if (!canonical) {
@@ -259,8 +259,8 @@ function shell(inner) {
   const langs = [["bg", "БГ"], ["en", "EN"], ["fr", "FR"]]
     .map(([id, label]) => `<button type="button" class="lang${id === lang ? " on" : ""}" data-lang="${id}" aria-pressed="${id === lang}">${label}</button>`)
     .join("");
-  const wiki = WIKI[lang] || WIKI.en;
-  const social = SOCIAL.map((s) => `<a href="${esc(s.wiki ? wiki : s.href)}"${s.wiki ? "" : ` rel="noopener noreferrer"`}>${esc(s.label)}</a>`).join(" · ");
+  const wiki = WIKI[lang];
+  const social = SOCIAL.filter((s) => !s.wiki || wiki).map((s) => `<a href="${esc(s.wiki ? wiki : s.href)}"${s.wiki ? "" : ` rel="noopener noreferrer"`}>${esc(s.label)}</a>`).join(" · ");
   return `
   <header class="mast">
     <div class="accent-bar" aria-hidden="true"></div>
@@ -373,7 +373,7 @@ function formatEventDate(event) {
   const date = new Date(`${event.date}T00:00:00`);
   const locale = { bg: "bg-BG", en: "en-GB", fr: "fr-FR" }[lang];
   const formatted = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric" }).format(date);
-  return event.date_note ? `${ui.eventsApprox}: ${formatted}` : formatted;
+  return event.date_note ? `${ui.eventsApprox}${lang === "fr" ? "\u00a0" : ""}: ${formatted}` : formatted;
 }
 
 function sourceLabel(url) {
@@ -434,8 +434,8 @@ function home() {
   return `
   <section class="hero-band">
     <picture class="hero-photo">
-      <source srcset="photos/hero-djembe.webp?v=20261229h" type="image/webp">
-      <img src="photos/hero-djembe.jpg?v=20261229h" alt="${esc(heroAlt)}" width="944" height="630">
+      <source srcset="photos/hero-djembe.webp?v=20261229i" type="image/webp">
+      <img src="photos/hero-djembe.jpg?v=20261229i" alt="${esc(heroAlt)}" width="944" height="630">
     </picture>
     <div class="hero-overlay" aria-hidden="true"></div>
     ${HERO_PATTERN}
@@ -596,7 +596,7 @@ function priem() {
         <section class="card fill-ochre"><h2>${esc(ui.applyIntTitle)}</h2><p>${esc(ui.applyIntBody)}</p></section>
       </div>`) +
     band("ochre", `<h2>${esc(ui.feesTitle)}</h2>
-      <div class="callout ochre"><p>${esc(ui.feesBody)} <a href="${LINKS.fees}">${esc(ui.feesLink)}</a></p></div>`) +
+      <div class="callout ochre"><p>${esc(ui.feesBody)} <a href="${LINKS.fees}">${esc(ui.feesLink)}</a> · <a href="${lang === "bg" ? LINKS.feesCurrentBg : LINKS.feesCurrent}">${esc(ui.feesCurrentLink)}</a></p></div>`) +
     band("emerald", `<h2>${esc(ui.officialTitle)}</h2>
       <div class="link-cards">${ui.applyLinks.map(([l, h]) => `<a class="link-card" href="${h}">${esc(l)}</a>`).join("")}</div>`);
 }
@@ -620,7 +620,7 @@ function mosaic() {
 
 function kontakt() {
   return head(ui.contactKicker, ui.contactTitle, ui.contactLead) +
-    band("cream", `<div class="grid-2"><section class="card fill-indigo"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card fill-ochre"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p class="callout hours-callout">${esc(ui.headHours)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`)
+    band("cream", `<div class="grid-2"><section class="card fill-indigo"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card fill-ochre"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`)
     + band("ochre", socialBlock());
 }
 

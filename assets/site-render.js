@@ -47,7 +47,7 @@ const PATHS = {
   vaprosi: "/vaprosi.html",
 };
 
-const CACHE = "20261229h";
+const CACHE = "20261229i";
 let EVENTS = null;
 const PHOTO_DIMS = {
   "photos/hero-djembe.jpg": [944, 630],
@@ -184,7 +184,7 @@ function applyDocumentMeta() {
       ogImage.setAttribute("property", "og:image");
       document.head.append(ogImage);
     }
-    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229h`);
+    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229i`);
   }
   let canonical = document.head.querySelector('link[rel="canonical"]');
   if (!canonical) {
@@ -266,8 +266,8 @@ function shell(inner) {
   const langs = [["bg", "БГ"], ["en", "EN"], ["fr", "FR"]]
     .map(([id, label]) => `<a class="lang${id === lang ? " on" : ""}" href="${langHref(id)}" hreflang="${id}" lang="${id}"${id === lang ? ` aria-current="page"` : ""}>${label}</a>`)
     .join("");
-  const wiki = WIKI[lang] || WIKI.en;
-  const social = SOCIAL.map((s) => `<a href="${esc(s.wiki ? wiki : s.href)}"${s.wiki ? "" : ` rel="noopener noreferrer"`}>${esc(s.label)}</a>`).join(" · ");
+  const wiki = WIKI[lang];
+  const social = SOCIAL.filter((s) => !s.wiki || wiki).map((s) => `<a href="${esc(s.wiki ? wiki : s.href)}"${s.wiki ? "" : ` rel="noopener noreferrer"`}>${esc(s.label)}</a>`).join(" · ");
   return `
   <header class="mast">
     <div class="accent-bar" aria-hidden="true"></div>
@@ -383,7 +383,7 @@ function formatEventDate(event) {
   const date = new Date(`${event.date}T00:00:00`);
   const locale = { bg: "bg-BG", en: "en-GB", fr: "fr-FR" }[lang];
   const formatted = new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric" }).format(date);
-  return event.date_note ? `${ui.eventsApprox}: ${formatted}` : formatted;
+  return event.date_note ? `${ui.eventsApprox}${lang === "fr" ? "\u00a0" : ""}: ${formatted}` : formatted;
 }
 
 function sourceLabel(url) {
@@ -444,8 +444,8 @@ function home() {
   return `
   <section class="hero-band">
     <picture class="hero-photo">
-      <source srcset="photos/hero-djembe.webp?v=20261229h" type="image/webp">
-      <img src="photos/hero-djembe.jpg?v=20261229h" alt="${esc(heroAlt)}" width="944" height="630">
+      <source srcset="photos/hero-djembe.webp?v=20261229i" type="image/webp">
+      <img src="photos/hero-djembe.jpg?v=20261229i" alt="${esc(heroAlt)}" width="944" height="630">
     </picture>
     <div class="hero-overlay" aria-hidden="true"></div>
     ${HERO_PATTERN}
@@ -614,7 +614,7 @@ function priem() {
         <section class="card fill-ochre"><h2>${esc(ui.applyIntTitle)}</h2><p>${esc(ui.applyIntBody)}</p></section>
       </div>`) +
     band("ochre", `<h2>${esc(ui.feesTitle)}</h2>
-      <div class="callout ochre"><p>${esc(ui.feesBody)} <a href="${LINKS.fees}">${esc(ui.feesLink)}</a></p></div>`) +
+      <div class="callout ochre"><p>${esc(ui.feesBody)} <a href="${LINKS.fees}">${esc(ui.feesLink)}</a> · <a href="${lang === "bg" ? LINKS.feesCurrentBg : LINKS.feesCurrent}">${esc(ui.feesCurrentLink)}</a></p></div>`) +
     band("emerald", `<h2>${esc(ui.officialTitle)}</h2>
       <div class="link-cards">${ui.applyLinks.map(([l, h]) => `<a class="link-card" href="${h}">${esc(l)}</a>`).join("")}</div>`);
 }
@@ -638,7 +638,7 @@ function mosaic() {
 
 function kontakt() {
   return head(ui.contactKicker, ui.contactTitle, ui.contactLead) +
-    band("cream", `<div class="grid-2"><section class="card fill-indigo"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card fill-ochre"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p class="callout hours-callout">${esc(ui.headHours)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`)
+    band("cream", `<div class="grid-2"><section class="card fill-indigo"><p>${esc(c.uni)}</p><p>${esc(c.faculty)}</p><p>${esc(c.dept)}</p><p>${esc(c.address)}</p><p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p></section><section class="card fill-ochre"><h2>${esc(ui.headTitle)}</h2><p>${esc(ui.headName)}</p><p><a href="mailto:g.sokolova@uni-sofia.bg">g.sokolova@uni-sofia.bg</a></p></section></div>`)
     + band("ochre", socialBlock());
 }
 
@@ -646,7 +646,7 @@ function vaprosi() {
   const items = FAQ[lang] || FAQ.bg;
   const blocks = items.map((item) => {
     const official = LINKS[item.official[0]] || LINKS.su;
-    return `<details class="faq-item"><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p><p><a href="${esc(item.site[0])}">${esc(ui.faqSite)}: ${esc(item.site[1])}</a> · <a href="${esc(official)}">${esc(ui.faqOfficial)}: ${esc(item.official[1])}</a></p></details>`;
+    return `<details class="faq-item"><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p><p><a href="${esc(item.site[0])}">${esc(item.site[1])}</a> · <a href="${esc(official)}">${esc(item.official[1])}</a></p></details>`;
   }).join("");
   const photo = findImage("burgas-festival-05");
   const figure = photo ? `<figure class="faq-photo">${pictureTag(photo, { thumb: false, lazy: true, sizes: "(max-width: 800px) 100vw, 40rem" })}</figure>` : "";
@@ -669,7 +669,7 @@ function jsonLdFor() {
     department: {
       "@type": "CollegeOrUniversity",
       "@id": `${SITE}/#department`,
-      name: lang === "bg" ? "Катедра „Африканистика и Индо-тихоокеански изследвания“" : "Department of African and Indo-Pacific Studies",
+      name: lang === "bg" ? "Катедра „Африканистика и Индо-тихоокеански изследвания“" : lang === "fr" ? "Département d’études africaines et indo-pacifiques" : "Department of African and Indo-Pacific Studies",
       parentOrganization: { "@id": `${SITE}/#university` },
     },
   };
@@ -702,7 +702,7 @@ function jsonLdFor() {
         name: loc(event, "title"),
         startDate: event.date,
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-        eventStatus: "https://schema.org/EventScheduled",
+        ...(event.date < "2026-12-29" ? {} : { eventStatus: "https://schema.org/EventScheduled" }),
         location: { "@type": "Place", name: loc(event, "place") },
         description: loc(event, "description"),
         url: event.source_url,
