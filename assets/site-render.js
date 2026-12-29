@@ -47,7 +47,7 @@ const PATHS = {
   vaprosi: "/vaprosi.html",
 };
 
-const CACHE = "20261229e";
+const CACHE = "20261229f";
 let EVENTS = null;
 const PHOTO_DIMS = {
   "photos/hero-djembe.jpg": [944, 630],
@@ -184,7 +184,7 @@ function applyDocumentMeta() {
       ogImage.setAttribute("property", "og:image");
       document.head.append(ogImage);
     }
-    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229e`);
+    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229f`);
   }
   let canonical = document.head.querySelector('link[rel="canonical"]');
   if (!canonical) {
@@ -444,8 +444,8 @@ function home() {
   return `
   <section class="hero-band">
     <picture class="hero-photo">
-      <source srcset="photos/hero-djembe.webp?v=20261229e" type="image/webp">
-      <img src="photos/hero-djembe.jpg?v=20261229e" alt="${esc(heroAlt)}" width="944" height="630">
+      <source srcset="photos/hero-djembe.webp?v=20261229f" type="image/webp">
+      <img src="photos/hero-djembe.jpg?v=20261229f" alt="${esc(heroAlt)}" width="944" height="630">
     </picture>
     <div class="hero-overlay" aria-hidden="true"></div>
     ${HERO_PATTERN}
@@ -589,9 +589,18 @@ function memberInitials(m) {
   return lang === "bg" ? m.initials : (m.latin || m.initials);
 }
 
+function memberAvatar(m, i) {
+  const tone = `tone-${i % 4}`;
+  if (!m.photo) {
+    return `<div class="avatar ${tone}" aria-hidden="true">${esc(memberInitials(m))}</div>`;
+  }
+  const alt = esc(pick(lang, m.name));
+  return `<div class="avatar has-photo ${tone}"><picture><source srcset="team/${m.photo}.webp?v=${CACHE}" type="image/webp"><img src="team/${m.photo}.jpg?v=${CACHE}" alt="${alt}" width="600" height="600" decoding="async"></picture></div>`;
+}
+
 function ekip() {
   return head(ui.teamKicker, ui.teamTitle, ui.teamLead) +
-    band("cream", `<p><a href="${LINKS.facultyList}">${esc(ui.facultyLink)}</a></p><div class="grid-2">${TEAM.map((m, i) => `<article class="card team-card ${CARD_ACCENTS[i % CARD_ACCENTS.length]}"><div class="avatar tone-${i % 4}">${esc(memberInitials(m))}</div><div><h2>${esc(pick(lang, m.name))}</h2><p class="role-pill">${esc(pick(lang, m.role))}</p><p>${esc(pick(lang, m.bio))}</p>${m.hours ? `<p>${esc(pick(lang, m.hours))}</p>` : ""}${m.mail ? `<p><a href="mailto:${esc(m.mail)}">${esc(m.mail)}</a></p>` : ""}${m.href ? `<p><a href="${esc(m.href)}">authors.uni-sofia.bg</a></p>` : ""}</div></article>`).join("")}</div>`) +
+    band("cream", `<p><a href="${LINKS.facultyList}">${esc(ui.facultyLink)}</a></p><div class="grid-2">${TEAM.map((m, i) => `<article class="card team-card ${CARD_ACCENTS[i % CARD_ACCENTS.length]}">${memberAvatar(m, i)}<div><h2>${esc(pick(lang, m.name))}</h2><p class="role-pill">${esc(pick(lang, m.role))}</p><p>${esc(pick(lang, m.bio))}</p>${m.hours ? `<p>${esc(pick(lang, m.hours))}</p>` : ""}${m.mail ? `<p><a href="mailto:${esc(m.mail)}">${esc(m.mail)}</a></p>` : ""}${m.href ? `<p><a href="${esc(m.href)}">authors.uni-sofia.bg</a></p>` : ""}</div></article>`).join("")}</div>`) +
     band("indigo", `<section class="council-band"><h2>${esc(ui.councilTitle)}</h2><ul>${COUNCIL.map((p) => `<li>${esc(pick(lang, p))}</li>`).join("")}</ul></section>`);
 }
 

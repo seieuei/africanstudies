@@ -52,7 +52,7 @@ const PATHS = {
   sabitiya: "/sabitiya.html",
 };
 
-const CACHE = "20261229e";
+const CACHE = "20261229f";
 let EVENTS = null;
 const PHOTO_DIMS = {
   "photos/hero-djembe.jpg": [944, 630],
@@ -178,7 +178,7 @@ function applyDocumentMeta() {
       ogImage.setAttribute("property", "og:image");
       document.head.append(ogImage);
     }
-    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229e`);
+    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229f`);
   }
   let canonical = document.head.querySelector('link[rel="canonical"]');
   if (!canonical) {
@@ -434,8 +434,8 @@ function home() {
   return `
   <section class="hero-band">
     <picture class="hero-photo">
-      <source srcset="photos/hero-djembe.webp?v=20261229e" type="image/webp">
-      <img src="photos/hero-djembe.jpg?v=20261229e" alt="${esc(heroAlt)}" width="944" height="630">
+      <source srcset="photos/hero-djembe.webp?v=20261229f" type="image/webp">
+      <img src="photos/hero-djembe.jpg?v=20261229f" alt="${esc(heroAlt)}" width="944" height="630">
     </picture>
     <div class="hero-overlay" aria-hidden="true"></div>
     ${HERO_PATTERN}

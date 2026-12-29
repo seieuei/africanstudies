@@ -471,20 +471,45 @@ th { background: var(--sand); color: var(--heading); }
 }
 .team-card { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; }
 .avatar {
-  width: 3.3rem;
-  height: 3.3rem;
-  border-radius: 1rem;
+  width: 6.25rem;
+  height: 6.25rem;
+  flex: none;
+  border-radius: 50%;
   display: grid;
   place-items: center;
   font-family: var(--serif);
   font-weight: 700;
-  font-size: 1.05rem;
+  font-size: 1.7rem;
+  letter-spacing: 0.02em;
   color: #fff;
 }
 .avatar.tone-0 { background: #1b2a4a; }
 .avatar.tone-1 { background: #b84a32; }
 .avatar.tone-2 { background: #1e6b52; }
 .avatar.tone-3 { background: #8a6410; }
+
+.avatar.has-photo {
+  overflow: hidden;
+  padding: 0;
+  background: var(--card);
+  box-shadow: 0 0 0 3px var(--card), 0 0 0 6px currentColor;
+}
+.avatar.has-photo picture, .avatar.has-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.avatar.has-photo img { object-fit: cover; object-position: center top; }
+.avatar.has-photo.tone-0 { color: #1b2a4a; }
+.avatar.has-photo.tone-1 { color: #b84a32; }
+.avatar.has-photo.tone-2 { color: #1e6b52; }
+.avatar.has-photo.tone-3 { color: #8a6410; }
+html[data-theme="dark"] .avatar.has-photo.tone-0 { color: #9fb3dc; }
+html[data-theme="dark"] .avatar.has-photo.tone-3 { color: #e5a93b; }
+@media (max-width: 479px) {
+  .team-card { grid-template-columns: 1fr; justify-items: start; }
+  .avatar { width: 5.5rem; height: 5.5rem; }
+}
 .role-pill {
   display: inline-flex;
   border-radius: 999px;

@@ -7,7 +7,7 @@ import { renderPage } from "../assets/site-render.js";
 import { COPY, UI } from "../assets/content.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const CACHE = "20261229e";
+const CACHE = "20261229f";
 const LANGS = ["bg", "en", "fr"];
 const PAGES = [
   "home", "programa", "plan", "razpis", "rektorat", "ekip", "priem",
@@ -28,9 +28,9 @@ function outPath(lang, page) {
 function absolutize(html, lang) {
   const prefix = lang === "bg" ? "" : `/${lang}`;
   return html
-    .replace(/(src|href)="(assets|photos|events|mosaic|maps)\//g, '$1="/$2/')
-    .replace(/srcset="(events|photos)\//g, 'srcset="/$1/')
-    .replace(/, (events|photos)\//g, ", /$1/")
+    .replace(/(src|href)="(assets|photos|events|mosaic|maps|team)\//g, '$1="/$2/')
+    .replace(/srcset="(events|photos|team)\//g, 'srcset="/$1/')
+    .replace(/, (events|photos|team)\//g, ", /$1/")
     .replace(/href="index\.html(#[^"]*)?"/g, (_, hash = "") => `href="${prefix || ""}/${hash}"`.replace('href="/#', 'href="/#'))
     .replace(/href="([a-z]+)\.html(#[^"]*)?"/g, (_, name, hash = "") => `href="${prefix}/${name}.html${hash}"`);
 }
