@@ -234,7 +234,7 @@ html[data-theme="dark"] .band-indigo { background: #0b1220; color: #faf6ef; }
 }
 html[data-theme="dark"] .kicker { color: #f0c36a; }
 .hero-band .kicker,
-html[data-theme="dark"] .hero-band .kicker { color: #fff4cc; }
+html[data-theme="dark"] .hero-band .kicker { color: #fffaf0; }
 @media (max-width: 799px) {
   .hero-overlay {
     background-image:
