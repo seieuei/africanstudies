@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Crawl-delay: 10
 
 Host: https://africanstudies.eu
 Sitemap: https://africanstudies.eu/sitemap.xml
