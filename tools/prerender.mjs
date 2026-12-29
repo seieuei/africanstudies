@@ -7,7 +7,7 @@ import { renderPage } from "../assets/site-render.js";
 import { COPY, UI } from "../assets/content.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const CACHE = "20261229c";
+const CACHE = "20261229d";
 const LANGS = ["bg", "en", "fr"];
 const PAGES = [
   "home", "programa", "plan", "razpis", "rektorat", "ekip", "priem",
@@ -41,7 +41,7 @@ function documentHtml(lang, page, rendered) {
   const skip = c.skip;
   const canonical = rendered.canonical;
   const alts = rendered.alternates;
-  const ogImage = page === "home" || page === "sabitiya" ? "https://africanstudies.eu/photos/hero-djembe.jpg" : "https://africanstudies.eu/og.png";
+  const ogImage = page === "home" || page === "sabitiya" ? ("https://africanstudies.eu/photos/hero-djembe.jpg?v=" + CACHE) : "https://africanstudies.eu/og.png";
   return `<!doctype html>
 <html lang="${lang}">
 <head>

@@ -52,7 +52,7 @@ const PATHS = {
   sabitiya: "/sabitiya.html",
 };
 
-const CACHE = "20261229a";
+const CACHE = "20261229d";
 let EVENTS = null;
 const PHOTO_DIMS = {
   "photos/hero-djembe.jpg": [944, 630],
@@ -178,7 +178,7 @@ function applyDocumentMeta() {
       ogImage.setAttribute("property", "og:image");
       document.head.append(ogImage);
     }
-    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg`);
+    ogImage.setAttribute("content", `${SITE}/photos/hero-djembe.jpg?v=20261229d`);
   }
   let canonical = document.head.querySelector('link[rel="canonical"]');
   if (!canonical) {
@@ -388,11 +388,11 @@ function pictureTag(img, { thumb = false, lazy = true, className = "", sizes = "
   const full = thumb ? img.thumb : img.webp;
   const [w, h] = dims(thumb ? img.thumb : img.jpg, thumb ? [600, 450] : [1600, 1200]);
   const srcset = thumb
-    ? `${img.thumb} 600w`
-    : `${img.thumb} 600w, ${img.webp} ${dims(img.webp, [1600, 1200])[0]}w`;
+    ? `${img.thumb}?v=${CACHE} 600w`
+    : `${img.thumb}?v=${CACHE} 600w, ${img.webp}?v=${CACHE} ${dims(img.webp, [1600, 1200])[0]}w`;
   return `<picture>
     <source type="image/webp" srcset="${esc(srcset)}" sizes="${esc(sizes)}">
-    <img class="${esc(className)}" src="${esc(thumb ? img.thumb : img.jpg)}" alt="${esc(loc(img, "alt"))}" width="${w}" height="${h}"${lazy ? ` loading="lazy" decoding="async"` : ""}>
+    <img class="${esc(className)}" src="${esc(thumb ? img.thumb : img.jpg)}?v=${CACHE}" alt="${esc(loc(img, "alt"))}" width="${w}" height="${h}"${lazy ? ` loading="lazy" decoding="async"` : ""}>
   </picture>`;
 }
 
@@ -402,8 +402,8 @@ function bandPhoto(pathPart, fallbackAlt) {
   const alt = loc(img, "alt") || fallbackAlt;
   const [w, h] = dims(img.jpg, [1600, 1200]);
   return `<figure class="band-photo"><picture>
-    <source type="image/webp" srcset="${esc(img.thumb)} 600w, ${esc(img.webp)} ${dims(img.webp, [w, h])[0]}w" sizes="(max-width: 800px) 100vw, 36rem">
-    <img src="${esc(img.jpg)}" alt="${esc(alt)}" width="${w}" height="${h}" loading="lazy" decoding="async">
+    <source type="image/webp" srcset="${esc(img.thumb)}?v=${CACHE} 600w, ${esc(img.webp)}?v=${CACHE} ${dims(img.webp, [w, h])[0]}w" sizes="(max-width: 800px) 100vw, 36rem">
+    <img src="${esc(img.jpg)}?v=${CACHE}" alt="${esc(alt)}" width="${w}" height="${h}" loading="lazy" decoding="async">
   </picture></figure>`;
 }
 
@@ -434,8 +434,8 @@ function home() {
   return `
   <section class="hero-band">
     <picture class="hero-photo">
-      <source srcset="photos/hero-djembe.webp" type="image/webp">
-      <img src="photos/hero-djembe.jpg" alt="${esc(heroAlt)}" width="944" height="630">
+      <source srcset="photos/hero-djembe.webp?v=20261229d" type="image/webp">
+      <img src="photos/hero-djembe.jpg?v=20261229d" alt="${esc(heroAlt)}" width="944" height="630">
     </picture>
     <div class="hero-overlay" aria-hidden="true"></div>
     ${HERO_PATTERN}
@@ -686,7 +686,7 @@ function mountLightbox() {
   function paint() {
     const item = items[index];
     if (!item) return;
-    img.src = item.webp;
+    img.src = item.webp + "?v=" + CACHE;
     img.alt = loc(item, "alt");
     const [w, h] = dims(item.webp, [1600, 1200]);
     img.width = w;
